@@ -536,6 +536,179 @@
       "registry_id": null,
       "unique_offerings_added": 0,
       "pull_request_url": null
+    },
+    {
+      "url": "https://www.chiefs.com/news/chiefs-to-bring-backyard-sports-inspired-gameday-to-arrowhead-stadium-for-preseason-matchup-against-seattle",
+      "status": "rejected",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Official team page verified a specific August 28, 2026 preseason activation, now past. Family-oriented activation is not a reusable current participation season/calendar. No age limit or future date inferred.",
+      "discovered_on": "https://www.kcdaily.com/p/if-you-re-a-bird-i-m-a-bird",
+      "evidence_urls": [
+        "https://www.chiefs.com/news/chiefs-to-bring-backyard-sports-inspired-gameday-to-arrowhead-stadium-for-preseason-matchup-against-seattle"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.usatoday.com/story/sports/nfl/2023/05/11/2023-nfl-schedule-chiefs-host-lions-in-regular-season-opener/70206908007",
+      "status": "rejected",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage; page not visited. Secondary 2023 NFL schedule story, not an organizer-maintained current schedule or registration source. The proposal label/year are historical hints, not newly verified participation dates.",
+      "discovered_on": "https://www.kcdaily.com/p/missouri-kicks-in-50m-for-the-world-cup",
+      "evidence_urls": [
+        "https://www.usatoday.com/story/sports/nfl/2023/05/11/2023-nfl-schedule-chiefs-host-lions-in-regular-season-opener/70206908007"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.usatoday.com/story/sports/nfl/2024/11/19/bills-vs-chiefs-nfl-tv-ratings/76433395007",
+      "status": "rejected",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage; page not visited. Secondary TV-ratings article with a 2024 URL, not an activity producer, participation offering or current calendar. No event facts promoted.",
+      "discovered_on": "https://www.kcdaily.com/p/lions-tigers-giraffes-oh-my",
+      "evidence_urls": [
+        "https://www.usatoday.com/story/sports/nfl/2024/11/19/bills-vs-chiefs-nfl-tv-ratings/76433395007"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.umkc.edu/news/posts/2025/april/umkc-publicly-announces-campaign-for-conservatory-expansion.html",
+      "status": "rejected",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage; page not visited. Proposal is a conservatory construction/campaign announcement rather than a specific public performance or program schedule. A future UMKC calendar can be investigated separately.",
+      "discovered_on": "https://www.kcdaily.com/p/meat-mondays",
+      "evidence_urls": [
+        "https://www.umkc.edu/news/posts/2025/april/umkc-publicly-announces-campaign-for-conservatory-expansion.html"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.eventsprout.com/event/stadiumlinks-ks-2023",
+      "status": "rejected",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage; page not visited. URL explicitly names a 2023 ticket listing; it is not evidence of a current repeat, registration window or a reusable future provider feed.",
+      "discovered_on": "https://www.kcdaily.com/p/you-re-now-free-to-move-about-the-carribean",
+      "evidence_urls": [
+        "https://www.eventsprout.com/event/stadiumlinks-ks-2023"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors",
+      "status": "deferred",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": "2026-12-14",
+      "reason": "Official city page verifies the 37 North partnership and broadly says all ages, but its linked months stop at September 2026. September PDF is 16,399,752 bytes and exceeded the browser size limit. Existing discovery adapter was probed individually: zero records, discovery-only, not a confirmed empty activity calendar. No future sessions, signup status or activity-specific ages invented.",
+      "discovered_on": "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors",
+      "evidence_urls": [
+        "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors",
+        "https://www.bentonville.ar.gov/DocumentCenter/View/20058"
+      ],
+      "registry_id": "bentonville-outdoors",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.watkinsmuseum.org/visit",
+      "status": "deferred",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": "2026-12-07",
+      "reason": "Hours-maintenance page failed through the browser with HTTP 520. Existing event collector succeeding in daily logs does not verify separate visitor hours. Kept the previous hours timestamp unchanged; no alternate identity or access bypass.",
+      "discovered_on": "https://www.watkinsmuseum.org/visit/",
+      "evidence_urls": [
+        "https://www.watkinsmuseum.org/visit/"
+      ],
+      "registry_id": "watkins",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://ponyexpressfarmersmarket.com/",
+      "status": "deferred",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": "2027-02-01",
+      "reason": "First-party organizer verifies St. Joseph, East Hills Mall and a 2026 season April 25\u2013October 31, Wednesdays/Saturdays 7am\u20131pm or sellout. That participation season has ended. No winter market, 2027 recurrence, child policy or signup state is established; no promotion.",
+      "discovered_on": "St. Joseph & Pony Express markets/shopping rotating gap search",
+      "evidence_urls": [
+        "https://ponyexpressfarmersmarket.com/"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.moburts.com/copy-of-classes",
+      "status": "deferred",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": "2026-12-28",
+      "reason": "Visit Topeka links the Topeka provider; official home confirms its address. The reachable class page is titled Classes 2023 and lists February/March sessions without a current 2026/2027 run. BYOB text is not an age policy. No current class dates, capacity or registration availability confirmed; shop hours are not class hours.",
+      "discovered_on": "https://www.visittopeka.com/listing/moburts/717/",
+      "evidence_urls": [
+        "https://www.visittopeka.com/listing/moburts/717/",
+        "https://www.moburts.com/",
+        "https://www.moburts.com/copy-of-classes"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.como.gov/parks-and-recreation",
+      "status": "deferred",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": "2026-12-14",
+      "reason": "Followed official parks \u2192 sports \u2192 adult/youth basketball, maximum depth two. Adult page lists November games, ten games and registration from late September, but no season year; youth page gives grades 1\u201312, January\u2013March participation and Aug 1\u2013Dec registration, also without an explicit year or final deadline day. CYBA is an organizer-linked lead, not visited beyond the depth limit. Did not convert signup months into participation dates or grades into ages; no normalized season promoted.",
+      "discovered_on": "https://www.como.gov/parks-and-recreation/",
+      "evidence_urls": [
+        "https://www.como.gov/parks-and-recreation/sports/",
+        "https://www.como.gov/parks-and-recreation/sports/adult-sports/adult-basketball/",
+        "https://www.como.gov/parks-and-recreation/sports/youth-sports/youth-basketball/"
+      ],
+      "registry_id": "columbia-parks",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://mostateparks.com/hours/691/park/weston-bend-state-park",
+      "status": "accepted",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Verified official hours: day use 7am\u2013sunset; gates 7am\u20139pm April 15\u2013Oct 31 and 7am\u20136pm Nov 1\u2013April 14. Existing rules/source/coordinates retained; only the hours verification timestamp refreshed. An individual existing-adapter probe returned one valid evergreen record already present in inventory; zero new offerings.",
+      "discovered_on": "https://mostateparks.com/park/weston-bend-state-park",
+      "evidence_urls": [
+        "https://mostateparks.com/hours/691/park/weston-bend-state-park"
+      ],
+      "registry_id": "weston-bend",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park",
+      "status": "accepted",
+      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "next_review_after": null,
+      "reason": "Verified official park grounds sunrise\u2013sunset year-round; office hours remain separate. Existing rules/source/coordinates retained; only the hours verification timestamp refreshed. An individual existing-adapter probe returned one valid evergreen record already present in inventory; zero new offerings.",
+      "discovered_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park",
+      "evidence_urls": [
+        "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park"
+      ],
+      "registry_id": "rock-bridge-state-park",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
     }
   ],
   "runs": [
@@ -2309,6 +2482,162 @@
           "reason": "Left open and unmerged; no duplicate work."
         }
       ]
+    },
+    {
+      "id": "2026-W49",
+      "iso_week": "2026-W49",
+      "started_at": "2026-11-30T14:32:32+00:00",
+      "updated_at": "2026-11-30T14:45:52.484217+00:00",
+      "status": "completed_with_refresh_blocker",
+      "base_commit": "0034cc4ba1be1372511ab83154bee61b821d71db",
+      "baseline": {
+        "routes": 73,
+        "records": 6717,
+        "unique_offerings": 3591,
+        "coverage_cells": {
+          "collecting": 101,
+          "route_only": 14,
+          "gap": 127
+        },
+        "activity_kinds": {
+          "date_range_unknown": 113,
+          "exhibit": 109,
+          "one_off": 6484,
+          "recurring_program": 3,
+          "evergreen": 6,
+          "program_catalog": 2
+        },
+        "stale_records": 351,
+        "places": 43,
+        "unmapped_offerings": 2315,
+        "unreviewed_proposals": 5288
+      },
+      "budgets": {
+        "candidate_links": 12,
+        "gap_searches": 6,
+        "page_visits": 24,
+        "link_depth": 2,
+        "links_per_host": 2,
+        "sources_to_promote": 5,
+        "adapter_pull_requests": 1,
+        "target_minutes": 30
+      },
+      "usage": {
+        "candidate_links": 12,
+        "gap_searches": 6,
+        "page_visits": 24,
+        "maximum_link_depth": 2,
+        "source_promotions": 0,
+        "adapter_pull_requests": 0,
+        "code_pull_requests": 1
+      },
+      "budget_note": "The one code/adapter PR slot was used for the verified bundle-packaging blocker; no source parser was changed. Page count includes failed attempts, a reread and three bounded existing-source probes; robots requests and GitHub API calls are not activity-page visits.",
+      "searches": [
+        "site:kcdaily.com weekend November 27 2026 November 29",
+        "Kansas City weekend December 4 5 6 2026 things to do official roundup",
+        "St Joseph Missouri winter farmers market official 2026 2027",
+        "Topeka cooking classes culinary official calendar registration 2026",
+        "site:kcdaily.com/p/ \"November 27-29\" \"2026\"",
+        "site:moburts.com cooking classes Topeka registration"
+      ],
+      "review_counts": {
+        "rejected": 5,
+        "deferred": 5,
+        "accepted": 2
+      },
+      "accepted_source_ids": [],
+      "accepted_place_hour_ids": [
+        "weston-bend",
+        "rock-bridge"
+      ],
+      "observed_gains": {
+        "new_unique_offerings": 0,
+        "new_records": 0,
+        "new_collecting_formats": [],
+        "coverage_cells_before": {
+          "collecting": 101,
+          "route_only": 14,
+          "gap": 127
+        },
+        "coverage_cells_after": {
+          "collecting": 101,
+          "route_only": 14,
+          "gap": 127
+        },
+        "hours_reverified": 2
+      },
+      "probe_result": {
+        "validated_records": 2,
+        "already_known_offerings": 2,
+        "new_unique_offerings": 0,
+        "discovery_only_sources": [
+          "bentonville-outdoors"
+        ],
+        "source_ids": [
+          "weston-bend",
+          "rock-bridge-state-park",
+          "bentonville-outdoors"
+        ],
+        "classification": "Existing collect_source adapters plus probe_sources.classify_response on their cached known-source bodies; no public inventory overwritten."
+      },
+      "daily_actions": {
+        "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/46300767720",
+        "status": "failure",
+        "collection_records_in_log": 6910,
+        "failed_stage": "build_web_bundle.py",
+        "observed_bundle_bytes": 1063248,
+        "limit_bytes": 1000000,
+        "data_commit": "not published by failed run",
+        "deployment": "skipped"
+      },
+      "pull_request_urls": [
+        "https://github.com/colesteaks/kc-activity-finder/pull/5"
+      ],
+      "commit_urls": [],
+      "yield_status": "No source promotions. Registry hours refreshed; new public-data yield not claimed. Bundle repair is tested locally and awaits PR review/merge plus an actual successful daily refresh.",
+      "recall": {
+        "previous": {
+          "benchmark": "kc-weekend-2026-11-28",
+          "region": "Kansas City metro",
+          "window": {
+            "start": "2026-11-28",
+            "end": "2026-11-29"
+          },
+          "applicable": true,
+          "captured_anchors": 3,
+          "expected_anchors": 3,
+          "weekend_records": 156,
+          "distinct_weekend_offerings": 111,
+          "results": [],
+          "note": "Named roundup-anchor recall only. A captured listing is not proof of live availability or a claim to include every possible activity.",
+          "needs_new_weekend_benchmark": true
+        },
+        "status": "deferred",
+        "retry_after": "2026-12-03",
+        "reason": "Actual KC Daily weekend-roundup body served November 13\u201315, published November 12; independent Explore KC Together body served November 20\u201322. Neither is a current December 5\u20136 edition. No new paired-current benchmark or completeness claim fabricated."
+      },
+      "visibility_note": "GitHub currently reports PUBLIC, matching current repository maintenance instructions and prior public skill authorization. Automation text saying private is stale; visibility and access were not changed.",
+      "remaining_blockers": [
+        "Merge/review PR #5, then inspect a real daily refresh and deployment; failed Actions have left the published snapshot stale.",
+        "Need two date-current roundup editions for a new recall benchmark.",
+        "Bentonville future outdoor dates, Topeka current classes, St. Joseph 2027 market season and Columbia explicit league years remain unverified.",
+        "Watkins hours endpoint unavailable; prior timestamp intentionally retained."
+      ],
+      "checks": {
+        "data_changes": {
+          "repository_validator": "passed",
+          "public_data_validator": "passed",
+          "python_tests": 145,
+          "node_tests": 29,
+          "diff_check": "passed"
+        },
+        "repair_pr": {
+          "python_tests": 148,
+          "node_tests": 30,
+          "release_smoke": "passed for exact commit a5e67faa63653970d649e5ed0810dc5d2bff9c12",
+          "github_ci": "passed on push and pull_request"
+        }
+      }
     }
   ]
 }
