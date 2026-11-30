@@ -2593,7 +2593,9 @@
       "pull_request_urls": [
         "https://github.com/colesteaks/kc-activity-finder/pull/5"
       ],
-      "commit_urls": [],
+      "commit_urls": [
+        "https://github.com/colesteaks/kc-activity-finder/commit/c2fcd3c66a7b5af249de127ebff97252fec8f9ca"
+      ],
       "yield_status": "No source promotions. Registry hours refreshed; new public-data yield not claimed. Bundle repair is tested locally and awaits PR review/merge plus an actual successful daily refresh.",
       "recall": {
         "previous": {
