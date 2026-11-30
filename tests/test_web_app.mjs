@@ -6,6 +6,25 @@ import { activityToIcs } from "../web/ics.mjs";
 import { hydrateBundle, loadInventory } from "../web/data-loader.mjs";
 import { PRESETS, matches, sortedActivities, standoutScore } from "../web/filters.mjs";
 
+test("v3 hydrates lossless URL references and retains v2 compatibility", () => {
+  const input = {
+    version: 3,
+    tables: {url_prefixes: ["https://example.test/programs/"], kinds: ["one_off"]},
+    offerings: [["stable-id", "Example", [0,"a/?q=%2F#tickets"],null,null,null,null,1,[],null,0]],
+    occurrences: [[0,"2026-12-18","","20:00-06"]],
+  };
+  const row = hydrateBundle(input).activities[0];
+  assert.equal(row.url,"https://example.test/programs/a/?q=%2F#tickets");
+  assert.equal(row.offering_id,"stable-id");
+  assert.equal(row.start,"2026-12-18T20:00:00-06:00");
+  input.version = 2;
+  input.offerings[0][2] = row.url;
+  assert.equal(hydrateBundle(input).activities[0].url,row.url);
+  input.version = 3;
+  input.offerings[0][2] = [99,"invalid"];
+  assert.throws(() => hydrateBundle(input),/Invalid bundle URL/);
+});
+
 test("date-only calendar export does not invent a clock time", () => {
   const ics = activityToIcs(
     {

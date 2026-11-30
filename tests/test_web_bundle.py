@@ -68,7 +68,7 @@ def sample():
 class BundleTests(unittest.TestCase):
     def test_v2_bundle_drops_quotes_and_hydrates_cleanly(self):
         bundle = build_bundle(sample())
-        self.assertEqual(bundle['version'], 2)
+        self.assertEqual(bundle['version'], 3)
         self.assertNotIn('quote', json.dumps(bundle))
         self.assertNotIn('routes', json.dumps(bundle['coverage_matrix']))
         self.assertNotIn('activities', bundle)
@@ -101,6 +101,50 @@ class BundleTests(unittest.TestCase):
             self.assertTrue((feeds / 'topeka-flint-hills.xml').exists())
             self.assertFalse((feeds / 'topeka---flint-hills.xml').exists())
             self.assertTrue((feeds / 'standouts.xml').exists())
+
+    def test_prefix_encoding_preserves_all_urls_dates_and_offering_ids(self):
+        data = sample()
+        urls = [
+            'https://example.test/programs/a/?date=2026-12-18&x=%2F#schedule',
+            'https://example.test/programs/b?x=1#tickets',
+            'https://other.test/only',
+            'https://example.test',
+        ]
+        data['activities'] = [dict(data['activities'][0], id=f'row-{i}',offering_id=f'offering-{i}',url=url)
+                              for i,url in enumerate(urls)]
+        bundle = build_bundle(data)
+        self.assertIn('https://example.test/programs/',bundle['tables']['url_prefixes'])
+        self.assertIsInstance(bundle['offerings'][0][2],list)
+        self.assertIsInstance(bundle['offerings'][2][2],str)
+        hydrated = hydrate_bundle(bundle)['activities']
+        self.assertEqual([r['url'] for r in hydrated],urls)
+        self.assertEqual([r['offering_id'] for r in hydrated],[f'offering-{i}' for i in range(4)])
+        self.assertTrue(all(r['start']=='2026-12-18T20:00:00-06:00' for r in hydrated))
+
+    def test_prefix_compression_keeps_growing_inventory_under_cap_without_dropping_rows(self):
+        data = sample()
+        prefix = 'https://events.example.test/department/community-programs/calendar/'
+        data['activities'] = [dict(data['activities'][0],id=f'row-{i}',offering_id=f'offering-{i}',
+                                  url=f'{prefix}event-{i}?ticket=public') for i in range(5500)]
+        bundle = build_bundle(data)
+        encoded = json.dumps(bundle,ensure_ascii=False,separators=(',',':'))
+        legacy = json.loads(encoded)
+        legacy['version'] = 2
+        legacy['tables'].pop('url_prefixes')
+        for row, original in zip(legacy['offerings'],data['activities']):
+            row[2] = original['url']
+        legacy_size = len(json.dumps(legacy,ensure_ascii=False,separators=(',',':')).encode())
+        self.assertGreater(legacy_size,1_000_000)
+        with tempfile.TemporaryDirectory() as tmp:
+            stats = write_outputs(data,Path(tmp))
+        self.assertLess(stats['bundle_bytes'],1_000_000)
+        self.assertEqual(len(hydrate_bundle(bundle)['activities']),5500)
+
+    def test_unknown_url_prefix_fails_instead_of_inventing_a_link(self):
+        bundle = build_bundle(sample())
+        bundle['offerings'][0][2] = [999,'missing']
+        with self.assertRaises(ValueError):
+            hydrate_bundle(bundle)
 
 
 if __name__ == '__main__':

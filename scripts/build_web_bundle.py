@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write a compact relational v2 bundle, static RSS feeds, and a minified activities file.
+"""Write a compact relational v3 bundle, static RSS feeds, and a minified activities file.
 
 The bundle is a browse index. It keeps source URLs and explicit dates and drops
 evidence quotes. It does not invent events.
@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from collections import Counter
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -80,7 +81,7 @@ def _age_tuple(ages: dict | None):
 
 
 def build_bundle(data: dict) -> dict:
-    """Build v2 string-interned relational browse bundle (< 1 MB uncompressed)."""
+    """Build v3: v2 columns with lossless shared URL prefixes (< 1 MB)."""
     tables: dict[str, list[str]] = {
         'venues': [],
         'cities': [],
@@ -93,7 +94,29 @@ def build_bundle(data: dict) -> dict:
         'corridors': [],
         'audiences': [],
         'io': [],
+        'url_prefixes': [],
     }
+    # Count offerings, not repeated occurrences, when choosing useful prefixes.
+    urls = {}
+    for row in data.get('activities') or []:
+        urls.setdefault(row.get('offering_id') or row.get('id'), row.get('url'))
+    def prefixes(url):
+        if not isinstance(url, str):
+            return []
+        match = re.match(r'^https?://[^/?#]+/', url)
+        if not match:
+            return []
+        origin = match[0]
+        path = url.split('?', 1)[0].split('#', 1)[0].rstrip('/')
+        parent = path.rpartition('/')[0] + '/'
+        return list(dict.fromkeys([origin, parent] if parent.startswith(origin) else [origin]))
+    prefix_counts = Counter(prefix for url in urls.values() for prefix in prefixes(url))
+    def encode_url(url):
+        useful = [prefix for prefix in prefixes(url) if prefix_counts[prefix] > 1]
+        if not useful:
+            return url
+        prefix = max(useful, key=len)
+        return [_intern(tables['url_prefixes'], prefix), url[len(prefix):]]
     offerings = []
     index: dict[str, int] = {}
     occurrences = []
@@ -120,7 +143,7 @@ def build_bundle(data: dict) -> dict:
             item = [
                 oid,
                 row.get('title'),
-                row.get('url'),
+                encode_url(row.get('url')),
                 _intern(tables['venues'], row.get('venue')),
                 _intern(tables['cities'], row.get('city')),
                 _intern(tables['regions'], row.get('region')),
@@ -173,7 +196,7 @@ def build_bundle(data: dict) -> dict:
             region_gaps.setdefault(cell['region'], []).append(cell['category'])
 
     return {
-        'version': 2,
+        'version': 3,
         'updated_at': data.get('updated_at'),
         'horizon_start': data.get('horizon_start'),
         'horizon_end': data.get('horizon_end'),

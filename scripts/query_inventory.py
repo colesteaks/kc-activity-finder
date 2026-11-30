@@ -42,7 +42,7 @@ def _at(tbl: list[str], idx):
 
 
 def hydrate_bundle(data: dict) -> dict:
-    """Hydrate v2 columnar or v1 relational bundle into flat activity rows."""
+    """Hydrate v3/v2 columnar or v1 relational bundles into flat activity rows."""
     if 'activities' in data or not isinstance(data.get('occurrences'), list):
         return data
 
@@ -50,7 +50,7 @@ def hydrate_bundle(data: dict) -> dict:
     raw_offers = data.get('offerings') or []
     tables = data.get('tables')
 
-    if data.get('version') == 2 and isinstance(tables, dict):
+    if data.get('version') in (2, 3) and isinstance(tables, dict):
         decoded_offers = []
         for row in raw_offers:
             def get(i, default=None):
@@ -64,10 +64,18 @@ def hydrate_bundle(data: dict) -> dict:
             kind = _at(tables.get('kinds', []), get(10)) or 'one_off'
             geo_pt = get(19)
             src_id = _at(tables.get('sources', []), get(6))
+            url = get(2)
+            if data.get('version') == 3 and isinstance(url, list):
+                if len(url) != 2 or not isinstance(url[1], str):
+                    raise ValueError('Invalid bundle URL reference')
+                prefix = _at(tables.get('url_prefixes', []), url[0])
+                if not isinstance(prefix, str):
+                    raise ValueError('Unknown bundle URL prefix')
+                url = prefix + url[1]
             decoded_offers.append({
                 'offering_id': get(0),
                 'title': get(1),
-                'url': get(2),
+                'url': url,
                 'venue': _at(tables.get('venues', []), get(3)) or '',
                 'city': _at(tables.get('cities', []), get(4)) or '',
                 'region': _at(tables.get('regions', []), get(5)) or '',
@@ -109,7 +117,7 @@ def hydrate_bundle(data: dict) -> dict:
         date_val = occ[1] if len(occ) > 1 and occ[1] else None
         end_date = occ[2] if len(occ) > 2 and occ[2] else date_val
         time_part = occ[3] if len(occ) > 3 and occ[3] else ''
-        if data.get('version') == 2:
+        if data.get('version') in (2, 3):
             start_val = _decode_start(date_val, time_part)
         else:
             start_val = time_part or None
