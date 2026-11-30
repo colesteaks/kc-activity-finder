@@ -2639,6 +2639,26 @@
           "release_smoke": "passed for exact commit a5e67faa63653970d649e5ed0810dc5d2bff9c12",
           "github_ci": "passed on push and pull_request"
         }
+      },
+      "publication_observation": {
+        "checked_at": "2026-11-30T14:50:03.062480+00:00",
+        "data_commit": "66998d28d11b834e6918d84d0c8ff81ac50462ff",
+        "main_validation_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/46442917979",
+        "main_validation": "success",
+        "pages_workflow_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/46442918079",
+        "pages_workflow": "success",
+        "collection_job": "skipped on data-only main push; not a daily refresh",
+        "public_bundle": {
+          "url": "https://colesteaks.github.io/kc-activity-finder/bundle.min.json",
+          "version": 2,
+          "bytes": 972620,
+          "updated_at": "2026-11-25T07:20:01.913277-06:00",
+          "records": 6717,
+          "unique_offerings": 3591,
+          "horizon_start": "2026-11-25",
+          "horizon_end": "2027-06-25"
+        },
+        "note": "Published maintenance files matched local blob hashes. Successful Pages deployment reused the prior data snapshot; zero fresh collection gain is claimed. PR #5 remains open with green CI."
       }
     }
   ]
