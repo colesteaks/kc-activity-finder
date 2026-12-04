@@ -2,6 +2,10 @@
 
 Releases follow Semantic Versioning for the skill instructions, executable contracts and helpers. Daily activity observations are timestamped data, not new software releases.
 
+## Unreleased
+
+- Encode repeated offering URL prefixes in a version 3 browse bundle to keep growing inventories below the existing 1 MB limit without dropping records or changing URLs, dates or stable offering IDs. Browser and Python readers retain support for older snapshots. This repairs the packaging failure seen in daily Actions; deployment still requires review and a successful refresh after merge.
+
 ## [1.2.0] - 2026-11-25
 
 - Add an index-first `scripts/query_inventory.py` lookup (supporting both v2 relational `web/bundle.min.json` and `web/activities.json`), discovery `hints`, two-tier geo metadata (`corridor`, `subregion`, `drive_band`, `amtrak_accessible`), depth-tiered coverage metrics, reusable platform adapters (`ics`, `rss`, `localist`, `bibliocommons`, `libnet`, `livewhale`, `tribe`, `mlb_schedule`, `mdc`, HTTP 308 redirects, `tnew`, `downtown`), fuzzy cross-source corroboration, a compact `< 1 MB` v2 `web/bundle.min.json`, and 13 static RSS feeds. Audience and price hints stay labeled and do not overwrite verified ages or prices.
