@@ -14,6 +14,8 @@ npx skills@latest add https://github.com/colesteaks/kc-activity-finder/tree/v1.2
 
 **Hosted activity browser:** `web/` is a static site with age, location, hint, drive-band, and date filters. The browse index is `web/bundle.min.json`; `web/activities.json` remains the full explicit-date snapshot, and `web/feeds/` publishes RSS for regions that already have collected dates. Daily collection commits that snapshot to the `data` branch. Pages deployment is a separate manual workflow input. See [hosting and collection](references/hosting-and-collection.md).
 
+The bundle writer emits version 3, which stores shared URL prefixes once and reconstructs the original URLs losslessly. The browser and Python readers also accept version 2 and older relational snapshots, so an existing data-branch snapshot remains readable during rollout. The uncompressed 1 MB limit is unchanged; no activities are trimmed to satisfy it.
+
 **Inventory lookup:** `python3 scripts/query_inventory.py` answers what the snapshot already contains. It does not replace the eight-stage recommendation workflow.
 
 **Ongoing places and map:** parks and permanent attractions have separate hours, seasonal rules and amenities. The optional Leaflet map shares the list filters, groups co-located activities, supports searching the visible area, and links to activity details. [Place and map maintenance](references/places-and-map.md) explains provenance, missing coordinates and tile hosting.

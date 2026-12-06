@@ -1,4 +1,4 @@
-const KEY = "kc-activity-bundle-v2";
+const KEY = "kc-activity-bundle-v3";
 const TIME_OFF_RE = /^(\d{2}:\d{2})([+-]\d{2})$/;
 
 function ageLabel(ages = {}) {
@@ -73,7 +73,7 @@ export function hydrateBundle(bundle) {
   const placeMap = Object.fromEntries(
     (bundle.places || []).map((place) => [place.id, place]),
   );
-  const isV2 = bundle.version === 2 && bundle.tables && typeof bundle.tables === "object";
+  const isV2 = [2, 3].includes(bundle.version) && bundle.tables && typeof bundle.tables === "object";
   const tables = bundle.tables || {};
 
   const offerings = isV2
@@ -88,7 +88,14 @@ export function hydrateBundle(bundle) {
         const geoPt = at(19, null);
         const place_id = at(21, null);
         const placeGeo = place_id ? placeMap[place_id]?.geo : null;
-        const url = at(2);
+        let url = at(2);
+        if (bundle.version === 3 && Array.isArray(url)) {
+          const prefix = tableAt(tables.url_prefixes, url[0]);
+          if (url.length !== 2 || typeof prefix !== "string" || typeof url[1] !== "string") {
+            throw Error("Invalid bundle URL reference");
+          }
+          url = prefix + url[1];
+        }
         const ranged = at(23, null);
         const kind = tableAt(tables.kinds, at(10)) || "one_off";
         const source_id = tableAt(tables.sources, at(6));
