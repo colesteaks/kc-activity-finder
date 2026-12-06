@@ -128,11 +128,11 @@ test("hint presets and standout ordering are explicit", () => {
   );
 });
 
-test("real v2 web/bundle.min.json hydrates, sorts, and matches every regional RSS feed slug", () => {
+test("real v2/v3 web/bundle.min.json hydrates, sorts, and matches every regional RSS feed slug", () => {
   const bundlePath = path.resolve("web/bundle.min.json");
   if (!fs.existsSync(bundlePath)) return;
   const raw = JSON.parse(fs.readFileSync(bundlePath, "utf8"));
-  assert.equal(raw.version, 2);
+  assert.ok([2, 3].includes(raw.version));
   const hydrated = hydrateBundle(raw);
   assert.ok(hydrated.activities.length > 5000);
   const sample = hydrated.activities.find((a) => a.start);

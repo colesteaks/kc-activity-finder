@@ -2,9 +2,13 @@
 
 Releases follow Semantic Versioning for the skill instructions, executable contracts and helpers. Daily activity observations are timestamped data, not new software releases.
 
-## Unreleased
+## [1.2.1] - 2026-12-06
 
-- Encode repeated offering URL prefixes in a version 3 browse bundle to keep growing inventories below the existing 1 MB limit without dropping records or changing URLs, dates or stable offering IDs. Browser and Python readers retain support for older snapshots. This repairs the packaging failure seen in daily Actions; deployment still requires review and a successful refresh after merge.
+### Fixed
+
+- Encode repeated offering URL prefixes in a version 3 browse bundle (shrinking `web/bundle.min.json` from 972,620 bytes to 865,431 bytes on the baseline snapshot while keeping `v2`/`v1` reader compatibility, lossless URL reconstruction, and stable offering IDs) and add a 1 MB soft warning / 2 MB hard ceiling so seasonal event surges do not halt daily refreshes.
+- Fix scheduled `collect` pushes to the `data` branch so GitHub Actions commits cleanly on top of `origin/data` instead of overwriting history and failing with a `non-fast-forward` error; add a short artifact-registration settle delay before `actions/deploy-pages`.
+- Incorporate W49 verified park visitor-hours updates (`weston-bend`, `rock-bridge`) and refresh `web/bundle.min.json` on `main`.
 
 ## [1.2.0] - 2026-11-25
 

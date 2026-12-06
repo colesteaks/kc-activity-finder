@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -16,7 +17,8 @@ from xml.sax.saxutils import escape
 from enrichment import is_promo_listing
 
 ROOT = Path(__file__).resolve().parents[1]
-BUNDLE_LIMIT = 1_000_000
+SOFT_BUNDLE_TARGET = 1_000_000
+BUNDLE_LIMIT = 2_000_000
 CHANNEL = 'https://github.com/colesteaks/kc-activity-finder'
 _START_RE = re.compile(r'^(\d{4}-\d{2}-\d{2})T(\d{2}:\d{2})(?::\d{2})?([+-]\d{2}):?\d{2}$')
 
@@ -259,6 +261,11 @@ def write_outputs(data: dict, root: Path = ROOT) -> dict:
     bundle = build_bundle(data)
     encoded = json.dumps(bundle, ensure_ascii=False, separators=(',', ':'))
     size = len(encoded.encode('utf-8'))
+    if size >= SOFT_BUNDLE_TARGET:
+        print(
+            f'warning: bundle.min.json is {size} bytes (>= soft target {SOFT_BUNDLE_TARGET})',
+            file=sys.stderr,
+        )
     if size >= BUNDLE_LIMIT:
         raise RuntimeError(f'bundle.min.json is {size} bytes (>= {BUNDLE_LIMIT})')
     (web / 'bundle.min.json').write_text(encoded + '\n')

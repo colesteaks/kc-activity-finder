@@ -97,10 +97,27 @@ jobs:
           python3 scripts/validate_public_data.py
       - name: Commit the snapshot to data, not main
         run: |
+          stage_dir="$RUNNER_TEMP/data-snapshot"
+          rm -rf "$stage_dir"
+          mkdir -p "$stage_dir/web" "$stage_dir/data"
+          cp web/activities.json web/bundle.min.json "$stage_dir/web/"
+          cp -R web/feeds "$stage_dir/web/feeds"
+          cp data/generated-source-graph.json data/source-proposals.json "$stage_dir/data/"
+          if git fetch origin data; then
+            git checkout -f -B data origin/data
+          else
+            git checkout -f -B data
+          fi
+          mkdir -p web data
+          rm -rf web/feeds
+          cp "$stage_dir/web/activities.json" web/activities.json
+          cp "$stage_dir/web/bundle.min.json" web/bundle.min.json
+          cp -R "$stage_dir/web/feeds" web/feeds
+          cp "$stage_dir/data/generated-source-graph.json" data/generated-source-graph.json
+          cp "$stage_dir/data/source-proposals.json" data/source-proposals.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git checkout -B data
-          git add web/activities.json web/bundle.min.json web/feeds data/generated-source-graph.json data/source-proposals.json
+          git add -A web/activities.json web/bundle.min.json web/feeds data/generated-source-graph.json data/source-proposals.json
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh activity inventory and source proposals [skip ci]'
             git push origin HEAD:data
@@ -124,6 +141,7 @@ jobs:
       - name: Overlay latest collected snapshot from data branch
         run: |
           if git fetch origin data; then
+            rm -rf web/feeds
             git checkout origin/data -- web/activities.json web/bundle.min.json web/feeds || true
           fi
       - name: Configure Pages
@@ -132,6 +150,8 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: web
+      - name: Wait for artifact registration
+        run: sleep 5
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
