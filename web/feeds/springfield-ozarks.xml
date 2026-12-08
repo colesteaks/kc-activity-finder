@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Bob Holden Community Jazz Ensemble: Holiday Concert</title>
-<link>https://thelibrary.libnet.info/event/17499655</link>
-<guid isPermaLink="false">c8df53db544368ef4cc5</guid>
-<description>2026-12-06T14:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
 <title>Alzheimer's and Dementia Impact on the Community</title>
 <link>https://thelibrary.libnet.info/event/17515670</link>
 <guid isPermaLink="false">ba3c48a2c225a378945c</guid>
@@ -243,6 +237,12 @@
 <link>https://thelibrary.libnet.info/event/17518960</link>
 <guid isPermaLink="false">5a0e3ec9413eec2f535c</guid>
 <description>2026-12-10T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Gmail Basics</title>
+<link>https://thelibrary.libnet.info/event/17483670</link>
+<guid isPermaLink="false">a284343557e6d5cc1b8b</guid>
+<description>2026-12-10T14:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>
