@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Chronic Pain Self-Management Program</title>
-<link>https://www.stjosephmo.gov/Calendar.aspx?EID=10397</link>
-<guid isPermaLink="false">769a9df4ff60ae7cd9ba</guid>
-<description>2026-12-08T00:00:00-06:00 · 100 South 10th StreetSt. Joseph, MO 64501 · St. Joseph</description>
-</item>
-<item>
 <title>Figure Skating Holly Jolly Christmas Show</title>
 <link>https://www.stjosephmo.gov/Calendar.aspx?EID=10267</link>
 <guid isPermaLink="false">b04092cd73fcedbdb811</guid>
@@ -147,6 +141,18 @@
 <link>https://www.stjosephmo.gov/Calendar.aspx?EID=10280</link>
 <guid isPermaLink="false">f8267e8053adb6eaa4ec</guid>
 <description>2026-12-21T00:00:00-06:00 · St. Joseph, MO 64501 · St. Joseph</description>
+</item>
+<item>
+<title>Chronic Pain Self-Management Program</title>
+<link>https://www.stjosephmo.gov/Calendar.aspx?EID=10399</link>
+<guid isPermaLink="false">ad40da005a9c6b118ebd</guid>
+<description>2026-12-22T00:00:00-06:00 · 100 South 10th StreetSt. Joseph, MO 64501 · St. Joseph</description>
+</item>
+<item>
+<title>Family Nerf Wars</title>
+<link>https://www.stjosephmo.gov/Calendar.aspx?EID=10380</link>
+<guid isPermaLink="false">2e0488c3fc2bafba1463</guid>
+<description>2026-12-22T00:00:00-06:00 · 2701 SW ParkwaySt. Joseph, MO 64503 · St. Joseph</description>
 </item>
 </channel>
 </rss>

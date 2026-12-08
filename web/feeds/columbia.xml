@@ -5,30 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Root/Route Alumni Exhibit</title>
-<link>https://calendar.missouri.edu/live/events/18533-rootroute-alumni-exhibit</link>
-<guid isPermaLink="false">331c36fdce2e4f15acf8</guid>
-<description>2026-10-06T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Root/Route Alumni Exhibit</title>
-<link>https://calendar.missouri.edu/visual-studies/event/19782-rootroute-alumni-exhibit</link>
-<guid isPermaLink="false">a91fca80c5168cc2d1ab</guid>
-<description>2026-10-07T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Root/Route Alumni Exhibit</title>
-<link>https://calendar.missouri.edu/visual-studies/event/19786-rootroute-alumni-exhibit</link>
-<guid isPermaLink="false">0abdd0e5d78da01858b3</guid>
-<description>2026-10-08T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Root/Route Alumni Exhibit</title>
-<link>https://calendar.missouri.edu/visual-studies/event/19790-rootroute-alumni-exhibit</link>
-<guid isPermaLink="false">a2d07b118b1eaef9ddaf</guid>
-<description>2026-10-09T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
 <title>Nature Art: Call for Nature's Art Exhibition</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222980</link>
 <guid isPermaLink="false">893b207e877419f4c59e</guid>
@@ -45,48 +21,6 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222191</link>
 <guid isPermaLink="false">308bc646e3867dd98b98</guid>
 <description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
-</item>
-<item>
-<title>Baby &amp; Toddler Time</title>
-<link>https://events.dbrl.org/event/17346664</link>
-<guid isPermaLink="false">b3d3395007f0d1a8f881</guid>
-<description>2026-12-07T09:30:00-06:00 · Southern Boone County Public Library · Columbia</description>
-</item>
-<item>
-<title>Baby Story &amp; Play Time</title>
-<link>https://events.dbrl.org/event/17481439</link>
-<guid isPermaLink="false">bb4830438d9c079bd4b0</guid>
-<description>2026-12-07T10:00:00-06:00 · Columbia Public Library · Columbia</description>
-</item>
-<item>
-<title>Crafting + Movie</title>
-<link>https://events.dbrl.org/event/17486998</link>
-<guid isPermaLink="false">4ca246ceb757d4a6879d</guid>
-<description>2026-12-07T17:30:00-06:00 · Columbia Public Library · Columbia</description>
-</item>
-<item>
-<title>Family Story Time</title>
-<link>https://events.dbrl.org/event/17455987</link>
-<guid isPermaLink="false">d463280bceecc9e70089</guid>
-<description>2026-12-07T10:00:00-06:00 · Callaway County Public Library · Columbia</description>
-</item>
-<item>
-<title>Health Insurance Marketplace &amp; Medicaid</title>
-<link>https://events.dbrl.org/event/17480192</link>
-<guid isPermaLink="false">16039dce9980a493ba1c</guid>
-<description>2026-12-07T09:30:00-06:00 · Columbia Public Library · Columbia</description>
-</item>
-<item>
-<title>Kids Create: A Scarf for Your Stuffie</title>
-<link>https://events.dbrl.org/event/17486473</link>
-<guid isPermaLink="false">971660c376a2f8be2366</guid>
-<description>2026-12-07T15:00:00-06:00 · Callaway County Public Library · Columbia</description>
-</item>
-<item>
-<title>Resources for Health and Medicine</title>
-<link>https://events.dbrl.org/event/17538457</link>
-<guid isPermaLink="false">c2a142db51c109d42648</guid>
-<description>2026-12-07T18:00:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 <item>
 <title>Baby &amp; Toddler Time</title>
@@ -243,6 +177,72 @@
 <link>https://events.dbrl.org/event/17512588</link>
 <guid isPermaLink="false">75a8ec50deff5777c244</guid>
 <description>2026-12-09T10:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Bookmobile Stop at Rocheport</title>
+<link>https://events.dbrl.org/event/17520919</link>
+<guid isPermaLink="false">6b7d0b44f3b70529a599</guid>
+<description>2026-12-10T15:00:00-06:00 · 205 Central St., Rocheport · Columbia</description>
+</item>
+<item>
+<title>DBRL Board Meeting</title>
+<link>https://events.dbrl.org/event/15274277</link>
+<guid isPermaLink="false">87d94d47c8cd315536ac</guid>
+<description>2026-12-10T18:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17456070</link>
+<guid isPermaLink="false">0e85e02728b287dfb074</guid>
+<description>2026-12-10T17:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17456071</link>
+<guid isPermaLink="false">74276c74a25daf643c9f</guid>
+<description>2026-12-10T18:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Family Story Time</title>
+<link>https://events.dbrl.org/event/17468263</link>
+<guid isPermaLink="false">7419e567fc92a37d073b</guid>
+<description>2026-12-10T10:00:00-06:00 · Holts Summit Public Library · Columbia</description>
+</item>
+<item>
+<title>Hinkebein &amp; Watson Concert</title>
+<link>https://events.dbrl.org/event/17498425</link>
+<guid isPermaLink="false">ab6a10a7dd876f620e8f</guid>
+<description>2026-12-10T18:30:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Holiday Open House at the Blind Boone Home</title>
+<link>https://www.visitcolumbiamo.com/event/holiday-open-house-at-the-blind-boone-home</link>
+<guid isPermaLink="false">35939357a8ef0701967f</guid>
+<description>2026-12-10T17:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
+</item>
+<item>
+<title>Nutcracker! Magical Christmas Ballet – University Concert Series</title>
+<link>https://www.visitcolumbiamo.com/event/nutcracker-magical-christmas-ballet-university-concert-series</link>
+<guid isPermaLink="false">2edb103df9fe502f9e72</guid>
+<description>2026-12-10T19:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
+</item>
+<item>
+<title>Online Author Talk With Robin Ha</title>
+<link>https://events.dbrl.org/event/17574007</link>
+<guid isPermaLink="false">e6d3cbfeb8d30d5f2c8b</guid>
+<description>2026-12-10T13:00:00-06:00 · Live online event · Columbia</description>
+</item>
+<item>
+<title>Toddler Story Time</title>
+<link>https://events.dbrl.org/event/17481477</link>
+<guid isPermaLink="false">78da91559b0cb1ed909b</guid>
+<description>2026-12-10T09:30:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Toddler Story Time</title>
+<link>https://events.dbrl.org/event/17481478</link>
+<guid isPermaLink="false">5a6dc2a8d5ee73504b09</guid>
+<description>2026-12-10T10:30:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 </channel>
 </rss>

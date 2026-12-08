@@ -5,24 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Blanner Studio Recital</title>
-<link>https://calendar.drake.edu/event/blanner-studio-recital-9863</link>
-<guid isPermaLink="false">6f7c7db09acae8a6ff9b</guid>
-<description>2026-12-07T19:30:00-06:00 · Patty &amp; Fred Turner Jazz Center · Des Moines</description>
-</item>
-<item>
-<title>Final Evaluation Period</title>
-<link>https://calendar.drake.edu/event/final_evaluation_period</link>
-<guid isPermaLink="false">f9143161623a7e709e2a</guid>
-<description>2026-12-07T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
-<title>Finals Support Tabling</title>
-<link>https://calendar.drake.edu/event/finals-support-tabling</link>
-<guid isPermaLink="false">11f94e0530d26cf0179c</guid>
-<description>2026-12-07T09:00:00-06:00 · Olmsted Center · Des Moines</description>
-</item>
-<item>
 <title>Final Evaluation Period</title>
 <link>https://calendar.drake.edu/event/final_evaluation_period</link>
 <guid isPermaLink="false">862ecb7e7e404bb1d278</guid>
@@ -243,6 +225,24 @@
 <link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-southern-illinois-624</link>
 <guid isPermaLink="false">490f1d2624dfeec0e3d5</guid>
 <description>2026-12-20T02:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Women's Basketball vs Southern Illinois - Grow the Game Day</title>
+<link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-southern-illinois-624</link>
+<guid isPermaLink="false">fa54f3cb47d719a60e0d</guid>
+<description>2026-12-20T14:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
+</item>
+<item>
+<title>Family Art Workshop: Cardboard Gingerbread House</title>
+<link>https://desmoinesartcenter.org/event/family-art-workshop-cardboard-gingerbread-house/</link>
+<guid isPermaLink="false">3ae04e4aa26de0397912</guid>
+<description>2026-12-20T14:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Men's Basketball vs Southern Illinois - Dad's Night Out</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-southern-illinois-4228</link>
+<guid isPermaLink="false">d007abecac8874cb5fde</guid>
+<description>2026-12-22T18:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
 </item>
 </channel>
 </rss>

@@ -5,42 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Alzheimer's and Dementia Impact on the Community</title>
-<link>https://thelibrary.libnet.info/event/17515670</link>
-<guid isPermaLink="false">ba3c48a2c225a378945c</guid>
-<description>2026-12-07T10:30:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Craft &amp; Chat</title>
-<link>https://thelibrary.libnet.info/event/17498908</link>
-<guid isPermaLink="false">3dd1f2044756dceec0fe</guid>
-<description>2026-12-07T13:00:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Exploring Genealogy</title>
-<link>https://thelibrary.libnet.info/event/17499604</link>
-<guid isPermaLink="false">5c3ce82b383aeda45844</guid>
-<description>2026-12-07T19:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Mini Mondays</title>
-<link>https://thelibrary.libnet.info/event/17506442</link>
-<guid isPermaLink="false">8b931e195003201cda24</guid>
-<description>2026-12-07T16:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Ozarks Trombone Quartet: A Holiday Concert</title>
-<link>https://thelibrary.libnet.info/event/17652887</link>
-<guid isPermaLink="false">d0e4b9b4bd2794287dba</guid>
-<description>2026-12-07T19:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Pajama Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520305</link>
-<guid isPermaLink="false">0283824fd152d2b0cf0b</guid>
-<description>2026-12-07T18:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
 <title>Art Studio</title>
 <link>https://thelibrary.libnet.info/event/17518973</link>
 <guid isPermaLink="false">69605c33f8f2ffa1c9ee</guid>
@@ -243,6 +207,42 @@
 <link>https://thelibrary.libnet.info/event/17483670</link>
 <guid isPermaLink="false">a284343557e6d5cc1b8b</guid>
 <description>2026-12-10T14:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Predator Hunting:</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219345</link>
+<guid isPermaLink="false">9020715be02230304c4c</guid>
+<description>2026-12-10T18:00:00-06:00 · Andy Dalton Shooting Range · Ash Grove</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520903</link>
+<guid isPermaLink="false">a63bda5a79e2c962b241</guid>
+<description>2026-12-10T10:00:00-06:00 · Strafford Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520568</link>
+<guid isPermaLink="false">1663b4c37c622a3674e3</guid>
+<description>2026-12-10T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>STEAM Explorers: Homeschool Thursday</title>
+<link>https://thelibrary.libnet.info/event/17523942</link>
+<guid isPermaLink="false">74cabe8ab62b1b71563c</guid>
+<description>2026-12-10T14:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Sleepy Bears Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520603</link>
+<guid isPermaLink="false">02fef29bac542bf8c292</guid>
+<description>2026-12-10T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>The Brentwood Card Table</title>
+<link>https://thelibrary.libnet.info/event/17516013</link>
+<guid isPermaLink="false">29b0ce1577e9cbf8eabe</guid>
+<description>2026-12-10T09:30:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>

@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Mini Makers</title>
-<link>https://wichitalibrary.libnet.info/event/16688946</link>
-<guid isPermaLink="false">1031918a8f6a1fc9b81d</guid>
-<description>2026-12-07T18:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Author Event with Laurie L. Dove</title>
 <link>https://wichitalibrary.libnet.info/event/17991399</link>
 <guid isPermaLink="false">265f232ab5df20abec19</guid>
@@ -243,6 +237,12 @@
 <link>https://wichitalibrary.libnet.info/event/16500271</link>
 <guid isPermaLink="false">24cce4adf76cf535020e</guid>
 <description>2026-12-28T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
+</item>
+<item>
+<title>Dreaming of Dragons</title>
+<link>https://wichitalibrary.libnet.info/event/16700863</link>
+<guid isPermaLink="false">a20fd73994f6c2c23215</guid>
+<description>2026-12-29T13:30:00-06:00 · Rockwell Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>
