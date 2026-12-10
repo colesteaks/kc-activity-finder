@@ -35,12 +35,6 @@
 <description>2026-04-19T11:00:00-05:00 · Frank Lloyd Wright House · Bentonville</description>
 </item>
 <item>
-<title>Drop-In Tour | Campus Architecture: Designing for Well-Being</title>
-<link>https://crystalbridges.org/events/drop-in-campus-architecture-tour-designing-for-well-being</link>
-<guid isPermaLink="false">f51f2ef1e6a4fd57dd49</guid>
-<description>2026-04-22T11:30:00-05:00 · Campus Parking · Bentonville</description>
-</item>
-<item>
 <title>Drop-in Tour: Women in the Arts</title>
 <link>https://crystalbridges.org/events/2026-drop-in-tour-women-in-the-arts</link>
 <guid isPermaLink="false">bdfd67dcd08e290bdf99</guid>
@@ -89,10 +83,34 @@
 <description>2026-09-12T13:00:00-05:00 · South Exhibition Gallery · Bentonville</description>
 </item>
 <item>
+<title>Root/Route Alumni Exhibit</title>
+<link>https://calendar.missouri.edu/live/events/18533-rootroute-alumni-exhibit</link>
+<guid isPermaLink="false">331c36fdce2e4f15acf8</guid>
+<description>2026-10-06T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Root/Route Alumni Exhibit</title>
+<link>https://calendar.missouri.edu/visual-studies/event/19782-rootroute-alumni-exhibit</link>
+<guid isPermaLink="false">a91fca80c5168cc2d1ab</guid>
+<description>2026-10-07T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Root/Route Alumni Exhibit</title>
+<link>https://calendar.missouri.edu/visual-studies/event/19786-rootroute-alumni-exhibit</link>
+<guid isPermaLink="false">0abdd0e5d78da01858b3</guid>
+<description>2026-10-08T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
 <title>Nature Adorned: The Artistry of Tiffany &amp; Co. and the American Imagination</title>
 <link>https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination</link>
 <guid isPermaLink="false">1d9ae50606b19b1b4e95</guid>
 <description>2026-10-09T11:00:00-05:00 · Bigelow Bridge, Box A · Bentonville</description>
+</item>
+<item>
+<title>Root/Route Alumni Exhibit</title>
+<link>https://calendar.missouri.edu/visual-studies/event/19790-rootroute-alumni-exhibit</link>
+<guid isPermaLink="false">a2d07b118b1eaef9ddaf</guid>
+<description>2026-10-09T00:00:00-05:00 · University of Missouri Events Calendar · Columbia</description>
 </item>
 <item>
 <title>Winter Lights &amp; Market</title>
@@ -137,112 +155,94 @@
 <description>2026-12-02T19:30:00-06:00 · Music Hall · Kansas City</description>
 </item>
 <item>
-<title>"Hamilton" &amp; the Last Two Decades of Broadway Musicals</title>
-<link>https://calendar.ku.edu/event/hamilton-the-last-two-decades-of-broadway-musicals</link>
-<guid isPermaLink="false">6f9ea9831030064b4dfb</guid>
-<description>2026-12-08T13:00:00-06:00 · Tallgrass Creek Retirement Community · Lawrence</description>
-</item>
-<item>
 <title>2026 Fall BFA Thesis &amp; BASA Senior Exhibitions</title>
 <link>https://events.unomaha.edu/event/2026-fall-bfa-thesis-basa-senior-exhibitions</link>
-<guid isPermaLink="false">ec4f08a279efce94f4c9</guid>
-<description>2026-12-08T10:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
+<guid isPermaLink="false">a1aa597d9d2fae3200a9</guid>
+<description>2026-12-09T10:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
 </item>
 <item>
-<title>2026 Post Election Conference: Kansas Panel</title>
-<link>https://calendar.ku.edu/event/2026-post-election-conference-kansas-panel</link>
-<guid isPermaLink="false">51c9bc304de7f43b6c38</guid>
-<description>2026-12-08T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+<title>2026 Post Election Conference: National Panel</title>
+<link>https://calendar.ku.edu/event/2026-post-election-conference-national-panel</link>
+<guid isPermaLink="false">13d120270d2c82c39479</guid>
+<description>2026-12-09T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
+</item>
+<item>
+<title>2026 Post Rock District Board Meeting Schedule</title>
+<link>https://events.k-state.edu/event/2026-post-rock-district-board-meeting-schedule</link>
+<guid isPermaLink="false">0e2554e22ab395a13ded</guid>
+<description>2026-12-09T00:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
 </item>
 <item>
 <title>2027 Boots, Brews, and BBBQ</title>
 <link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
-<guid isPermaLink="false">936150ab44bb67911a49</guid>
-<description>2026-12-08T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
+<guid isPermaLink="false">37824d487c7688f0d6c7</guid>
+<description>2026-12-09T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
 </item>
 <item>
-<title>A Celebration of the Natural and Cultural Heritage Grant Program</title>
-<link>https://www.watkinsmuseum.org/event/a-celebration-of-the-natural-and-cultural-heritage-grant-program/</link>
-<guid isPermaLink="false">565bc72e643aa7174bad</guid>
-<description>2026-12-08T18:00:00-06:00 · Watkins Museum of History · Lawrence</description>
+<title>26-27 Monthly USS Senate Meeting</title>
+<link>https://events.k-state.edu/event/26-27-uss-senate-meeting</link>
+<guid isPermaLink="false">5edb01cc34e3b1c16d91</guid>
+<description>2026-12-09T13:00:00-06:00 · Cottonwood Room, K-State Student Union · Manhattan</description>
 </item>
 <item>
-<title>ALE Student Showcase</title>
-<link>https://events.k-state.edu/event/ale-student-showcase</link>
-<guid isPermaLink="false">74239dd75b7a2066d5c7</guid>
-<description>2026-12-08T11:00:00-06:00 · Leadership Studies Building · Manhattan</description>
+<title>6:00 pm - 8:00 pm (2 lanes) - Short Course</title>
+<link>https://www.jcprd.com/Calendar.aspx?EID=21723</link>
+<guid isPermaLink="false">06cfd43a7e7c1ba8bf5a</guid>
+<description>2026-12-09T00:00:00-06:00 · 17251 W. 87th St. ParkwayLenexa, KS 66219 · Shawnee</description>
 </item>
 <item>
-<title>Acoustic Christmas 2026</title>
-<link>https://www.midlandkc.com/events/detail/1467429</link>
-<guid isPermaLink="false">88329ab670eaa207c066</guid>
-<description>2026-12-08T20:00:00-06:00 · The Midland · Kansas City</description>
+<title>780s Songwriters Circle</title>
+<link>https://lawrence.bibliocommons.com/events/6ad8d8552b40e729fed33018</link>
+<guid isPermaLink="false">dadbd705dbd6b3b20f89</guid>
+<description>2026-12-09T18:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>AFROTC</title>
+<link>https://calendar.ku.edu/event/afrotc-1997</link>
+<guid isPermaLink="false">c5a7330e484c0e40dc6b</guid>
+<description>2026-12-09T15:00:00-06:00 · Tennis Court 2 · Lawrence</description>
+</item>
+<item>
+<title>AFROTC</title>
+<link>https://calendar.ku.edu/event/afrotc-1046</link>
+<guid isPermaLink="false">40839534944fa3200a98</guid>
+<description>2026-12-09T15:00:00-06:00 · Tennis Court 1 · Lawrence</description>
+</item>
+<item>
+<title>AFROTC</title>
+<link>https://calendar.ku.edu/event/afrotc-471</link>
+<guid isPermaLink="false">dd81f426cd8ace6de8fb</guid>
+<description>2026-12-09T15:00:00-06:00 · Tennis Court 3 · Lawrence</description>
+</item>
+<item>
+<title>Adult Craft &amp; Hobby Time</title>
+<link>https://events.dbrl.org/event/17457768</link>
+<guid isPermaLink="false">e3a768d02a41c0930063</guid>
+<description>2026-12-09T14:00:00-06:00 · Callaway County Public Library · Columbia</description>
 </item>
 <item>
 <title>Advanced Pneumatic Conveying</title>
 <link>https://events.k-state.edu/event/advanced-pneumatic-conveying</link>
-<guid isPermaLink="false">a4d597d2b001690e08d9</guid>
-<description>2026-12-08T08:30:00-06:00 · K-State Olathe · Manhattan</description>
-</item>
-<item>
-<title>Agricultural Economics Ph.D. Dissertation Proposal - Abena Damuah</title>
-<link>https://events.k-state.edu/event/copy-of-agricultural-economics-phd-dissertation-proposal-margaret-lippsmeyer</link>
-<guid isPermaLink="false">b8f7a01e708c186aba63</guid>
-<description>2026-12-08T13:00:00-06:00 · Waters Hall · Manhattan</description>
-</item>
-<item>
-<title>Alpha Kappa Psi Chapter Meeting</title>
-<link>https://calendar.ku.edu/event/alpha-kappa-psi-chapter-meeting</link>
-<guid isPermaLink="false">e7b813527c819cdadf49</guid>
-<description>2026-12-08T18:00:00-06:00 · Dicus Family Auditorium, 1111 Capitol Federal Hall · Lawrence</description>
+<guid isPermaLink="false">3741cf0e0149d01fee9c</guid>
+<description>2026-12-09T08:30:00-06:00 · K-State Olathe · Manhattan</description>
 </item>
 <item>
 <title>America 250: The Pursuit of Happiness | Self-guided Gallery Tour</title>
 <link>https://events.k-state.edu/event/america-250-the-pursuit-of-happiness</link>
-<guid isPermaLink="false">be3884d92cc1d986ff94</guid>
-<description>2026-12-08T10:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
+<guid isPermaLink="false">39eb68efa9c37848663b</guid>
+<description>2026-12-09T10:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
 </item>
 <item>
 <title>American Ocarinas Before Zelda Exhibit</title>
 <link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
-<guid isPermaLink="false">5b9d49e36370ca87f0c8</guid>
-<description>2026-12-08T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>Annual BRW “Winter Wonderland” Holiday Display</title>
-<link>https://kcparks.org/event/annual-brw-winter-wonderland-holiday-display-2/</link>
-<guid isPermaLink="false">835bf81c80ef0432536a</guid>
-<description>2026-12-08T10:00:00-06:00 · Bruce R. Watkins Cultural Heritage Center · Kansas City</description>
-</item>
-<item>
-<title>Applied Learning Experiences (ALE) Student Showcase</title>
-<link>https://events.k-state.edu/event/applied-learning-experiences-ale-student-showcase</link>
-<guid isPermaLink="false">22ed8e37d7846eca37f9</guid>
-<description>2026-12-08T11:00:00-06:00 · Leadership Studies Building Town Hall, 1300 Mid-Campus Drive N , Manhattan , Kans 66506 , United States · Manhattan</description>
-</item>
-<item>
-<title>Art Studio</title>
-<link>https://thelibrary.libnet.info/event/17518973</link>
-<guid isPermaLink="false">69605c33f8f2ffa1c9ee</guid>
-<description>2026-12-08T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+<guid isPermaLink="false">0b0ce333028831165a96</guid>
+<description>2026-12-09T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
 </item>
 <item>
 <title>Aslyum to Institution</title>
-<link>https://tscpl.libnet.info/event/17637387</link>
-<guid isPermaLink="false">7e0a07aa764bf62f4745</guid>
-<description>2026-12-08T09:00:00-06:00 · Topeka Room · Topeka</description>
-</item>
-<item>
-<title>Author Event with Laurie L. Dove</title>
-<link>https://wichitalibrary.libnet.info/event/17991399</link>
-<guid isPermaLink="false">265f232ab5df20abec19</guid>
-<description>2026-12-08T18:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
-<title>Automation and Process Controls</title>
-<link>https://events.k-state.edu/event/automation-and-process-controls-12-2027</link>
-<guid isPermaLink="false">da281ef9fb7a11c02804</guid>
-<description>2026-12-08T08:30:00-06:00 · K-State Olathe · Manhattan</description>
+<link>https://tscpl.libnet.info/event/17637388</link>
+<guid isPermaLink="false">a15828d306f122294ccd</guid>
+<description>2026-12-09T09:00:00-06:00 · Topeka Room · Topeka</description>
 </item>
 </channel>
 </rss>
