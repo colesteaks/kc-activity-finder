@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Final Evaluation Period</title>
-<link>https://calendar.drake.edu/event/final_evaluation_period</link>
-<guid isPermaLink="false">6c9d36ca33890bdb31c5</guid>
-<description>2026-12-09T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
-<title>Journeys of Life: Through the Eyes of Mainframe Artists</title>
-<link>https://calendar.drake.edu/event/journeys-of-life-through-the-eyes-of-mainframe-artists</link>
-<guid isPermaLink="false">0fd667e3a8082fa2f141</guid>
-<description>2026-12-09T12:00:00-06:00 · Anderson Gallery · Des Moines</description>
-</item>
-<item>
 <title>Creative Aging: Studio Series (Ages 55+) – SOLD OUT</title>
 <link>https://desmoinesartcenter.org/event/creative-aging-studio-series-3/</link>
 <guid isPermaLink="false">cde39d8f1f40f64f5525</guid>
@@ -243,6 +231,18 @@
 <link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
 <guid isPermaLink="false">af631a6ae6c4dce4efaf</guid>
 <description>2026-12-25T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Museum Highlights Tour</title>
+<link>https://desmoinesartcenter.org/event/museum-highlights-tour-5/</link>
+<guid isPermaLink="false">8ac5da0f077cc7238011</guid>
+<description>2026-12-26T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Winter Break (classes do not meet)</title>
+<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
+<guid isPermaLink="false">e38e6504f70acfef3bf3</guid>
+<description>2026-12-26T00:00:00-06:00 · Drake University · Des Moines</description>
 </item>
 </channel>
 </rss>

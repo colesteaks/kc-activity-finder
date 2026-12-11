@@ -5,36 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Create A Holiday Card with Canva</title>
-<link>https://wichitalibrary.libnet.info/event/16673074</link>
-<guid isPermaLink="false">603da1b6a42bf0c9a268</guid>
-<description>2026-12-09T14:30:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
-<title>Crochet, Knitting, and Fiber Arts Group</title>
-<link>https://wichitalibrary.libnet.info/event/16593894</link>
-<guid isPermaLink="false">11cbc03fb133a5444301</guid>
-<description>2026-12-09T10:00:00-06:00 · Alford Branch Library · Wichita</description>
-</item>
-<item>
-<title>Family Pajama Storytime</title>
-<link>https://wichitalibrary.libnet.info/event/15028554</link>
-<guid isPermaLink="false">14977da8fe8f7e2158c6</guid>
-<description>2026-12-09T18:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
-</item>
-<item>
-<title>Read &amp; Rise Book Club</title>
-<link>https://wichitalibrary.libnet.info/event/16129229</link>
-<guid isPermaLink="false">2039fff6b732b535b883</guid>
-<description>2026-12-09T13:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
-</item>
-<item>
-<title>Rockwell WE ROCK Book Discussion Group</title>
-<link>https://wichitalibrary.libnet.info/event/15429375</link>
-<guid isPermaLink="false">9c34e6678d239ab7df0b</guid>
-<description>2026-12-09T13:00:00-06:00 · Rockwell Branch Library · Wichita</description>
-</item>
-<item>
 <title>A Perfectly Penguin Puppet Show</title>
 <link>https://wichitalibrary.libnet.info/event/16500213</link>
 <guid isPermaLink="false">e1f99950af45a8e8ddf8</guid>
@@ -243,6 +213,36 @@
 <link>https://wichitalibrary.libnet.info/event/16593897</link>
 <guid isPermaLink="false">3caf8a7fa4a3805499a5</guid>
 <description>2026-12-30T10:00:00-06:00 · Alford Branch Library · Wichita</description>
+</item>
+<item>
+<title>Indoor Snow Day</title>
+<link>https://wichitalibrary.libnet.info/event/16699209</link>
+<guid isPermaLink="false">90b91688adca172470e6</guid>
+<description>2026-12-30T14:30:00-06:00 · Westlink Branch Library · Wichita</description>
+</item>
+<item>
+<title>Noon Year's Eve Family Dance Party</title>
+<link>https://wichitalibrary.libnet.info/event/16688951</link>
+<guid isPermaLink="false">12ecf8fc5d46a6b6e111</guid>
+<description>2026-12-31T11:30:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Ring in the Noon Day</title>
+<link>https://wichitalibrary.libnet.info/event/16696793</link>
+<guid isPermaLink="false">6caf462cad18b34d86c3</guid>
+<description>2026-12-31T11:45:00-06:00 · Rockwell Branch Library · Wichita</description>
+</item>
+<item>
+<title>Teen Art Attack</title>
+<link>https://wichitalibrary.libnet.info/event/16700709</link>
+<guid isPermaLink="false">373acfa425664e7a1a0f</guid>
+<description>2026-12-31T14:00:00-06:00 · Westlink Branch Library · Wichita</description>
+</item>
+<item>
+<title>Teen NYE Vision Boards</title>
+<link>https://wichitalibrary.libnet.info/event/16500307</link>
+<guid isPermaLink="false">e93e414d5b9468850b9f</guid>
+<description>2026-12-31T13:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>

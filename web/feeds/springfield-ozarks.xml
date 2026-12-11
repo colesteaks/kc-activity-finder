@@ -5,72 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Baby Book Club</title>
-<link>https://thelibrary.libnet.info/event/17520324</link>
-<guid isPermaLink="false">e54df7c24bbb4024f45a</guid>
-<description>2026-12-09T09:30:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Book Discussion</title>
-<link>https://thelibrary.libnet.info/event/17358427</link>
-<guid isPermaLink="false">18dee068c074368b0726</guid>
-<description>2026-12-09T13:00:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>FilmStubs</title>
-<link>https://thelibrary.libnet.info/event/17499629</link>
-<guid isPermaLink="false">bd3f29d443f963de0c3d</guid>
-<description>2026-12-09T19:00:00-06:00 · Moxie Cinema · Springfield</description>
-</item>
-<item>
-<title>Holiday Horns</title>
-<link>https://thelibrary.libnet.info/event/17506663</link>
-<guid isPermaLink="false">8e4c04c68318f8f453db</guid>
-<description>2026-12-09T12:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Maker Space Open Studio</title>
-<link>https://thelibrary.libnet.info/event/17506154</link>
-<guid isPermaLink="false">f757974ecf5b2d26e52e</guid>
-<description>2026-12-09T13:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520691</link>
-<guid isPermaLink="false">d39ad9bb0ad30fbe5854</guid>
-<description>2026-12-09T10:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520213</link>
-<guid isPermaLink="false">d0647c28b29005f20354</guid>
-<description>2026-12-09T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520192</link>
-<guid isPermaLink="false">079ed7f1c9db6e8139cd</guid>
-<description>2026-12-09T10:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520839</link>
-<guid isPermaLink="false">c35bde4a222330928ff9</guid>
-<description>2026-12-09T11:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>The Wednesday Reading Club</title>
-<link>https://thelibrary.libnet.info/event/17358977</link>
-<guid isPermaLink="false">c8aaccf0f9c605653e92</guid>
-<description>2026-12-09T13:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520813</link>
-<guid isPermaLink="false">507f38e8db58e386b26d</guid>
-<description>2026-12-09T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
 <title>Book Discussion</title>
 <link>https://thelibrary.libnet.info/event/17475115</link>
 <guid isPermaLink="false">6c36b5e06d263a9cd2e4</guid>
@@ -111,12 +45,6 @@
 <link>https://thelibrary.libnet.info/event/17483670</link>
 <guid isPermaLink="false">a284343557e6d5cc1b8b</guid>
 <description>2026-12-10T14:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Predator Hunting:</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219345</link>
-<guid isPermaLink="false">9020715be02230304c4c</guid>
-<description>2026-12-10T18:00:00-06:00 · Andy Dalton Shooting Range · Ash Grove</description>
 </item>
 <item>
 <title>Racing to Read Storytime</title>
@@ -243,6 +171,78 @@
 <link>https://thelibrary.libnet.info/event/18078397</link>
 <guid isPermaLink="false">ab1f91a0bf074b609175</guid>
 <description>2026-12-12T13:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520462</link>
+<guid isPermaLink="false">0abff0ac9e78e4a40bb9</guid>
+<description>2026-12-12T11:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>STEAM Explorers</title>
+<link>https://thelibrary.libnet.info/event/17523951</link>
+<guid isPermaLink="false">513d423d0e69acd12ecf</guid>
+<description>2026-12-12T14:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Sit &amp; Stitch</title>
+<link>https://thelibrary.libnet.info/event/17516253</link>
+<guid isPermaLink="false">94fdf2116505514a9e88</guid>
+<description>2026-12-12T10:00:00-06:00 · Strafford Branch Library · Springfield</description>
+</item>
+<item>
+<title>Second Sunday Concert</title>
+<link>https://thelibrary.libnet.info/event/17504313</link>
+<guid isPermaLink="false">ce71782b9bdcf409f9df</guid>
+<description>2026-12-13T16:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Pajama Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520307</link>
+<guid isPermaLink="false">6d355dc590d5115f557d</guid>
+<description>2026-12-14T18:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Study Break</title>
+<link>https://thelibrary.libnet.info/event/17519127</link>
+<guid isPermaLink="false">0ca69ed18ebbc7e6a8c9</guid>
+<description>2026-12-14T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Art Exploration</title>
+<link>https://thelibrary.libnet.info/event/17524163</link>
+<guid isPermaLink="false">00c7526cee8e9b992810</guid>
+<description>2026-12-15T15:30:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Ash Grove Bibliophiles</title>
+<link>https://thelibrary.libnet.info/event/17358136</link>
+<guid isPermaLink="false">3c24b1a73b41ad9949da</guid>
+<description>2026-12-15T13:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Ash Grove Intermediate Choir Caroling</title>
+<link>https://thelibrary.libnet.info/event/17832274</link>
+<guid isPermaLink="false">5aece2cf0b2f54cd35e7</guid>
+<description>2026-12-15T10:00:00-06:00 · Ash Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Brentwood Literary Society</title>
+<link>https://thelibrary.libnet.info/event/17475140</link>
+<guid isPermaLink="false">18238595230ba1b5fc06</guid>
+<description>2026-12-15T18:30:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>Lobby Lit</title>
+<link>https://thelibrary.libnet.info/event/17367867</link>
+<guid isPermaLink="false">6bcba0ffdd2b840089df</guid>
+<description>2026-12-15T19:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Make Your Own Holiday Gift Wrap</title>
+<link>https://thelibrary.libnet.info/event/17485426</link>
+<guid isPermaLink="false">565c1690a98c8bbd7f87</guid>
+<description>2026-12-15T10:00:00-06:00 · Ash Grove Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>

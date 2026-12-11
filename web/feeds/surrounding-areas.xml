@@ -5,36 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Deer Hunting: Field to Freezer: Public Deer Field to Freezer - Marshfield</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222806</link>
-<guid isPermaLink="false">4025d32921c8b713176f</guid>
-<description>2026-12-09T18:00:00-06:00 · Marshfield High School · Kansas City</description>
-</item>
-<item>
-<title>Homeschool PE</title>
-<link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3815</link>
-<guid isPermaLink="false">d66ce5ea021b89551166</guid>
-<description>2026-12-09T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
-</item>
-<item>
-<title>Learn to Fish: Fishing in Winter (Virtual)</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222635</link>
-<guid isPermaLink="false">bb866d55f7431c0b8584</guid>
-<description>2026-12-10T12:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
-<title>Predator Hunting:</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219346</link>
-<guid isPermaLink="false">eea59951f1e6ad89d6c2</guid>
-<description>2026-12-10T18:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
-<title>Stream Team Programs: Stream Team Orientation &amp; Onboarding</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221037</link>
-<guid isPermaLink="false">349f6a795546cb76bc31</guid>
-<description>2026-12-10T19:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
 <title>Birds: Owl Prowl</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221769</link>
 <guid isPermaLink="false">85fe2c4b3c92d35cd130</guid>
@@ -137,12 +107,6 @@
 <description>2026-12-15T08:00:00-06:00 · Carrollton Career Center · Kansas City</description>
 </item>
 <item>
-<title>Nature Art: Wreath Making Class</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220882</link>
-<guid isPermaLink="false">89d529acf987077c9b1f</guid>
-<description>2026-12-15T17:30:00-06:00 · MDC Ozark Regional Office · Kansas City</description>
-</item>
-<item>
 <title>Hiking: Eagle Bluffs Conservation Area</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222177</link>
 <guid isPermaLink="false">0747ae182ea492ba6606</guid>
@@ -191,6 +155,12 @@
 <description>2026-12-17T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
 </item>
 <item>
+<title>Learn to Fish: Virtual Vice: Fly Tying at Home</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221028</link>
+<guid isPermaLink="false">b165053646fb90e84850</guid>
+<description>2026-12-17T18:00:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
 <title>Light Up Warrensburg Judging</title>
 <link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3817</link>
 <guid isPermaLink="false">7b618cee0d4c61b30927</guid>
@@ -207,6 +177,12 @@
 <link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3812</link>
 <guid isPermaLink="false">f75f41eb9eb7c9b438b3</guid>
 <description>2026-12-17T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
+</item>
+<item>
+<title>Wild Game Cooking: Hunting Series: Recipes and Wrap-up</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/214109</link>
+<guid isPermaLink="false">1d8ffb03d385643cd3da</guid>
+<description>2026-12-17T17:30:00-06:00 · Online only · Kansas City</description>
 </item>
 </channel>
 </rss>
