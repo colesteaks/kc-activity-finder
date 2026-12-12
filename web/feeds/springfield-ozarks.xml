@@ -5,78 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Book Discussion</title>
-<link>https://thelibrary.libnet.info/event/17475115</link>
-<guid isPermaLink="false">6c36b5e06d263a9cd2e4</guid>
-<description>2026-12-10T14:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Cocoa and Chill</title>
-<link>https://thelibrary.libnet.info/event/17519893</link>
-<guid isPermaLink="false">2c45b2b6890707415041</guid>
-<description>2026-12-10T16:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Crafter Space</title>
-<link>https://thelibrary.libnet.info/event/17518239</link>
-<guid isPermaLink="false">8c2a1f694ecb4e7fc88a</guid>
-<description>2026-12-10T18:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Crafternoon</title>
-<link>https://thelibrary.libnet.info/event/17520114</link>
-<guid isPermaLink="false">3022c756d1816ea93b81</guid>
-<description>2026-12-10T15:00:00-06:00 · Strafford Branch Library · Springfield</description>
-</item>
-<item>
-<title>Downtown Book Club</title>
-<link>https://thelibrary.libnet.info/event/17475038</link>
-<guid isPermaLink="false">3e7d11966ea395f9efbd</guid>
-<description>2026-12-10T18:00:00-06:00 · The Story House Bookstore · Springfield</description>
-</item>
-<item>
-<title>Game Day</title>
-<link>https://thelibrary.libnet.info/event/17518960</link>
-<guid isPermaLink="false">5a0e3ec9413eec2f535c</guid>
-<description>2026-12-10T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Gmail Basics</title>
-<link>https://thelibrary.libnet.info/event/17483670</link>
-<guid isPermaLink="false">a284343557e6d5cc1b8b</guid>
-<description>2026-12-10T14:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520903</link>
-<guid isPermaLink="false">a63bda5a79e2c962b241</guid>
-<description>2026-12-10T10:00:00-06:00 · Strafford Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520568</link>
-<guid isPermaLink="false">1663b4c37c622a3674e3</guid>
-<description>2026-12-10T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>STEAM Explorers: Homeschool Thursday</title>
-<link>https://thelibrary.libnet.info/event/17523942</link>
-<guid isPermaLink="false">74cabe8ab62b1b71563c</guid>
-<description>2026-12-10T14:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Sleepy Bears Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520603</link>
-<guid isPermaLink="false">02fef29bac542bf8c292</guid>
-<description>2026-12-10T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>The Brentwood Card Table</title>
-<link>https://thelibrary.libnet.info/event/17516013</link>
-<guid isPermaLink="false">29b0ce1577e9cbf8eabe</guid>
-<description>2026-12-10T09:30:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
 <title>Movie Afternoon</title>
 <link>https://thelibrary.libnet.info/event/17519058</link>
 <guid isPermaLink="false">9c4ba16d2531a7f21ab4</guid>
@@ -243,6 +171,78 @@
 <link>https://thelibrary.libnet.info/event/17485426</link>
 <guid isPermaLink="false">565c1690a98c8bbd7f87</guid>
 <description>2026-12-15T10:00:00-06:00 · Ash Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Microsoft Word Basics</title>
+<link>https://thelibrary.libnet.info/event/17483682</link>
+<guid isPermaLink="false">44084958136449ca3ae9</guid>
+<description>2026-12-15T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Pajama Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520491</link>
+<guid isPermaLink="false">9eaf1a8173f67ceaf74c</guid>
+<description>2026-12-15T18:30:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Preschool Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520273</link>
+<guid isPermaLink="false">2d7ae2cd965e4ace6ad9</guid>
+<description>2026-12-15T10:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520670</link>
+<guid isPermaLink="false">abf9fcbd91b0bf7cb421</guid>
+<description>2026-12-15T10:00:00-06:00 · Republic Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520933</link>
+<guid isPermaLink="false">a6986f69a93fb3e10f4e</guid>
+<description>2026-12-15T10:30:00-06:00 · Willard Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520430</link>
+<guid isPermaLink="false">7775c9ce17a957c7e5f9</guid>
+<description>2026-12-15T11:15:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Study Break</title>
+<link>https://thelibrary.libnet.info/event/17519128</link>
+<guid isPermaLink="false">4ac16a4dc98aef6c4e53</guid>
+<description>2026-12-15T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Teen Time</title>
+<link>https://thelibrary.libnet.info/event/17520134</link>
+<guid isPermaLink="false">b7d3cf490a20940bb826</guid>
+<description>2026-12-15T16:00:00-06:00 · Willard Branch Library · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520247</link>
+<guid isPermaLink="false">6dc3cea236f018cb3ae5</guid>
+<description>2026-12-15T09:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520357</link>
+<guid isPermaLink="false">ae97c720d18bbad103ef</guid>
+<description>2026-12-15T10:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Unfinished Objects</title>
+<link>https://thelibrary.libnet.info/event/17506693</link>
+<guid isPermaLink="false">9f62c8e25c2d158352e8</guid>
+<description>2026-12-15T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Comic Book Discussion</title>
+<link>https://thelibrary.libnet.info/event/17475098</link>
+<guid isPermaLink="false">a1080aa4b973188513e8</guid>
+<description>2026-12-16T18:00:00-06:00 · The Backlot at Alamo Drafthouse · Springfield</description>
 </item>
 </channel>
 </rss>

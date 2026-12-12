@@ -5,30 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Creative Aging: Studio Series (Ages 55+) – SOLD OUT</title>
-<link>https://desmoinesartcenter.org/event/creative-aging-studio-series-3/</link>
-<guid isPermaLink="false">cde39d8f1f40f64f5525</guid>
-<description>2026-12-10T14:00:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
-<title>Final Evaluation Period</title>
-<link>https://calendar.drake.edu/event/final_evaluation_period</link>
-<guid isPermaLink="false">78f46358ed484d457857</guid>
-<description>2026-12-10T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
-<title>Journeys of Life: Through the Eyes of Mainframe Artists</title>
-<link>https://calendar.drake.edu/event/journeys-of-life-through-the-eyes-of-mainframe-artists</link>
-<guid isPermaLink="false">7914561526dd6f8a9cc5</guid>
-<description>2026-12-10T12:00:00-06:00 · Anderson Gallery · Des Moines</description>
-</item>
-<item>
-<title>Upper Midwest Foodways &amp; Culinary Geography: Deep-Dish &amp; Tavern-Style Study</title>
-<link>https://calendar.drake.edu/event/upper-midwest-foodways-culinary-geography-deep-dish-tavern-style-study</link>
-<guid isPermaLink="false">9165663322867e0600ce</guid>
-<description>2026-12-10T14:00:00-06:00 · Olmsted Center &amp; Drake Campus Cultural Spaces · Des Moines</description>
-</item>
-<item>
 <title>2026 General Practice Review</title>
 <link>https://calendar.drake.edu/event/2026-general-practice-review</link>
 <guid isPermaLink="false">12aee102dec22c6750a5</guid>
@@ -243,6 +219,30 @@
 <link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
 <guid isPermaLink="false">e38e6504f70acfef3bf3</guid>
 <description>2026-12-26T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Winter Break (classes do not meet)</title>
+<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
+<guid isPermaLink="false">9a8588ef389bac70b41c</guid>
+<description>2026-12-27T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Winter Break (classes do not meet)</title>
+<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
+<guid isPermaLink="false">8515d005296393ce7c5a</guid>
+<description>2026-12-28T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Drake University Men's Basketball at Indiana State</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-indiana-state-8532</link>
+<guid isPermaLink="false">a73011d596e26bedd272</guid>
+<description>2026-12-29T00:00:00-06:00 · Terre Haute, Ind. · Des Moines</description>
+</item>
+<item>
+<title>Winter Break (classes do not meet)</title>
+<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
+<guid isPermaLink="false">cf7208b7eb7bf62d95c1</guid>
+<description>2026-12-29T00:00:00-06:00 · Drake University · Des Moines</description>
 </item>
 </channel>
 </rss>

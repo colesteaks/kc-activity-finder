@@ -5,46 +5,10 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Birds: Owl Prowl</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221769</link>
-<guid isPermaLink="false">85fe2c4b3c92d35cd130</guid>
-<description>2026-12-11T18:30:00-06:00 · Rockwoods Reservation · Kansas City</description>
-</item>
-<item>
-<title>Conservation Kids: You and Me under the Canopy: Wild Winter!</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222995</link>
-<guid isPermaLink="false">ccd4356b7f4deb28551a</guid>
-<description>2026-12-11T18:00:00-06:00 · Tower Grove Park-Stupp Center · Kansas City</description>
-</item>
-<item>
-<title>Game Utilization: First Steps in Buckskin Leather</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220740</link>
-<guid isPermaLink="false">ea440008461ceb53b589</guid>
-<description>2026-12-11T09:00:00-06:00 · Lost Valley Hatchery · Warsaw</description>
-</item>
-<item>
-<title>Mentored Trapping: Trapping clinic</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222327</link>
-<guid isPermaLink="false">410165e89a439da1d167</guid>
-<description>2026-12-11T18:00:00-06:00 · MDC Northeast Regional Office · Kansas City</description>
-</item>
-<item>
-<title>Prescribed Burning: Prescribed Burn Demonstration Field Day</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222974</link>
-<guid isPermaLink="false">f8f64c19c1e56a0d5bf1</guid>
-<description>2026-12-11T09:00:00-06:00 · USDA - Houston · Kansas City</description>
-</item>
-<item>
 <title>Deer Hunting: Field to Freezer: Beginner Venison Summer Sausage Masterclass</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220806</link>
 <guid isPermaLink="false">7c341d7363a29d0cfe76</guid>
 <description>2026-12-12T09:00:00-06:00 · Fredericktown High School · Kansas City</description>
-</item>
-<item>
-<title>Handgun: Basic Handgun Care and Cleaning</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/214933</link>
-<guid isPermaLink="false">2a3a7439e093581eb0d2</guid>
-<description>2026-12-12T08:30:00-06:00 · Lake City Shooting Range · Kansas City</description>
 </item>
 <item>
 <title>Mentored Game Bird Hunt: Youth Wing Shooting Program and Duck Hunt</title>
@@ -105,6 +69,12 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223418</link>
 <guid isPermaLink="false">dc76da2a5f1b9d26343c</guid>
 <description>2026-12-15T08:00:00-06:00 · Carrollton Career Center · Kansas City</description>
+</item>
+<item>
+<title>Nature Art: Wreath Making Class</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220882</link>
+<guid isPermaLink="false">89d529acf987077c9b1f</guid>
+<description>2026-12-15T17:30:00-06:00 · MDC Ozark Regional Office · Kansas City</description>
 </item>
 <item>
 <title>Hiking: Eagle Bluffs Conservation Area</title>
@@ -183,6 +153,24 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/214109</link>
 <guid isPermaLink="false">1d8ffb03d385643cd3da</guid>
 <description>2026-12-17T17:30:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Birds: Winter Waterfowl ID (Virtual Program)</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222530</link>
+<guid isPermaLink="false">17474511b14f39483add</guid>
+<description>2026-12-18T15:30:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Hiking: Ha Ha Tonka State Park</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222179</link>
+<guid isPermaLink="false">125f2815ebcd341453e6</guid>
+<description>2026-12-19T08:00:00-06:00 · Ha Ha Tonka State Park · Kansas City</description>
+</item>
+<item>
+<title>Small Game Hunting:</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219420</link>
+<guid isPermaLink="false">c7794450d6e34ace71d1</guid>
+<description>2026-12-19T09:00:00-06:00 · Online only · Kansas City</description>
 </item>
 </channel>
 </rss>

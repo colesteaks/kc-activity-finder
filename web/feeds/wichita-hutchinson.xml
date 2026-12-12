@@ -5,24 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>A Perfectly Penguin Puppet Show</title>
-<link>https://wichitalibrary.libnet.info/event/16500213</link>
-<guid isPermaLink="false">e1f99950af45a8e8ddf8</guid>
-<description>2026-12-10T10:30:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
-</item>
-<item>
-<title>Digital Books for Travel</title>
-<link>https://wichitalibrary.libnet.info/event/16673139</link>
-<guid isPermaLink="false">a0d4c02815f3f0d84004</guid>
-<description>2026-12-10T14:30:00-06:00 · Walters Branch Library · Wichita</description>
-</item>
-<item>
-<title>Teen Time: Creative Writing Club</title>
-<link>https://wichitalibrary.libnet.info/event/16688785</link>
-<guid isPermaLink="false">c2c043c2ca7783d1df3a</guid>
-<description>2026-12-10T17:30:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Pokémon Club</title>
 <link>https://wichitalibrary.libnet.info/event/16790588</link>
 <guid isPermaLink="false">be3686ca13c1a1c6e1cd</guid>
@@ -243,6 +225,24 @@
 <link>https://wichitalibrary.libnet.info/event/16500307</link>
 <guid isPermaLink="false">e93e414d5b9468850b9f</guid>
 <description>2026-12-31T13:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
+</item>
+<item>
+<title>Herb Fairies</title>
+<link>https://wichitalibrary.libnet.info/event/17457873</link>
+<guid isPermaLink="false">e3a3606be98062108b19</guid>
+<description>2027-01-02T13:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
+</item>
+<item>
+<title>Teen Advisory Board Meeting</title>
+<link>https://wichitalibrary.libnet.info/event/17525632</link>
+<guid isPermaLink="false">98ab3cebf6099704a6ba</guid>
+<description>2027-01-02T13:00:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Teen Book Club</title>
+<link>https://wichitalibrary.libnet.info/event/17525597</link>
+<guid isPermaLink="false">55e4db5195c9a90069f6</guid>
+<description>2027-01-02T15:30:00-06:00 · Advanced Learning Library · Wichita</description>
 </item>
 </channel>
 </rss>
