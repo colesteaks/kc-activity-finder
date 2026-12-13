@@ -23,12 +23,6 @@
 <description>2026-12-02T19:30:00-06:00 · Music Hall · Kansas City</description>
 </item>
 <item>
-<title>Have a Jolly Dolly Christmas Presented by ReeceNichols Lee’s Summit</title>
-<link>https://downtownls.org/event/have-a-jolly-dolly-christmas/</link>
-<guid isPermaLink="false">4b14233a468da00e4a3e</guid>
-<description>2026-12-11T17:00:00-06:00 · 224 SW Main Street, Lee’s Summit, MO 64063 · Lee's Summit</description>
-</item>
-<item>
 <title>Around Since the Dinosaurs</title>
 <link>https://kcparks.org/event/around-since-the-dinosaurs-3/</link>
 <guid isPermaLink="false">5f06d284b0f25cbebfa1</guid>
@@ -41,12 +35,6 @@
 <description>2026-12-12T12:00:00-06:00 · Kansas City Northern Miniature Railroad · Kansas City</description>
 </item>
 <item>
-<title>Family Storytime</title>
-<link>https://jocolibrary.bibliocommons.com/events/6a74b032cca66c2f00a8a317</link>
-<guid isPermaLink="false">d218ae4f53ef46ff4b43</guid>
-<description>2026-12-12T10:00:00-06:00 · Central Resource Library · Overland Park</description>
-</item>
-<item>
 <title>Holiday Party</title>
 <link>https://kcparks.org/event/holiday-party/</link>
 <guid isPermaLink="false">291a44904ea034f1add7</guid>
@@ -57,48 +45,6 @@
 <link>https://kcparks.org/event/holidazzle-2026/</link>
 <guid isPermaLink="false">669ef2ec0ed809b0efc6</guid>
 <description>2026-12-12T10:30:00-06:00 · Bruce R. Watkins Cultural Heritage Center · Kansas City</description>
-</item>
-<item>
-<title>Liberty Community Christmas Tree Delivery Day</title>
-<link>https://www.libertymissouri.gov/Calendar.aspx?EID=11158</link>
-<guid isPermaLink="false">ff20f68eb3441758252d</guid>
-<description>2026-12-12T00:00:00-06:00 · Liberty, MO 64068 · Liberty</description>
-</item>
-<item>
-<title>Little Acorns: Little Acorns: Night Tree</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221504</link>
-<guid isPermaLink="false">f388848cf1a42573c247</guid>
-<description>2026-12-12T13:00:00-06:00 · Burr Oak Woods Conservation Nature Center · Blue Springs</description>
-</item>
-<item>
-<title>Nature Art: Boughs of Natives</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222858</link>
-<guid isPermaLink="false">cac711a92aa4ea7389f3</guid>
-<description>2026-12-12T10:00:00-06:00 · Anita B. Gorman Conservation Discovery Center · Kansas City</description>
-</item>
-<item>
-<title>Nature Art: Boughs of Natives</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222859</link>
-<guid isPermaLink="false">5af02bd469061a95c70c</guid>
-<description>2026-12-12T11:30:00-06:00 · Anita B. Gorman Conservation Discovery Center · Kansas City</description>
-</item>
-<item>
-<title>Nature Art: Boughs of Natives</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222860</link>
-<guid isPermaLink="false">99cf5682ad019075a325</guid>
-<description>2026-12-12T13:00:00-06:00 · Anita B. Gorman Conservation Discovery Center · Kansas City</description>
-</item>
-<item>
-<title>Nature Art: Winter Wonderland Nature Art</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221503</link>
-<guid isPermaLink="false">2d32bc7fe1803c8c08f7</guid>
-<description>2026-12-12T10:00:00-06:00 · Burr Oak Woods Conservation Nature Center · Blue Springs</description>
-</item>
-<item>
-<title>Nebraska vs. Missouri</title>
-<link>https://www.t-mobilecenter.com/events/detail/nebmiz2026</link>
-<guid isPermaLink="false">d46718387ee114335392</guid>
-<description>2026-12-12T18:00:00-06:00 · T-Mobile Center · Kansas City</description>
 </item>
 <item>
 <title>Penguin March</title>
@@ -243,6 +189,60 @@
 <link>https://www.jcprd.com/Calendar.aspx?EID=16203</link>
 <guid isPermaLink="false">ad0b574bd4d314153a38</guid>
 <description>2026-12-15T00:00:00-06:00 · 11902 Lowell AveOverland Park, KS 66213 · Shawnee</description>
+</item>
+<item>
+<title>Reloading: Metallic Cartridge Reloading Basics</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222802</link>
+<guid isPermaLink="false">9be8551e382fb7bd9e78</guid>
+<description>2026-12-15T17:30:00-06:00 · Parma Woods Shooting Range · Parkville</description>
+</item>
+<item>
+<title>Rene Vaca &amp; That Mexican OT</title>
+<link>https://www.midlandkc.com/events/detail/1607995</link>
+<guid isPermaLink="false">ff18b1f3efad0707c848</guid>
+<description>2026-12-15T19:00:00-06:00 · The Midland · Kansas City</description>
+</item>
+<item>
+<title>Resume Workshop</title>
+<link>https://jocolibrary.bibliocommons.com/events/6a74af8788e9bf280035f0a5</link>
+<guid isPermaLink="false">a431e2349e3c56af52d9</guid>
+<description>2026-12-15T13:00:00-06:00 · Central Resource Library · Overland Park</description>
+</item>
+<item>
+<title>Toddler Storytime</title>
+<link>https://jocolibrary.bibliocommons.com/events/6a74af97c7e02e3d006e4e85</link>
+<guid isPermaLink="false">d6f2284c3f2e5bdcaeac</guid>
+<description>2026-12-15T09:30:00-06:00 · Leawood Pioneer Library · Overland Park</description>
+</item>
+<item>
+<title>Toddler Storytime</title>
+<link>https://jocolibrary.bibliocommons.com/events/6a74afe5cca66c2f00a8a2a4</link>
+<guid isPermaLink="false">85925264527d2cd7d532</guid>
+<description>2026-12-15T10:30:00-06:00 · Leawood Pioneer Library · Overland Park</description>
+</item>
+<item>
+<title>Winter Magic</title>
+<link>https://kcparks.org/event/winter-magic-26/</link>
+<guid isPermaLink="false">8236aa25ed95e5644a8e</guid>
+<description>2026-12-15T18:00:00-06:00 · Platte Purchase Park · Kansas City</description>
+</item>
+<item>
+<title>6:00 pm - 8:00 pm (2 lanes) - Short Course</title>
+<link>https://www.jcprd.com/Calendar.aspx?EID=21724</link>
+<guid isPermaLink="false">37714f9f0b11afc415e8</guid>
+<description>2026-12-16T00:00:00-06:00 · 17251 W. 87th St. ParkwayLenexa, KS 66219 · Shawnee</description>
+</item>
+<item>
+<title>Duplicate Bridge</title>
+<link>https://www.jcprd.com/Calendar.aspx?EID=16307</link>
+<guid isPermaLink="false">4a32a24377ec3bb1c009</guid>
+<description>2026-12-16T00:00:00-06:00 · 11902 Lowell Ave.Overland Park, KS 66213 · Shawnee</description>
+</item>
+<item>
+<title>Family Bingo</title>
+<link>https://jocolibrary.bibliocommons.com/events/6a74b1e988e9bf280035f2c0</link>
+<guid isPermaLink="false">3cf57030dbcd25d4b132</guid>
+<description>2026-12-16T18:00:00-06:00 · Monticello Library · Shawnee</description>
 </item>
 </channel>
 </rss>

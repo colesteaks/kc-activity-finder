@@ -5,36 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Deer Hunting: Field to Freezer: Beginner Venison Summer Sausage Masterclass</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220806</link>
-<guid isPermaLink="false">7c341d7363a29d0cfe76</guid>
-<description>2026-12-12T09:00:00-06:00 · Fredericktown High School · Kansas City</description>
-</item>
-<item>
-<title>Mentored Game Bird Hunt: Youth Wing Shooting Program and Duck Hunt</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220042</link>
-<guid isPermaLink="false">ed107f20f428feeb3571</guid>
-<description>2026-12-12T08:00:00-06:00 · Duck Creek Conservation Area · Kansas City</description>
-</item>
-<item>
-<title>Mentored Small Game Hunt: MDC Mentored Rabbit Hunt</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222664</link>
-<guid isPermaLink="false">7fc718f2d2b0e8d74fec</guid>
-<description>2026-12-12T08:00:00-06:00 · White River Trace Conservation Area · Kansas City</description>
-</item>
-<item>
-<title>Nature Art: Needle Felting Greeting Cards: Moths</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222996</link>
-<guid isPermaLink="false">d855e93b099c9d84d3ec</guid>
-<description>2026-12-12T10:00:00-06:00 · Tower Grove Park-Stupp Center · Kansas City</description>
-</item>
-<item>
-<title>Trapping: Beginners Trapping Clinic</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220879</link>
-<guid isPermaLink="false">78345cd9ab3bd38e9092</guid>
-<description>2026-12-12T08:00:00-06:00 · MDC Ozark Regional Office · Kansas City</description>
-</item>
-<item>
 <title>Birds: Backyard Birds in Winter and a Warm Cup of Cheer</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222663</link>
 <guid isPermaLink="false">f383f0df35b47c9777a0</guid>
@@ -167,10 +137,46 @@
 <description>2026-12-19T08:00:00-06:00 · Ha Ha Tonka State Park · Kansas City</description>
 </item>
 <item>
+<title>Mentored Small Game Hunt: Mentored Squirrel Hunt</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222814</link>
+<guid isPermaLink="false">7689cb3bcba37324cf83</guid>
+<description>2026-12-19T10:00:00-06:00 · Gallatin Conservation Area · Kansas City</description>
+</item>
+<item>
+<title>Nature Art: Art in the Park: Canvas, Cocoa, &amp; Cardinals!</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222994</link>
+<guid isPermaLink="false">b09bf87df670baca1c4f</guid>
+<description>2026-12-19T17:30:00-06:00 · Tower Grove Park-Stupp Center · Kansas City</description>
+</item>
+<item>
+<title>Predator Hunting: Raccoon Hunting - Squalling and Calling</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222698</link>
+<guid isPermaLink="false">1bbd5246dfa98d3dc131</guid>
+<description>2026-12-19T14:00:00-06:00 · Shawnee Trail Conservation Area · Kansas City</description>
+</item>
+<item>
 <title>Small Game Hunting:</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219420</link>
 <guid isPermaLink="false">c7794450d6e34ace71d1</guid>
 <description>2026-12-19T09:00:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Birds: Virtual: Winter Backyard Bird Watching</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222188</link>
+<guid isPermaLink="false">9c16d904d873d8b8246d</guid>
+<description>2026-12-21T08:30:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Hiking: Winter Solstice Walk</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222776</link>
+<guid isPermaLink="false">64ce36b04a90f3b9759b</guid>
+<description>2026-12-21T17:30:00-06:00 · Lafayette Park · Kansas City</description>
+</item>
+<item>
+<title>Mentored Game Bird Hunt: First Time Mentored Waterfowl Hunt</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220944</link>
+<guid isPermaLink="false">d12799340df3afd2b414</guid>
+<description>2026-12-21T17:00:00-06:00 · Four Rivers Conservation Area · Kansas City</description>
 </item>
 </channel>
 </rss>
