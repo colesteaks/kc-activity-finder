@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>3D Printing with the Bambu</title>
-<link>https://wichitalibrary.libnet.info/event/16673142</link>
-<guid isPermaLink="false">f60bde6f372a4ce2550c</guid>
-<description>2026-12-12T10:30:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
-<title>Painted Book Edges Watch Party: Holiday Edition</title>
-<link>https://wichitalibrary.libnet.info/event/16678813</link>
-<guid isPermaLink="false">477f6bcc6192326c7ff6</guid>
-<description>2026-12-12T14:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Reading Basics for Adults</title>
 <link>https://wichitalibrary.libnet.info/event/16558485</link>
 <guid isPermaLink="false">22c44647929a69374124</guid>
@@ -243,6 +231,18 @@
 <link>https://wichitalibrary.libnet.info/event/17525549</link>
 <guid isPermaLink="false">27b8ea87e80771ccc794</guid>
 <description>2027-01-03T14:00:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Curious Kids: Light and Color</title>
+<link>https://wichitalibrary.libnet.info/event/17521979</link>
+<guid isPermaLink="false">0e32033a4a4679da860d</guid>
+<description>2027-01-04T13:30:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Mini Makers</title>
+<link>https://wichitalibrary.libnet.info/event/17522093</link>
+<guid isPermaLink="false">e52e7d3bf7b6d448986c</guid>
+<description>2027-01-04T17:45:00-06:00 · Advanced Learning Library · Wichita</description>
 </item>
 </channel>
 </rss>

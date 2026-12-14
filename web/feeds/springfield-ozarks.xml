@@ -5,60 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Cardstock Cafe</title>
-<link>https://thelibrary.libnet.info/event/17499677</link>
-<guid isPermaLink="false">ed36493890295864baaa</guid>
-<description>2026-12-12T14:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Dungeons &amp; Dragons</title>
-<link>https://thelibrary.libnet.info/event/17520086</link>
-<guid isPermaLink="false">5e8521e80d33f80491fa</guid>
-<description>2026-12-12T14:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>Maker Space Open Studio</title>
-<link>https://thelibrary.libnet.info/event/17506171</link>
-<guid isPermaLink="false">24f6c1b104ed462c1497</guid>
-<description>2026-12-12T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Nature Adventures: Winter Wildflowers</title>
-<link>https://thelibrary.libnet.info/event/17524176</link>
-<guid isPermaLink="false">6af4a7e5bc4063c4ab17</guid>
-<description>2026-12-12T10:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Nature Adventures: Winter Wildflowers</title>
-<link>https://thelibrary.libnet.info/event/17519984</link>
-<guid isPermaLink="false">21ecb3551debcbebb3c2</guid>
-<description>2026-12-12T11:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>PRIVATE - Jorge Torres Party</title>
-<link>https://thelibrary.libnet.info/event/18078397</link>
-<guid isPermaLink="false">ab1f91a0bf074b609175</guid>
-<description>2026-12-12T13:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520462</link>
-<guid isPermaLink="false">0abff0ac9e78e4a40bb9</guid>
-<description>2026-12-12T11:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>STEAM Explorers</title>
-<link>https://thelibrary.libnet.info/event/17523951</link>
-<guid isPermaLink="false">513d423d0e69acd12ecf</guid>
-<description>2026-12-12T14:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Sit &amp; Stitch</title>
-<link>https://thelibrary.libnet.info/event/17516253</link>
-<guid isPermaLink="false">94fdf2116505514a9e88</guid>
-<description>2026-12-12T10:00:00-06:00 · Strafford Branch Library · Springfield</description>
-</item>
-<item>
 <title>Second Sunday Concert</title>
 <link>https://thelibrary.libnet.info/event/17504313</link>
 <guid isPermaLink="false">ce71782b9bdcf409f9df</guid>
@@ -243,6 +189,60 @@
 <link>https://thelibrary.libnet.info/event/17519129</link>
 <guid isPermaLink="false">4307182a3bd464692412</guid>
 <description>2026-12-16T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520814</link>
+<guid isPermaLink="false">f21c3e205ab27ea3ad83</guid>
+<description>2026-12-16T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>"Little Women"</title>
+<link>https://thelibrary.libnet.info/event/17516157</link>
+<guid isPermaLink="false">01f9ac6fefa16206a418</guid>
+<description>2026-12-17T18:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>Banned Book Club</title>
+<link>https://thelibrary.libnet.info/event/17474945</link>
+<guid isPermaLink="false">f8c0b00d8fa4b10ad1c3</guid>
+<description>2026-12-17T18:30:00-06:00 · Mother's Brewing Company - The Cufflink Room · Springfield</description>
+</item>
+<item>
+<title>Book Discussion</title>
+<link>https://thelibrary.libnet.info/event/17475150</link>
+<guid isPermaLink="false">5c326628ec285e898ab1</guid>
+<description>2026-12-17T16:00:00-06:00 · Strafford Branch Library · Springfield</description>
+</item>
+<item>
+<title>Ghost Stories for Christmas with Springfield Little Theatre</title>
+<link>https://thelibrary.libnet.info/event/17507977</link>
+<guid isPermaLink="false">dafb631735aa0fbe156d</guid>
+<description>2026-12-17T19:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Learn to Fish: Fly Tying - Session 4 - Marabou</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222229</link>
+<guid isPermaLink="false">ed3b161a9122647cc040</guid>
+<description>2026-12-17T18:00:00-06:00 · Shoal Creek Conservation Education Center · Joplin</description>
+</item>
+<item>
+<title>Microsoft Excel Basics</title>
+<link>https://thelibrary.libnet.info/event/17483699</link>
+<guid isPermaLink="false">d2e4514b7a7e94f632da</guid>
+<description>2026-12-17T14:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520904</link>
+<guid isPermaLink="false">a9dd00a0110964dddb2d</guid>
+<description>2026-12-17T10:00:00-06:00 · Strafford Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520569</link>
+<guid isPermaLink="false">17b889e428f8ac07b1c4</guid>
+<description>2026-12-17T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>
