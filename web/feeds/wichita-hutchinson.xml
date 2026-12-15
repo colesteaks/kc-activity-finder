@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Reading Basics for Adults</title>
-<link>https://wichitalibrary.libnet.info/event/16558485</link>
-<guid isPermaLink="false">22c44647929a69374124</guid>
-<description>2026-12-14T18:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
-<title>Rockwell's Mystery Book Club Discussion</title>
-<link>https://wichitalibrary.libnet.info/event/15429378</link>
-<guid isPermaLink="false">530fa8f6a0d4b161e5f2</guid>
-<description>2026-12-14T13:00:00-06:00 · Rockwell Branch Library · Wichita</description>
-</item>
-<item>
 <title>Pawsitively Handmade - Sew Cute Pet Toys</title>
 <link>https://wichitalibrary.libnet.info/event/16701816</link>
 <guid isPermaLink="false">780de40a0c7836173f41</guid>
@@ -243,6 +231,18 @@
 <link>https://wichitalibrary.libnet.info/event/17522093</link>
 <guid isPermaLink="false">e52e7d3bf7b6d448986c</guid>
 <description>2027-01-04T17:45:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Simple Scarves</title>
+<link>https://wichitalibrary.libnet.info/event/17525301</link>
+<guid isPermaLink="false">9a962265438559b4a8ef</guid>
+<description>2027-01-04T14:30:00-06:00 · Alford Branch Library · Wichita</description>
+</item>
+<item>
+<title>Teen Tea Time</title>
+<link>https://wichitalibrary.libnet.info/event/17504095</link>
+<guid isPermaLink="false">0b53eaf411054b56d151</guid>
+<description>2027-01-04T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
 </item>
 </channel>
 </rss>

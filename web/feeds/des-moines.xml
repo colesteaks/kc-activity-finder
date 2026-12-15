@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Art Spectrums</title>
-<link>https://desmoinesartcenter.org/event/art-spectrums/</link>
-<guid isPermaLink="false">463f9a735318b6ee3a37</guid>
-<description>2026-12-13T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
-<title>Drake University Women's Basketball at North Dakota</title>
-<link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-north-dakota</link>
-<guid isPermaLink="false">9f8752f4d83f5423a786</guid>
-<description>2026-12-13T13:00:00-06:00 · Grand Forks, N.D. · Des Moines</description>
-</item>
-<item>
 <title>Art Noir: Tinsel Tour</title>
 <link>https://desmoinesartcenter.org/event/art-noir-tinsel-tour/</link>
 <guid isPermaLink="false">0e37eaab3efcb665ffb0</guid>
@@ -111,12 +99,6 @@
 <link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-southern-illinois-624</link>
 <guid isPermaLink="false">fa54f3cb47d719a60e0d</guid>
 <description>2026-12-20T14:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
-</item>
-<item>
-<title>Family Art Workshop: Cardboard Gingerbread House</title>
-<link>https://desmoinesartcenter.org/event/family-art-workshop-cardboard-gingerbread-house/</link>
-<guid isPermaLink="false">3ae04e4aa26de0397912</guid>
-<description>2026-12-20T14:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 <item>
 <title>Drake University Men's Basketball vs Southern Illinois - Dad's Night Out</title>
@@ -243,6 +225,24 @@
 <link>https://calendar.drake.edu/event/j-term-housing-opens-jewett-hall</link>
 <guid isPermaLink="false">69315e5ebdd6819e2644</guid>
 <description>2027-01-03T13:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>J-term begins</title>
+<link>https://calendar.drake.edu/event/j-term_begins</link>
+<guid isPermaLink="false">73ac4776c52b77a3e151</guid>
+<description>2027-01-04T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Winter Break Housing Closes (Jewett Hall)</title>
+<link>https://calendar.drake.edu/event/winter-break-housing-closes-jewett-hall</link>
+<guid isPermaLink="false">5df2ebd3da5a4f8c78d2</guid>
+<description>2027-01-04T16:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Creative Aging: Gallery Series (Ages 55+)</title>
+<link>https://desmoinesartcenter.org/event/creative-aging-3/</link>
+<guid isPermaLink="false">ad41505534c018c89435</guid>
+<description>2027-01-05T12:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 </channel>
 </rss>

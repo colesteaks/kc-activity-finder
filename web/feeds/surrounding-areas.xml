@@ -5,40 +5,10 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Birds: Backyard Birds in Winter and a Warm Cup of Cheer</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222663</link>
-<guid isPermaLink="false">f383f0df35b47c9777a0</guid>
-<description>2026-12-14T12:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
-<title>Holiday Break Camp</title>
-<link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3811</link>
-<guid isPermaLink="false">4b7da941d2fbdf1a0f5a</guid>
-<description>2026-12-14T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
-</item>
-<item>
-<title>Holiday Break Camp Registration Deadline</title>
-<link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3810</link>
-<guid isPermaLink="false">610663a6e8e448fcc865</guid>
-<description>2026-12-14T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
-</item>
-<item>
-<title>Light Up Warrensburg Deadline</title>
-<link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3816</link>
-<guid isPermaLink="false">d9c3a4839ad81a70011d</guid>
-<description>2026-12-14T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
-</item>
-<item>
 <title>Game Utilization: Burger and Sausage Making</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222955</link>
 <guid isPermaLink="false">4d486cb0a587168e2129</guid>
 <description>2026-12-15T17:30:00-06:00 · August A Busch Shooting Range · Kansas City</description>
-</item>
-<item>
-<title>Mentored Trapping: Carrollton FFA</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223418</link>
-<guid isPermaLink="false">dc76da2a5f1b9d26343c</guid>
-<description>2026-12-15T08:00:00-06:00 · Carrollton Career Center · Kansas City</description>
 </item>
 <item>
 <title>Nature Art: Wreath Making Class</title>
@@ -75,18 +45,6 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222779</link>
 <guid isPermaLink="false">239a1dbc214852a1157f</guid>
 <description>2026-12-17T12:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
-<title>Birds: Winter Bird Hike</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222255</link>
-<guid isPermaLink="false">dfc926c90995ce2a79e2</guid>
-<description>2026-12-17T12:00:00-06:00 · Rockwoods Reservation · Kansas City</description>
-</item>
-<item>
-<title>Birds: Winter Bird ID</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222253</link>
-<guid isPermaLink="false">117a8763347722b7fb59</guid>
-<description>2026-12-17T10:00:00-06:00 · Rockwoods Reservation · Kansas City</description>
 </item>
 <item>
 <title>Holiday Festival</title>
@@ -177,6 +135,18 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220944</link>
 <guid isPermaLink="false">d12799340df3afd2b414</guid>
 <description>2026-12-21T17:00:00-06:00 · Four Rivers Conservation Area · Kansas City</description>
+</item>
+<item>
+<title>Birds: Folklore of Birds: Winter Edition</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223139</link>
+<guid isPermaLink="false">ebe6286325cae77f636a</guid>
+<description>2026-12-22T12:00:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Handgun: Handgun Care and Cleaning (Virtual)</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222956</link>
+<guid isPermaLink="false">fde422df111f752b250c</guid>
+<description>2026-12-22T17:30:00-06:00 · Online only · Kansas City</description>
 </item>
 </channel>
 </rss>
