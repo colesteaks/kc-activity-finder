@@ -5,36 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Art Noir: Tinsel Tour</title>
-<link>https://desmoinesartcenter.org/event/art-noir-tinsel-tour/</link>
-<guid isPermaLink="false">0e37eaab3efcb665ffb0</guid>
-<description>2026-12-15T17:30:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
-<title>Creative Aging: Gallery Series (Ages 55+)</title>
-<link>https://desmoinesartcenter.org/event/creative-aging-gallery-series-ages-55/</link>
-<guid isPermaLink="false">ef7999ae33dedd7553e7</guid>
-<description>2026-12-15T12:00:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
-<title>Drake University Men's Basketball at Evansville</title>
-<link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-evansville-6676</link>
-<guid isPermaLink="false">407960d7754d55384fac</guid>
-<description>2026-12-15T19:00:00-06:00 · Evansville, Ind. · Des Moines</description>
-</item>
-<item>
-<title>Drake University Women's Basketball at South Dakota</title>
-<link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-south-dakota</link>
-<guid isPermaLink="false">9e95346a1aea14f9caf4</guid>
-<description>2026-12-15T19:00:00-06:00 · Vermillion, S.D. · Des Moines</description>
-</item>
-<item>
-<title>Journeys of Life: Through the Eyes of Mainframe Artists</title>
-<link>https://calendar.drake.edu/event/journeys-of-life-through-the-eyes-of-mainframe-artists</link>
-<guid isPermaLink="false">78713b244a04e32365d6</guid>
-<description>2026-12-15T12:00:00-06:00 · Anderson Gallery · Des Moines</description>
-</item>
-<item>
 <title>Faculty &amp; Staff Holiday Cheer Event</title>
 <link>https://calendar.drake.edu/event/faculty-staff-holiday-cheer-event-3165</link>
 <guid isPermaLink="false">4288aa90f78f11c56afc</guid>
@@ -243,6 +213,36 @@
 <link>https://desmoinesartcenter.org/event/creative-aging-3/</link>
 <guid isPermaLink="false">ad41505534c018c89435</guid>
 <description>2027-01-05T12:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Men's Basketball vs Belmont - Camper Reunion Day/Boy Scout Night</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-belmont-4969</link>
+<guid isPermaLink="false">5d6212eefe75e8adeac7</guid>
+<description>2027-01-05T18:30:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Women's Basketball at Illinois State</title>
+<link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-illinois-state-4695</link>
+<guid isPermaLink="false">e2ca53afb32c9803d783</guid>
+<description>2027-01-07T18:00:00-06:00 · Normal, Ill. · Des Moines</description>
+</item>
+<item>
+<title>Gallery Talk: “Let Us Gather in a Flourishing Way,” featuring Artist Sarah Zapata with Senior Curator Laura Burkhalter</title>
+<link>https://desmoinesartcenter.org/event/gallery-talk-let-us-gather/</link>
+<guid isPermaLink="false">5de27f06cd48803d3a8b</guid>
+<description>2027-01-07T17:30:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Homeschool Day</title>
+<link>https://desmoinesartcenter.org/event/homeschool-day/</link>
+<guid isPermaLink="false">196de826aa10afde7e2c</guid>
+<description>2027-01-07T10:30:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Women's Basketball at UIC</title>
+<link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-uic-6241</link>
+<guid isPermaLink="false">9489a698379c46508abf</guid>
+<description>2027-01-09T14:00:00-06:00 · Chicago, Ill. · Des Moines</description>
 </item>
 </channel>
 </rss>
