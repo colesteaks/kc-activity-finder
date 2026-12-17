@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Crochet, Knitting, and Fiber Arts Group</title>
-<link>https://wichitalibrary.libnet.info/event/16593895</link>
-<guid isPermaLink="false">3a234449aa1a47dde03f</guid>
-<description>2026-12-16T10:00:00-06:00 · Alford Branch Library · Wichita</description>
-</item>
-<item>
 <title>Checkmate at the Library</title>
 <link>https://wichitalibrary.libnet.info/event/15615064</link>
 <guid isPermaLink="false">675d68c470f2b6239c83</guid>
@@ -243,6 +237,12 @@
 <link>https://wichitalibrary.libnet.info/event/17433800</link>
 <guid isPermaLink="false">f6cf279f31a0b8fad56e</guid>
 <description>2027-01-05T11:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
+</item>
+<item>
+<title>Puzzle Swap</title>
+<link>https://wichitalibrary.libnet.info/event/17531426</link>
+<guid isPermaLink="false">1b25d311574a556e293c</guid>
+<description>2027-01-05T17:00:00-06:00 · Westlink Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>

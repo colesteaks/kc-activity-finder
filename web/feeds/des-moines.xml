@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Faculty &amp; Staff Holiday Cheer Event</title>
-<link>https://calendar.drake.edu/event/faculty-staff-holiday-cheer-event-3165</link>
-<guid isPermaLink="false">4288aa90f78f11c56afc</guid>
-<description>2026-12-16T09:00:00-06:00 · Olmsted Center · Des Moines</description>
-</item>
-<item>
-<title>Journeys of Life: Through the Eyes of Mainframe Artists</title>
-<link>https://calendar.drake.edu/event/journeys-of-life-through-the-eyes-of-mainframe-artists</link>
-<guid isPermaLink="false">19a69c6ccc5af36ca855</guid>
-<description>2026-12-16T12:00:00-06:00 · Anderson Gallery · Des Moines</description>
-</item>
-<item>
 <title>Journeys of Life: Through the Eyes of Mainframe Artists</title>
 <link>https://calendar.drake.edu/event/journeys-of-life-through-the-eyes-of-mainframe-artists</link>
 <guid isPermaLink="false">4150ad60efb6a95171f3</guid>
@@ -45,6 +33,12 @@
 <link>https://calendar.drake.edu/event/drake-mens-basketball-kc-pre-game-gathering</link>
 <guid isPermaLink="false">3d54989c7f63cbaf6ed2</guid>
 <description>2026-12-18T15:00:00-06:00 · Pizza Bar - Kansas City Power &amp; Light District · Des Moines</description>
+</item>
+<item>
+<title>Member Double Discount Days</title>
+<link>https://desmoinesartcenter.org/event/holiday-member-double-discount/</link>
+<guid isPermaLink="false">0d028f7dd5b4fde36beb</guid>
+<description>2026-12-18T00:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 <item>
 <title>Guitars Under the Stars</title>
@@ -243,6 +237,12 @@
 <link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-uic-6241</link>
 <guid isPermaLink="false">9489a698379c46508abf</guid>
 <description>2027-01-09T14:00:00-06:00 · Chicago, Ill. · Des Moines</description>
+</item>
+<item>
+<title>Social Saturday: Let Us Disco</title>
+<link>https://desmoinesartcenter.org/event/social-saturday-let-us-disco/</link>
+<guid isPermaLink="false">003861bdca5a805789cb</guid>
+<description>2027-01-09T11:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 </channel>
 </rss>

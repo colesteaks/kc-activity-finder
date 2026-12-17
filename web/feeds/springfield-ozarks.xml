@@ -5,78 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Comic Book Discussion</title>
-<link>https://thelibrary.libnet.info/event/17475098</link>
-<guid isPermaLink="false">a1080aa4b973188513e8</guid>
-<description>2026-12-16T18:00:00-06:00 · The Backlot at Alamo Drafthouse · Springfield</description>
-</item>
-<item>
-<title>Exploring Genealogy</title>
-<link>https://thelibrary.libnet.info/event/17504390</link>
-<guid isPermaLink="false">44e5d7a69c123f049170</guid>
-<description>2026-12-16T10:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Hiking: Night Hike</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222518</link>
-<guid isPermaLink="false">96a11de457d161922181</guid>
-<description>2026-12-16T18:30:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
-</item>
-<item>
-<title>Maker Space Open Studio</title>
-<link>https://thelibrary.libnet.info/event/17506155</link>
-<guid isPermaLink="false">c10975167c6ecdf63e5d</guid>
-<description>2026-12-16T13:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Preschool Playtime</title>
-<link>https://thelibrary.libnet.info/event/17523695</link>
-<guid isPermaLink="false">4ce3d9c32cf83ca170da</guid>
-<description>2026-12-16T18:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520692</link>
-<guid isPermaLink="false">d70c87da229491c61859</guid>
-<description>2026-12-16T10:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520214</link>
-<guid isPermaLink="false">e53ff1cd1ab04ee07fda</guid>
-<description>2026-12-16T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520193</link>
-<guid isPermaLink="false">b4c35b419999df35956f</guid>
-<description>2026-12-16T10:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520840</link>
-<guid isPermaLink="false">71faf587b562fbdabf98</guid>
-<description>2026-12-16T11:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>Rosie Book Club</title>
-<link>https://thelibrary.libnet.info/event/17469786</link>
-<guid isPermaLink="false">f1508572c303637a89f5</guid>
-<description>2026-12-16T16:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Study Break</title>
-<link>https://thelibrary.libnet.info/event/17519129</link>
-<guid isPermaLink="false">4307182a3bd464692412</guid>
-<description>2026-12-16T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520814</link>
-<guid isPermaLink="false">f21c3e205ab27ea3ad83</guid>
-<description>2026-12-16T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
 <title>"Little Women"</title>
 <link>https://thelibrary.libnet.info/event/17516157</link>
 <guid isPermaLink="false">01f9ac6fefa16206a418</guid>
@@ -243,6 +171,78 @@
 <link>https://thelibrary.libnet.info/event/17520308</link>
 <guid isPermaLink="false">829334791d451e48268b</guid>
 <description>2026-12-21T18:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Teen Art Studio: Paper Making</title>
+<link>https://thelibrary.libnet.info/event/17518725</link>
+<guid isPermaLink="false">9853cbf82cbc85cad5c5</guid>
+<description>2026-12-21T18:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Winter Solstice Celebration</title>
+<link>https://thelibrary.libnet.info/event/17498984</link>
+<guid isPermaLink="false">8623e1e086d73c870b24</guid>
+<description>2026-12-21T14:00:00-06:00 · Fair Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Adaptations: Winter Wonderland Discovery Table</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222531</link>
+<guid isPermaLink="false">51bd3dc3957e2f5404ab</guid>
+<description>2026-12-22T08:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
+</item>
+<item>
+<title>Conservation Kids: Nature Crafts</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222532</link>
+<guid isPermaLink="false">4eb29e505f73e38f2921</guid>
+<description>2026-12-22T18:30:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
+</item>
+<item>
+<title>Pajama Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520492</link>
+<guid isPermaLink="false">2d60adf95adfb1c4f738</guid>
+<description>2026-12-22T18:30:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Preschool Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520274</link>
+<guid isPermaLink="false">018a520fcb735af47d0c</guid>
+<description>2026-12-22T10:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520671</link>
+<guid isPermaLink="false">c8c1881aca56b5f86d51</guid>
+<description>2026-12-22T10:00:00-06:00 · Republic Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520934</link>
+<guid isPermaLink="false">9b036598fcd5b57c9169</guid>
+<description>2026-12-22T10:30:00-06:00 · Willard Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520432</link>
+<guid isPermaLink="false">9584bbd179f328673431</guid>
+<description>2026-12-22T11:15:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520249</link>
+<guid isPermaLink="false">c9ec2fe26f267fadc1b1</guid>
+<description>2026-12-22T09:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520359</link>
+<guid isPermaLink="false">b98670ab3ceafccc8ca9</guid>
+<description>2026-12-22T10:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Conservation Families: Toddler Tales</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222544</link>
+<guid isPermaLink="false">19552ed15d55fc0106f7</guid>
+<description>2026-12-23T11:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 </channel>
 </rss>
