@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Checkmate at the Library</title>
-<link>https://wichitalibrary.libnet.info/event/15615064</link>
-<guid isPermaLink="false">675d68c470f2b6239c83</guid>
-<description>2026-12-17T18:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
-</item>
-<item>
-<title>Community Writing Workshop</title>
-<link>https://wichitalibrary.libnet.info/event/15458461</link>
-<guid isPermaLink="false">0bae553d23374f96af66</guid>
-<description>2026-12-17T18:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Lego Challenge</title>
 <link>https://wichitalibrary.libnet.info/event/16493992</link>
 <guid isPermaLink="false">a819710644009d033963</guid>
@@ -243,6 +231,18 @@
 <link>https://wichitalibrary.libnet.info/event/17531426</link>
 <guid isPermaLink="false">1b25d311574a556e293c</guid>
 <description>2027-01-05T17:00:00-06:00 · Westlink Branch Library · Wichita</description>
+</item>
+<item>
+<title>Teen Tea Time</title>
+<link>https://wichitalibrary.libnet.info/event/17504096</link>
+<guid isPermaLink="false">a533c19e1fd39f7c6e42</guid>
+<description>2027-01-05T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
+</item>
+<item>
+<title>Crochet, Knitting, and Fiber Arts Group</title>
+<link>https://wichitalibrary.libnet.info/event/17499114</link>
+<guid isPermaLink="false">eafc76b723f2fc3e0dd2</guid>
+<description>2027-01-06T10:00:00-06:00 · Alford Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>

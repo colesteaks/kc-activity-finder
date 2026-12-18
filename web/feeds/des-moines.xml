@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Journeys of Life: Through the Eyes of Mainframe Artists</title>
-<link>https://calendar.drake.edu/event/journeys-of-life-through-the-eyes-of-mainframe-artists</link>
-<guid isPermaLink="false">4150ad60efb6a95171f3</guid>
-<description>2026-12-17T12:00:00-06:00 · Anderson Gallery · Des Moines</description>
-</item>
-<item>
 <title>Drake University Men's Basketball vs Davidson</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-davidson</link>
 <guid isPermaLink="false">c570f257b988fc6b75a7</guid>
@@ -243,6 +237,12 @@
 <link>https://desmoinesartcenter.org/event/social-saturday-let-us-disco/</link>
 <guid isPermaLink="false">003861bdca5a805789cb</guid>
 <description>2027-01-09T11:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Men's Basketball vs Valparaiso</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-valparaiso-1013</link>
+<guid isPermaLink="false">56c590b789c4a2745e5e</guid>
+<description>2027-01-12T00:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
 </item>
 </channel>
 </rss>

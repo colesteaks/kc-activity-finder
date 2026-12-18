@@ -7,48 +7,6 @@
 <item>
 <title>2027 Spring UNO Art Gallery</title>
 <link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">56740ffc741203071914</guid>
-<description>2026-12-17T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
-</item>
-<item>
-<title>American Ocarinas Before Zelda Exhibit</title>
-<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
-<guid isPermaLink="false">c8a4a27743457ff17c3f</guid>
-<description>2026-12-17T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>Bookends &amp; Brushes</title>
-<link>https://omaha.bibliocommons.com/events/6acadb7c96ec3a003ad9c07b</link>
-<guid isPermaLink="false">1b0fd7abdb5e6daeb0b7</guid>
-<description>2026-12-17T15:00:00-06:00 · Central Library · Omaha</description>
-</item>
-<item>
-<title>English Conversation Group</title>
-<link>https://omaha.bibliocommons.com/events/68cd9b68bcdffd0b6496c68a</link>
-<guid isPermaLink="false">243bf49bfe8a13875143</guid>
-<description>2026-12-17T18:00:00-06:00 · Millard Branch · Omaha</description>
-</item>
-<item>
-<title>Page Turners Book Club</title>
-<link>https://omaha.bibliocommons.com/events/6acaf153035faf0033dbd7a1</link>
-<guid isPermaLink="false">b650a76489a729a2f1a3</guid>
-<description>2026-12-17T14:00:00-06:00 · Saddlebrook Branch · Omaha</description>
-</item>
-<item>
-<title>Retirement Reception Honoring Dr. Betty Love</title>
-<link>https://events.unomaha.edu/event/retirement-reception-honoring-dr-betty-love</link>
-<guid isPermaLink="false">430f6992850881fe54a1</guid>
-<description>2026-12-17T14:30:00-06:00 · Durham Science Center · Omaha</description>
-</item>
-<item>
-<title>Writes of Passage</title>
-<link>https://events.unomaha.edu/event/writes-of-passage</link>
-<guid isPermaLink="false">0b710cdad6abe6c43bfc</guid>
-<description>2026-12-17T19:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>2027 Spring UNO Art Gallery</title>
-<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
 <guid isPermaLink="false">55687ceab9abed7c7332</guid>
 <description>2026-12-18T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
 </item>
@@ -57,12 +15,6 @@
 <link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
 <guid isPermaLink="false">13e27af8b7a717315dff</guid>
 <description>2026-12-18T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>Baby Storytime</title>
-<link>https://omaha.bibliocommons.com/events/68cdaff64448c416641a6488</link>
-<guid isPermaLink="false">db742a8401e0f6ef78dd</guid>
-<description>2026-12-18T09:30:00-06:00 · Milton R. Abrahams Branch · Omaha</description>
 </item>
 <item>
 <title>Ballet Storytime</title>
@@ -233,16 +185,64 @@
 <description>2026-12-23T18:00:00-06:00 · South Omaha Library · Omaha</description>
 </item>
 <item>
-<title>Papio NRD: Terrestrial Animals</title>
-<link>https://omaha.bibliocommons.com/events/6acaf2499dbc2b002c8dcdab</link>
-<guid isPermaLink="false">06ea1b1eb3d6c6cd372b</guid>
-<description>2026-12-23T11:00:00-06:00 · Saddlebrook Branch · Omaha</description>
-</item>
-<item>
 <title>Read to a Dog</title>
 <link>https://omaha.bibliocommons.com/events/68cdb8853e4d0100648690ac</link>
 <guid isPermaLink="false">fc5daff2b4a97bf96ca9</guid>
 <description>2026-12-23T16:30:00-06:00 · Willa Cather Branch · Omaha</description>
+</item>
+<item>
+<title>Storytime</title>
+<link>https://omaha.bibliocommons.com/events/6ac57866ebad2200454396da</link>
+<guid isPermaLink="false">9c64749dd0df81a620bd</guid>
+<description>2026-12-23T10:30:00-06:00 · Downtown Branch · Omaha</description>
+</item>
+<item>
+<title>Storytime</title>
+<link>https://omaha.bibliocommons.com/events/6acaf14796ec3a003ad9c4c3</link>
+<guid isPermaLink="false">a98fcb9a598723fbbcd1</guid>
+<description>2026-12-23T18:00:00-06:00 · Saddlebrook Branch · Omaha</description>
+</item>
+<item>
+<title>Teen Hangout Special: Talk &amp; Tote</title>
+<link>https://omaha.bibliocommons.com/events/6acada5f9dbc2b002c8dc92b</link>
+<guid isPermaLink="false">5db0e642a570aa3b5052</guid>
+<description>2026-12-23T15:30:00-06:00 · Central Library · Omaha</description>
+</item>
+<item>
+<title>2027 Spring UNO Art Gallery</title>
+<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
+<guid isPermaLink="false">8228bbdb625aad1ac54d</guid>
+<description>2026-12-24T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
+</item>
+<item>
+<title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
+<link>https://events.unomaha.edu/event/holiday-closedown</link>
+<guid isPermaLink="false">5439b076d197e64df52e</guid>
+<description>2026-12-24T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
+</item>
+<item>
+<title>American Ocarinas Before Zelda Exhibit</title>
+<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
+<guid isPermaLink="false">735f3ae5834e0d552c96</guid>
+<description>2026-12-24T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
+</item>
+<item>
+<title>Storytime</title>
+<link>https://omaha.bibliocommons.com/events/696a5c5bc967cb41208237b2</link>
+<guid isPermaLink="false">deb60b0cacfb3830f34f</guid>
+<description>2026-12-24T10:30:00-06:00 · Willa Cather Branch · Omaha</description>
+</item>
+<item>
+<title>2027 Spring UNO Art Gallery</title>
+<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
+<guid isPermaLink="false">7e6710c6300f19d42b9d</guid>
+<description>2026-12-25T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
+</item>
+<item>
+<title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
+<link>https://events.unomaha.edu/event/holiday-closedown</link>
+<guid isPermaLink="false">736db7a063165268b6b5</guid>
+<description>2026-12-25T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
 </item>
 </channel>
 </rss>
