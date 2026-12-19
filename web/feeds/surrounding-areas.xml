@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Birds: Winter Waterfowl ID (Virtual Program)</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222530</link>
-<guid isPermaLink="false">17474511b14f39483add</guid>
-<description>2026-12-18T15:30:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
-<title>Mentored Small Game Hunt: Mentored Squirrel Hunt</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222814</link>
-<guid isPermaLink="false">7689cb3bcba37324cf83</guid>
-<description>2026-12-19T10:00:00-06:00 · Gallatin Conservation Area · Kansas City</description>
-</item>
-<item>
 <title>Nature Art: Art in the Park: Canvas, Cocoa, &amp; Cardinals!</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222994</link>
 <guid isPermaLink="false">b09bf87df670baca1c4f</guid>
@@ -27,12 +15,6 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222698</link>
 <guid isPermaLink="false">1bbd5246dfa98d3dc131</guid>
 <description>2026-12-19T14:00:00-06:00 · Shawnee Trail Conservation Area · Kansas City</description>
-</item>
-<item>
-<title>Small Game Hunting:</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219420</link>
-<guid isPermaLink="false">c7794450d6e34ace71d1</guid>
-<description>2026-12-19T09:00:00-06:00 · Online only · Kansas City</description>
 </item>
 <item>
 <title>Birds: Virtual: Winter Backyard Bird Watching</title>
@@ -47,12 +29,6 @@
 <description>2026-12-21T17:30:00-06:00 · Lafayette Park · Kansas City</description>
 </item>
 <item>
-<title>Mentored Game Bird Hunt: First Time Mentored Waterfowl Hunt</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/220944</link>
-<guid isPermaLink="false">d12799340df3afd2b414</guid>
-<description>2026-12-21T17:00:00-06:00 · Four Rivers Conservation Area · Kansas City</description>
-</item>
-<item>
 <title>Birds: Folklore of Birds: Winter Edition</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223139</link>
 <guid isPermaLink="false">ebe6286325cae77f636a</guid>
@@ -63,6 +39,24 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222956</link>
 <guid isPermaLink="false">fde422df111f752b250c</guid>
 <description>2026-12-22T17:30:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Small Game Hunting: Squirrel Hunting Clinic</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222848</link>
+<guid isPermaLink="false">cc0c99370a0b1ed56387</guid>
+<description>2026-12-28T16:00:00-06:00 · Hartell Conservation Area Classroom · Kansas City</description>
+</item>
+<item>
+<title>Small Game Hunting: Novice Squirrel Hunt</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222850</link>
+<guid isPermaLink="false">a0a0d6d54e977de4c384</guid>
+<description>2026-12-29T07:00:00-06:00 · McGee Family Conservation Area · Kansas City</description>
+</item>
+<item>
+<title>Wild Game Cooking: Squirrel Cooking and Cleaning</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222851</link>
+<guid isPermaLink="false">96ace91b112d1ce945ba</guid>
+<description>2026-12-29T16:00:00-06:00 · Hartell Conservation Area Classroom · Kansas City</description>
 </item>
 </channel>
 </rss>

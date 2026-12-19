@@ -47,60 +47,6 @@
 <description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
 </item>
 <item>
-<title>19th Annual Lighted Tractor Holiday Parade</title>
-<link>https://www.visitcolumbiamo.com/event/19th-annual-lighted-tractor-holiday-parade</link>
-<guid isPermaLink="false">291cbd8f3beeea21b738</guid>
-<description>2026-12-18T19:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>Adult Craft &amp; Hobby Time</title>
-<link>https://events.dbrl.org/event/17481186</link>
-<guid isPermaLink="false">031e5753378718c77c81</guid>
-<description>2026-12-18T14:00:00-06:00 · Southern Boone County Public Library · Columbia</description>
-</item>
-<item>
-<title>Bookmobile Stop at Battle Crossing</title>
-<link>https://events.dbrl.org/event/17520610</link>
-<guid isPermaLink="false">0c7680a192a9c4aa499c</guid>
-<description>2026-12-18T13:30:00-06:00 · Schnucks parking lot · Columbia</description>
-</item>
-<item>
-<title>Cookie Decorating for Adults of All Abilities</title>
-<link>https://events.dbrl.org/event/17524812</link>
-<guid isPermaLink="false">0249b5bedef5e1837a0b</guid>
-<description>2026-12-18T10:00:00-06:00 · Columbia Public Library · Columbia</description>
-</item>
-<item>
-<title>Dave &amp; Max at The Tasting Room</title>
-<link>https://www.visitcolumbiamo.com/event/dave-max-at-the-tasting-room</link>
-<guid isPermaLink="false">c1a3552c8735d018e4eb</guid>
-<description>2026-12-18T18:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>Device Advice and Tech Help Drop-in</title>
-<link>https://events.dbrl.org/event/17381201</link>
-<guid isPermaLink="false">7cb826ad619904baaf3a</guid>
-<description>2026-12-18T14:00:00-06:00 · Columbia Public Library · Columbia</description>
-</item>
-<item>
-<title>Healthy Eating for Older Adults</title>
-<link>https://events.dbrl.org/event/17524804</link>
-<guid isPermaLink="false">917738feb0708a3e6692</guid>
-<description>2026-12-18T15:00:00-06:00 · Callaway County Public Library · Columbia</description>
-</item>
-<item>
-<title>Little Acorns: A Bear Affair</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222200</link>
-<guid isPermaLink="false">d5b1f59aaebdc346f6e4</guid>
-<description>2026-12-18T10:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
-</item>
-<item>
-<title>Merry Ol’ Missouri: A Family Christmas Spectacular – Show 2</title>
-<link>https://www.visitcolumbiamo.com/event/merry-ol-missouri-a-family-christmas-spectacular-show-2</link>
-<guid isPermaLink="false">3752ce2e2852d68b1d88</guid>
-<description>2026-12-18T19:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
 <title>Columbia Farmers Market – Winter Season</title>
 <link>https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-5</link>
 <guid isPermaLink="false">ecb3126ad46a5917cdeb</guid>
@@ -243,6 +189,60 @@
 <link>https://events.dbrl.org/event/15498330</link>
 <guid isPermaLink="false">8746f9505cdd0cf725bc</guid>
 <description>2026-12-26T12:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Wildlife: Wild Winter Feeding</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222197</link>
+<guid isPermaLink="false">08cce8dd0ece447dfff8</guid>
+<description>2026-12-26T10:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
+</item>
+<item>
+<title>Device Advice and Tech Help Drop-in</title>
+<link>https://events.dbrl.org/event/17381203</link>
+<guid isPermaLink="false">d3a8828ac4e0492925d7</guid>
+<description>2026-12-29T14:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Family Game Day</title>
+<link>https://events.dbrl.org/event/17524898</link>
+<guid isPermaLink="false">1fafbef406f016af7b43</guid>
+<description>2026-12-29T09:30:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Family Game Day</title>
+<link>https://events.dbrl.org/event/17524899</link>
+<guid isPermaLink="false">cd1052a2f61337f19de4</guid>
+<description>2026-12-29T14:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Family Game Day</title>
+<link>https://events.dbrl.org/event/17524900</link>
+<guid isPermaLink="false">70e784220cb32d45b700</guid>
+<description>2026-12-29T17:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Learn to Fish: Introduction to Fly Tying</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222190</link>
+<guid isPermaLink="false">432a419de87f43feab2e</guid>
+<description>2026-12-29T10:30:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
+</item>
+<item>
+<title>Special Event: Holiday Happenings: Gifts of Conservation</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222181</link>
+<guid isPermaLink="false">ce4d884e3ff8151732fe</guid>
+<description>2026-12-29T10:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17456076</link>
+<guid isPermaLink="false">5bbdaa560aae357292f8</guid>
+<description>2026-12-30T11:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17456077</link>
+<guid isPermaLink="false">0e486e72284099406979</guid>
+<description>2026-12-30T12:00:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 </channel>
 </rss>

@@ -5,54 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Little Acorns: Winter in the Woods</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222741</link>
-<guid isPermaLink="false">d2612858fff19fa5328d</guid>
-<description>2026-12-18T10:30:00-06:00 · Shoal Creek Conservation Education Center · Joplin</description>
-</item>
-<item>
-<title>Meet at the Card Table</title>
-<link>https://thelibrary.libnet.info/event/17499103</link>
-<guid isPermaLink="false">b0e8a4cc2b880df4bc88</guid>
-<description>2026-12-18T12:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520293</link>
-<guid isPermaLink="false">48b63e56e91cff5f71a4</guid>
-<description>2026-12-18T10:30:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520431</link>
-<guid isPermaLink="false">072d2f55d22ed1db5ff8</guid>
-<description>2026-12-18T11:15:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Study Break</title>
-<link>https://thelibrary.libnet.info/event/17519131</link>
-<guid isPermaLink="false">d12afc25726441aaf7f1</guid>
-<description>2026-12-18T15:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Teen Night!</title>
-<link>https://thelibrary.libnet.info/event/17518661</link>
-<guid isPermaLink="false">c9b257048ee44e2b7b2f</guid>
-<description>2026-12-18T18:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520248</link>
-<guid isPermaLink="false">cfd7c427802383d3bb09</guid>
-<description>2026-12-18T09:30:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520358</link>
-<guid isPermaLink="false">417f16289539124943f7</guid>
-<description>2026-12-18T10:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
 <title>"The Muppet Christmas Carol" Sing-Along</title>
 <link>https://thelibrary.libnet.info/event/17523718</link>
 <guid isPermaLink="false">aac4923d076906c346bf</guid>
@@ -81,12 +33,6 @@
 <link>https://thelibrary.libnet.info/event/17520463</link>
 <guid isPermaLink="false">1fcb77a323e30939e923</guid>
 <description>2026-12-19T11:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Small Game Hunting:</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/219419</link>
-<guid isPermaLink="false">f32ad1f58f59b45e4961</guid>
-<description>2026-12-19T09:00:00-06:00 · Andy Dalton Shooting Range · Ash Grove</description>
 </item>
 <item>
 <title>Springfield Puzzle Club</title>
@@ -243,6 +189,60 @@
 <link>https://thelibrary.libnet.info/event/17368108</link>
 <guid isPermaLink="false">acb46dc4a1de81a589e2</guid>
 <description>2026-12-28T19:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Conservation Families: Toddler Tales</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222545</link>
+<guid isPermaLink="false">f2539532d46c4e0db41f</guid>
+<description>2026-12-29T11:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
+</item>
+<item>
+<title>Pajama Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520493</link>
+<guid isPermaLink="false">213e03bd59c1d8578659</guid>
+<description>2026-12-29T18:30:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Preschool Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520275</link>
+<guid isPermaLink="false">e60b07e068aabc31ef2b</guid>
+<description>2026-12-29T10:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520672</link>
+<guid isPermaLink="false">04260106d1caf78fc79d</guid>
+<description>2026-12-29T10:00:00-06:00 · Republic Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520935</link>
+<guid isPermaLink="false">5835b7a9cc49cc941125</guid>
+<description>2026-12-29T10:30:00-06:00 · Willard Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520433</link>
+<guid isPermaLink="false">eeac5567fd92134854c4</guid>
+<description>2026-12-29T11:15:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Sewing Crafternoon: Fingerless Gloves</title>
+<link>https://thelibrary.libnet.info/event/17524025</link>
+<guid isPermaLink="false">ef8239b23aca98b09744</guid>
+<description>2026-12-29T14:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520250</link>
+<guid isPermaLink="false">bfa3bf4a2c9be6f5f53f</guid>
+<description>2026-12-29T09:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520360</link>
+<guid isPermaLink="false">14363d9eadf01ac6e9a4</guid>
+<description>2026-12-29T10:00:00-06:00 · Library Station · Springfield</description>
 </item>
 </channel>
 </rss>

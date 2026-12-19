@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Lego Challenge</title>
-<link>https://wichitalibrary.libnet.info/event/16493992</link>
-<guid isPermaLink="false">a819710644009d033963</guid>
-<description>2026-12-18T13:30:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
-</item>
-<item>
-<title>Middle Grade Book Club</title>
-<link>https://wichitalibrary.libnet.info/event/16688921</link>
-<guid isPermaLink="false">3241e02dc3743a0d4e81</guid>
-<description>2026-12-18T16:30:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Create a Mini Book Ornament with Canva and Cricut</title>
 <link>https://wichitalibrary.libnet.info/event/16673270</link>
 <guid isPermaLink="false">d9eda2e6a710a0515b84</guid>
@@ -243,6 +231,18 @@
 <link>https://wichitalibrary.libnet.info/event/17499114</link>
 <guid isPermaLink="false">eafc76b723f2fc3e0dd2</guid>
 <description>2027-01-06T10:00:00-06:00 · Alford Branch Library · Wichita</description>
+</item>
+<item>
+<title>Mac Basics: Getting Started</title>
+<link>https://wichitalibrary.libnet.info/event/17439001</link>
+<guid isPermaLink="false">912071d3f770cd57b633</guid>
+<description>2027-01-06T14:30:00-06:00 · Walters Branch Library · Wichita</description>
+</item>
+<item>
+<title>Teen Tea Time</title>
+<link>https://wichitalibrary.libnet.info/event/17504097</link>
+<guid isPermaLink="false">bcea8cf08a4fecaa0c50</guid>
+<description>2027-01-06T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
 </item>
 </channel>
 </rss>

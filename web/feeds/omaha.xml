@@ -5,30 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>2027 Spring UNO Art Gallery</title>
-<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">55687ceab9abed7c7332</guid>
-<description>2026-12-18T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
-</item>
-<item>
-<title>American Ocarinas Before Zelda Exhibit</title>
-<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
-<guid isPermaLink="false">13e27af8b7a717315dff</guid>
-<description>2026-12-18T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>Ballet Storytime</title>
-<link>https://omaha.bibliocommons.com/events/6afc9dab92dc1500457c1fc2</link>
-<guid isPermaLink="false">72b77bd54261623b3303</guid>
-<description>2026-12-18T10:30:00-06:00 · Central Library · Omaha</description>
-</item>
-<item>
-<title>Winter Wonderland</title>
-<link>https://omaha.bibliocommons.com/events/6ac572bb901b02002cc09106</link>
-<guid isPermaLink="false">d0cdcc7a7d865f2d5674</guid>
-<description>2026-12-18T10:30:00-06:00 · Bess Johnson Elkhorn Branch · Omaha</description>
-</item>
-<item>
 <title>American Ocarinas Before Zelda Exhibit</title>
 <link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
 <guid isPermaLink="false">88588c040eb6c6f8837d</guid>
@@ -243,6 +219,30 @@
 <link>https://events.unomaha.edu/event/holiday-closedown</link>
 <guid isPermaLink="false">736db7a063165268b6b5</guid>
 <description>2026-12-25T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
+</item>
+<item>
+<title>American Ocarinas Before Zelda Exhibit</title>
+<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
+<guid isPermaLink="false">5f9757b9538121ce5658</guid>
+<description>2026-12-25T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
+</item>
+<item>
+<title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
+<link>https://events.unomaha.edu/event/holiday-closedown</link>
+<guid isPermaLink="false">8c8447759a3feb8ec977</guid>
+<description>2026-12-26T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
+</item>
+<item>
+<title>American Ocarinas Before Zelda Exhibit</title>
+<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
+<guid isPermaLink="false">fddd5eb474054b41ce50</guid>
+<description>2026-12-26T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
+</item>
+<item>
+<title>Kids Reading Club</title>
+<link>https://omaha.bibliocommons.com/events/6908faa80176055300ff3de7</link>
+<guid isPermaLink="false">f6a2278d756a86f4a6ca</guid>
+<description>2026-12-26T13:00:00-06:00 · Benson Branch · Omaha</description>
 </item>
 </channel>
 </rss>
