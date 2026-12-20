@@ -5,42 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>"The Muppet Christmas Carol" Sing-Along</title>
-<link>https://thelibrary.libnet.info/event/17523718</link>
-<guid isPermaLink="false">aac4923d076906c346bf</guid>
-<description>2026-12-19T10:30:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Make Do &amp; Mend</title>
-<link>https://thelibrary.libnet.info/event/17506950</link>
-<guid isPermaLink="false">34c062244923164815ce</guid>
-<description>2026-12-19T14:30:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Maker Space Open Studio</title>
-<link>https://thelibrary.libnet.info/event/17506172</link>
-<guid isPermaLink="false">7fb2af1f3d78baaf1efb</guid>
-<description>2026-12-19T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
-</item>
-<item>
-<title>Quilled Snowflakes</title>
-<link>https://thelibrary.libnet.info/event/17505620</link>
-<guid isPermaLink="false">6df2295dcaf0ca5b30b5</guid>
-<description>2026-12-19T14:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520463</link>
-<guid isPermaLink="false">1fcb77a323e30939e923</guid>
-<description>2026-12-19T11:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Springfield Puzzle Club</title>
-<link>https://thelibrary.libnet.info/event/17516176</link>
-<guid isPermaLink="false">fbb0a0072d707e91dced</guid>
-<description>2026-12-19T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
 <title>Glow-in-the-Dark Storytime</title>
 <link>https://thelibrary.libnet.info/event/17520873</link>
 <guid isPermaLink="false">f14aee1d6e4102c4f407</guid>
@@ -243,6 +207,42 @@
 <link>https://thelibrary.libnet.info/event/17520360</link>
 <guid isPermaLink="false">14363d9eadf01ac6e9a4</guid>
 <description>2026-12-29T10:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Amphibians and Reptiles: Snakes of Missouri</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222547</link>
+<guid isPermaLink="false">a06f4bb34e72641e3ab9</guid>
+<description>2026-12-30T14:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520694</link>
+<guid isPermaLink="false">b42e85dcd27162028408</guid>
+<description>2026-12-30T10:00:00-06:00 · Republic Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520216</link>
+<guid isPermaLink="false">749f85b938667793838c</guid>
+<description>2026-12-30T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520195</link>
+<guid isPermaLink="false">10f27b1123913e3ce639</guid>
+<description>2026-12-30T10:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520842</link>
+<guid isPermaLink="false">1238c40064b83e017504</guid>
+<description>2026-12-30T11:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>The Hunger Games Training Center</title>
+<link>https://thelibrary.libnet.info/event/17518403</link>
+<guid isPermaLink="false">68c9f17c395a70f7a983</guid>
+<description>2026-12-30T14:00:00-06:00 · Library Center · Springfield</description>
 </item>
 </channel>
 </rss>

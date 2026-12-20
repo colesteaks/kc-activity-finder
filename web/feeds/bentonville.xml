@@ -95,24 +95,6 @@
 <description>2026-12-18T10:15:00-06:00 · Frank Lloyd Wright House · Bentonville</description>
 </item>
 <item>
-<title>Bentonville Farmers Market - Indoor Season</title>
-<link>https://downtownbentonville.org/do/bentonville-farmers-market-indoor-season-1</link>
-<guid isPermaLink="false">918cc8850a41548654ea</guid>
-<description>2026-12-19T09:00:00-06:00 · Record · Bentonville</description>
-</item>
-<item>
-<title>Razorback Women's Basketball vs. Missouri State</title>
-<link>https://calendars.uark.edu/event/razorback-womens-basketball-vs-missouri-state</link>
-<guid isPermaLink="false">b095bb3e3a8596aef32b</guid>
-<description>2026-12-19T14:00:00-06:00 · (BWAR) Bud Walton Arena · Fayetteville</description>
-</item>
-<item>
-<title>Season Tickets</title>
-<link>https://calendars.uark.edu/event/season-tickets</link>
-<guid isPermaLink="false">c18e6334c5302b9f00fe</guid>
-<description>2026-12-19T18:00:00-06:00 · Off Campus · Fayetteville</description>
-</item>
-<item>
 <title>Winter Break Wonders</title>
 <link>https://crystalbridges.org/events/winter-break-wonders</link>
 <guid isPermaLink="false">5e0dae26ea63eb1595a8</guid>
@@ -123,18 +105,6 @@
 <link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
 <guid isPermaLink="false">f83d181ca35ce9f9eeb8</guid>
 <description>2026-12-20T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
-</item>
-<item>
-<title>Chuck Ramirez: Ordinary Wonders</title>
-<link>https://themomentary.org/calendar/chuck-ramirez-ordinary-wonders/</link>
-<guid isPermaLink="false">72dc1c70396a648e9ee6</guid>
-<description>2026-12-20T10:00:00-06:00 · The Momentary · Bentonville</description>
-</item>
-<item>
-<title>Lucy Sparrow: The Beginning of Convenience</title>
-<link>https://themomentary.org/calendar/lucy-sparrow-the-beginning-of-convenience/</link>
-<guid isPermaLink="false">0f8efed3349096c0a175</guid>
-<description>2026-12-20T00:00:00-06:00 · The Momentary · Bentonville</description>
 </item>
 <item>
 <title>Season Tickets</title>
@@ -243,6 +213,36 @@
 <link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
 <guid isPermaLink="false">4b74d52a57aac7f38435</guid>
 <description>2026-12-24T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+</item>
+<item>
+<title>Christmas Eve</title>
+<link>https://calendars.uark.edu/event/christmas-eve-1506</link>
+<guid isPermaLink="false">3f641524131de8319acf</guid>
+<description>2026-12-24T07:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+</item>
+<item>
+<title>Chuck Ramirez: Ordinary Wonders</title>
+<link>https://themomentary.org/calendar/chuck-ramirez-ordinary-wonders/</link>
+<guid isPermaLink="false">289d6e584e2fba100476</guid>
+<description>2026-12-24T10:00:00-06:00 · The Momentary · Bentonville</description>
+</item>
+<item>
+<title>Frank Lloyd Wright Tours - Guided</title>
+<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-guided-dec-24</link>
+<guid isPermaLink="false">73a9cc24cfff19dadf22</guid>
+<description>2026-12-24T10:00:00-06:00 · Frank Lloyd Wright House · Bentonville</description>
+</item>
+<item>
+<title>Frank Lloyd Wright Tours - Self-Guided</title>
+<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided-dec-24</link>
+<guid isPermaLink="false">c9375aba4bc06809c406</guid>
+<description>2026-12-24T10:00:00-06:00 · Frank Lloyd Wright House · Bentonville</description>
+</item>
+<item>
+<title>Grandma Moses: A Good Day’s Work</title>
+<link>https://crystalbridges.org/events/grandma-moses-a-good-days-work-dec-24</link>
+<guid isPermaLink="false">e61eb01f5b5eec34d967</guid>
+<description>2026-12-24T10:00:00-06:00 · Temporary Exhibition Gallery · Bentonville</description>
 </item>
 </channel>
 </rss>

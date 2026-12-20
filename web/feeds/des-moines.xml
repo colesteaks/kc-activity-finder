@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Guitars Under the Stars</title>
-<link>https://calendar.drake.edu/event/guitars-under-the-stars-619</link>
-<guid isPermaLink="false">7deb0c23b4a9e1bc12bd</guid>
-<description>2026-12-19T19:30:00-06:00 · Drake Municipal Observatory · Des Moines</description>
-</item>
-<item>
-<title>Museum Highlights Tour</title>
-<link>https://desmoinesartcenter.org/event/highlights-tour/</link>
-<guid isPermaLink="false">f15635359f0430eb3832</guid>
-<description>2026-12-19T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
 <title>Drake University Women's Basketball vs Southern Illinois - Grow the Game Day</title>
 <link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-southern-illinois-624</link>
 <guid isPermaLink="false">490f1d2624dfeec0e3d5</guid>
@@ -243,6 +231,18 @@
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-bradley-9909</link>
 <guid isPermaLink="false">40a285e80c1f060422c9</guid>
 <description>2027-01-16T00:00:00-06:00 · Peoria, Ill. · Des Moines</description>
+</item>
+<item>
+<title>Drake University Women's Basketball vs Belmont - National Girls and Women in Sports Day | Alumni Day</title>
+<link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-belmont-8094</link>
+<guid isPermaLink="false">2b2cb438fd9a3c3250b9</guid>
+<description>2027-01-16T14:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
+</item>
+<item>
+<title>Museum Highlights Tour</title>
+<link>https://desmoinesartcenter.org/event/museum-highlights-tour-4/</link>
+<guid isPermaLink="false">454a676c2a1eb222bb29</guid>
+<description>2027-01-16T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 </channel>
 </rss>
