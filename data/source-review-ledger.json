@@ -2818,8 +2818,8 @@
       "id": "2026-W52",
       "iso_week": "2026-W52",
       "started_at": "2026-12-21T14:15:37+00:00",
-      "updated_at": "2026-12-21T14:22:50.871100+00:00",
-      "status": "promoted_yield_pending",
+      "updated_at": "2026-12-21T14:34:52.663042+00:00",
+      "status": "completed",
       "base_commit": "a56ea37784e8d71f5e73b293e34ce2ff3fd12e01",
       "baseline": {
         "routes": 73,
@@ -2908,9 +2908,22 @@
         "validation": "Both normalized records validated and every offering spot-checked. Existing probe_sources.classify_response classifies cached known proposal bodies as discovery; live collect_source reviewed-capture guards establish usable extraction. No public inventory overwritten by a probe."
       },
       "observed_gains": {
-        "new_unique_offerings": 0,
-        "new_records": 0,
-        "note": "Local probes show two additions, not yet observed in daily Actions. No live category/format gain claimed until refresh."
+        "new_unique_offerings": 2,
+        "new_records": 2,
+        "formats": {
+          "evergreen": 1,
+          "program_catalog": 1
+        },
+        "new_format_types": 0,
+        "coverage_cell_changes": [
+          {
+            "region": "Kansas City metro",
+            "category": "fitness_wellness",
+            "before": "route_only",
+            "after": "collecting"
+          }
+        ],
+        "note": "Two distinct new canonical offering URLs, one evergreen and one program catalog, observed in the actual Actions inventory and deployed bundle. These formats already existed; no new format type claimed. Total inventory drift is independent of the exact two-source yield."
       },
       "daily_actions_before": {
         "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/50648767568",
@@ -2923,11 +2936,11 @@
         "reason": "Actual KC Daily roundup is December 18\u201320, while independent roundup is December 25\u201327. No matching current-edition benchmark was manufactured; November benchmark is expired."
       },
       "commit_urls": [
-        "https://github.com/colesteaks/kc-activity-finder/commit/dde021f8a1bf2438652a2eaf64282f4199e974f5"
+        "https://github.com/colesteaks/kc-activity-finder/commit/dde021f8a1bf2438652a2eaf64282f4199e974f5",
+        "https://github.com/colesteaks/kc-activity-finder/commit/9d50c151c18de9b2b1ecce548b00c611c24d4188"
       ],
       "pull_request_urls": [],
       "remaining_blockers": [
-        "Confirm the next actual Actions refresh and count these source IDs in its committed inventory.",
         "Need matching current KC Daily/independent editions for a renewed recall benchmark.",
         "No structured future Bentonville outdoor or Columbia camp dates established."
       ],
@@ -2936,7 +2949,36 @@
         "python_tests": 148,
         "node_tests": 30,
         "public_data_validator": "passed",
-        "diff_check": "passed"
+        "diff_check": "passed",
+        "release_archive_smoke_test": "passed on exact committed 9d50c151c18de9b2b1ecce548b00c611c24d4188",
+        "validation_ci_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/50821958999",
+        "validation_ci_result": "success",
+        "initial_ci_correction": "Initial release smoke rejected stale graph fingerprints in fictional examples. Regenerated the four examples with existing examples/build_demo.py; exact committed release smoke and subsequent CI passed. No parser change."
+      },
+      "daily_actions_after": {
+        "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/50821522532",
+        "head_commit": "1d0a7b3eafc5f0dd38aa4bb4b365f3c48f389d94",
+        "result": "success: test, collect and deploy",
+        "data_updated_at": "2026-12-21T08:28:46.264619-06:00",
+        "data_commit": "948b2d6fb3de380ff5a3d2c1af1ea63ff554f722",
+        "inventory_records": 6560,
+        "sources": [
+          {
+            "id": "crossroads-golf-bays",
+            "status": "checked",
+            "events": 1,
+            "errors": []
+          },
+          {
+            "id": "kc-zoo-indoor-overnights",
+            "status": "checked",
+            "events": 1,
+            "errors": []
+          }
+        ],
+        "public_bundle_url": "https://colesteaks.github.io/kc-activity-finder/bundle.min.json",
+        "public_bundle_exact_match": true,
+        "public_bundle_bytes": 961526
       }
     }
   ]
