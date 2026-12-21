@@ -2922,7 +2922,9 @@
         "next_review_after": "2026-12-24",
         "reason": "Actual KC Daily roundup is December 18\u201320, while independent roundup is December 25\u201327. No matching current-edition benchmark was manufactured; November benchmark is expired."
       },
-      "commit_urls": [],
+      "commit_urls": [
+        "https://github.com/colesteaks/kc-activity-finder/commit/dde021f8a1bf2438652a2eaf64282f4199e974f5"
+      ],
       "pull_request_urls": [],
       "remaining_blockers": [
         "Confirm the next actual Actions refresh and count these source IDs in its committed inventory.",
