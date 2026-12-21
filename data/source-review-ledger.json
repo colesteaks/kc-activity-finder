@@ -610,13 +610,12 @@
     {
       "url": "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors",
       "status": "deferred",
-      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
-      "next_review_after": "2026-12-14",
-      "reason": "Official city page verifies the 37 North partnership and broadly says all ages, but its linked months stop at September 2026. September PDF is 16,399,752 bytes and exceeded the browser size limit. Existing discovery adapter was probed individually: zero records, discovery-only, not a confirmed empty activity calendar. No future sessions, signup status or activity-specific ages invented.",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": "2027-01-04",
+      "reason": "City/37 North partnership verified again. Published linked activity months remain May\u2013September 2026; no future winter dates, signup windows or activity-specific eligibility established. Discovery route retained. No login/PDF-size-limit bypass.",
       "discovered_on": "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors",
       "evidence_urls": [
-        "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors",
-        "https://www.bentonville.ar.gov/DocumentCenter/View/20058"
+        "https://www.bentonville.ar.gov/1477/Bentonville-Outdoors"
       ],
       "registry_id": "bentonville-outdoors",
       "unique_offerings_added": 0,
@@ -707,6 +706,160 @@
         "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park"
       ],
       "registry_id": "rock-bridge-state-park",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.crossroadsgolfkc.com/golf",
+      "status": "accepted",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Official Kansas City venue and 1656 Washington St address verified. Permanent hourly simulator-bay offering; live reservations and child eligibility unknown. League signup panels have incomplete year/holiday information and were not turned into seasons. Individual live probe and schema validation passed; canonical URL absent from latest data inventory. One new unique offering; public daily yield pending.",
+      "discovered_on": "https://www.kcdaily.com/p/burgers-in-brookside",
+      "evidence_urls": [
+        "https://www.crossroadsgolfkc.com/golf"
+      ],
+      "registry_id": "crossroads-golf-bays",
+      "unique_offerings_added": 1,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://kansascityzoo.org/camp/overnight/indoor",
+      "status": "accepted",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Official Kansas City Zoo group overnight catalog; all four published indoor options state minimum age 3. Locations differ in season, end time, group price and capacity. Catalog has no confirmed session or available booking date; no recurrence calendar invented. Individual live probe and schema validation passed; canonical URL absent from latest data inventory. One new unique offering; public daily yield pending.",
+      "discovered_on": "https://kansascityzoo.org/events/",
+      "evidence_urls": [
+        "https://kansascityzoo.org/camp/overnight/indoor"
+      ],
+      "registry_id": "kc-zoo-indoor-overnights",
+      "unique_offerings_added": 1,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://crystalbridges.org/visit/nature-trails",
+      "status": "accepted",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Official page fetched and current hours checked. Existing regular hours and Christmas closure rules retained. Galleries, lobby, trails/grounds and Momentary Green access remain separate; no live-closure guarantee or new activity claimed.",
+      "discovered_on": "https://crystalbridges.org/visit/nature-trails",
+      "evidence_urls": [
+        "https://crystalbridges.org/visit/nature-trails"
+      ],
+      "registry_id": "crystal-trails",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://crystalbridges.org/visit",
+      "status": "accepted",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Official page fetched and current hours checked. Existing regular hours and Christmas closure rules retained. Galleries, lobby, trails/grounds and Momentary Green access remain separate; no live-closure guarantee or new activity claimed.",
+      "discovered_on": "https://crystalbridges.org/",
+      "evidence_urls": [
+        "https://crystalbridges.org/visit"
+      ],
+      "registry_id": "crystal-museum",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://themomentary.org/plan-your-visit",
+      "status": "accepted",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Official page fetched and current hours checked. Existing regular hours and Christmas closure rules retained. Galleries, lobby, trails/grounds and Momentary Green access remain separate; no live-closure guarantee or new activity claimed.",
+      "discovered_on": "https://themomentary.org/plan-your-visit/",
+      "evidence_urls": [
+        "https://themomentary.org/plan-your-visit/"
+      ],
+      "registry_id": "momentary",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://x.com/RobbHeineman/status/1816151366047252623?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1816151366047252623%7Ctwgr%5Eb1f5a9b83353b9baad0f31bbbd99a2a6f691d5b4%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fwww.bizjournals.com%2Fkansascity%2Fnews%2F2024%2F08%2F16%2Fhillcrest-golf-club-course-demolition-635-holdings.html",
+      "status": "rejected",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage, not visited: demolition/construction social-post lead with tracking parameters, not a verified operating activity or current participation source.",
+      "discovered_on": "https://www.kcdaily.com/p/seeing-green-red-kingdom",
+      "evidence_urls": [
+        "https://x.com/RobbHeineman/status/1816151366047252623?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E1816151366047252623%7Ctwgr%5Eb1f5a9b83353b9baad0f31bbbd99a2a6f691d5b4%7Ctwcon%5Es1_&ref_url=https%3A%2F%2Fwww.bizjournals.com%2Fkansascity%2Fnews%2F2024%2F08%2F16%2Fhillcrest-golf-club-course-demolition-635-holdings.html"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://ca.sports.yahoo.com/news/umkc-hopes-build-campus-arena-182012268.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAJE-LFKgyW31VSMgf8pctTWav_mL7jOtRpd1sP4aaeyJHfxoJ5XHzr6_uCEiicT_zyEzhLTLF8JS3XfQZKnXg4_YIm7ccGF038osXBKrkfDf8hMo8MYmnKy5_ACQSlOwJU8xCWeHjkFcN7Mkn2gO4O-u9EvKYPUbxlkaVYnMHnWS",
+      "status": "rejected",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage, not visited: secondary proposed-arena redevelopment story, not an organizer-maintained activity calendar or program. No current public access inferred.",
+      "discovered_on": "https://www.kcdaily.com/p/nhl-eyes-expansion-in-kc",
+      "evidence_urls": [
+        "https://ca.sports.yahoo.com/news/umkc-hopes-build-campus-arena-182012268.html?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAAJE-LFKgyW31VSMgf8pctTWav_mL7jOtRpd1sP4aaeyJHfxoJ5XHzr6_uCEiicT_zyEzhLTLF8JS3XfQZKnXg4_YIm7ccGF038osXBKrkfDf8hMo8MYmnKy5_ACQSlOwJU8xCWeHjkFcN7Mkn2gO4O-u9EvKYPUbxlkaVYnMHnWS"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://kcgoats.com/kc-goats-to-start-play-in-2024",
+      "status": "rejected",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Queue-only triage, not visited: 2024 launch-news URL is not a verified 2027 home schedule or season registration. A current team schedule may be investigated separately.",
+      "discovered_on": "https://www.kcdaily.com/p/lets-go-park",
+      "evidence_urls": [
+        "https://kcgoats.com/kc-goats-to-start-play-in-2024"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://nelson-atkins.org/art/exhibitions/hokusai-waves-of-inspiration-from-the-museum-of-fine-arts-boston",
+      "status": "rejected",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": null,
+      "reason": "Official exhibition page explicitly states September 21, 2024\u2013January 5, 2025. It is an expired exhibit, not a current winter 2026\u201327 opportunity. No reuse of the historical dates as this year.",
+      "discovered_on": "https://www.kcdaily.com/p/jurassic-kingdom-in-the-red-kingdom",
+      "evidence_urls": [
+        "https://nelson-atkins.org/art/exhibitions/hokusai-waves-of-inspiration-from-the-museum-of-fine-arts-boston"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://lawrenceartscenter.org/",
+      "status": "deferred",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": "2027-01-04",
+      "reason": "Official page shows Winter/Spring catalog, performances and exhibitions, but reviewed root did not establish complete venue hours. Do not copy event clock times into opening hours. Existing hours stay unknown; further class/season leaves remain for a future budget.",
+      "discovered_on": "https://lawrenceartscenter.org/",
+      "evidence_urls": [
+        "https://lawrenceartscenter.org/"
+      ],
+      "registry_id": "lawrence-arts",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.como.gov/parks-and-recreation/programs-registration",
+      "status": "deferred",
+      "reviewed_at": "2026-12-21T14:22:50.871100+00:00",
+      "next_review_after": "2027-01-04",
+      "reason": "Official programs index links Camp CoMo Kidz, adaptive programs and registration, but index alone supplies no verified 2027 camp participation dates, signup deadline or age evidence. Gap remains route-only. No complete camp record inferred.",
+      "discovered_on": "https://www.como.gov/parks-and-recreation/",
+      "evidence_urls": [
+        "https://www.como.gov/parks-and-recreation/programs-registration/"
+      ],
+      "registry_id": "columbia-programs",
       "unique_offerings_added": 0,
       "pull_request_url": null
     }
@@ -2659,6 +2812,129 @@
           "horizon_end": "2027-06-25"
         },
         "note": "Published maintenance files matched local blob hashes. Successful Pages deployment reused the prior data snapshot; zero fresh collection gain is claimed. PR #5 remains open with green CI."
+      }
+    },
+    {
+      "id": "2026-W52",
+      "iso_week": "2026-W52",
+      "started_at": "2026-12-21T14:15:37+00:00",
+      "updated_at": "2026-12-21T14:22:50.871100+00:00",
+      "status": "promoted_yield_pending",
+      "base_commit": "a56ea37784e8d71f5e73b293e34ce2ff3fd12e01",
+      "baseline": {
+        "routes": 73,
+        "records": 6658,
+        "unique_offerings": 4156,
+        "coverage_cells": {
+          "collecting": 90,
+          "route_only": 25,
+          "gap": 127
+        },
+        "activity_kinds": {
+          "date_range_unknown": 107,
+          "exhibit": 105,
+          "one_off": 6437,
+          "evergreen": 6,
+          "recurring_program": 1,
+          "program_catalog": 2
+        },
+        "stale_records": 1296,
+        "places": 43,
+        "unmapped_offerings": 3033,
+        "unreviewed_proposals": 5725
+      },
+      "main_snapshot_baseline": {
+        "routes": 73,
+        "records": 6717,
+        "unique_offerings": 3591,
+        "coverage_cells": {
+          "collecting": 101,
+          "route_only": 14,
+          "gap": 127
+        },
+        "activity_kinds": {
+          "date_range_unknown": 113,
+          "exhibit": 109,
+          "one_off": 6484,
+          "recurring_program": 3,
+          "evergreen": 6,
+          "program_catalog": 2
+        },
+        "stale_records": 351,
+        "places": 43,
+        "unmapped_offerings": 2315,
+        "unreviewed_proposals": 5284
+      },
+      "budgets": {
+        "candidate_links": 12,
+        "gap_searches": 6,
+        "page_visits": 24,
+        "link_depth": 2,
+        "links_per_host": 2,
+        "sources_to_promote": 5,
+        "adapter_pull_requests": 1,
+        "target_minutes": 30
+      },
+      "usage": {
+        "candidate_links": 12,
+        "gap_searches": 0,
+        "page_visits": 24,
+        "maximum_link_depth": 1,
+        "source_promotions": 2,
+        "adapter_pull_requests": 0
+      },
+      "budget_note": "11 successful source/sensor page reads, 11 repeated local-sandbox attempts denied before source access, and two live adapter probes; counted all attempts conservatively. Search connector unavailable, so zero broad searches; known first-party index/producer links were reviewed instead. Discovery stopped at the visit cap.",
+      "review_counts": {
+        "accepted": 5,
+        "rejected": 4,
+        "deferred": 3
+      },
+      "accepted_source_ids": [
+        "crossroads-golf-bays",
+        "kc-zoo-indoor-overnights"
+      ],
+      "place_changes": [
+        "crystal-museum",
+        "crystal-trails",
+        "momentary"
+      ],
+      "probe_result": {
+        "new_unique_offerings": 2,
+        "records": 2,
+        "formats": [
+          "evergreen",
+          "program_catalog"
+        ],
+        "validation": "Both normalized records validated and every offering spot-checked. Existing probe_sources.classify_response classifies cached known proposal bodies as discovery; live collect_source reviewed-capture guards establish usable extraction. No public inventory overwritten by a probe."
+      },
+      "observed_gains": {
+        "new_unique_offerings": 0,
+        "new_records": 0,
+        "note": "Local probes show two additions, not yet observed in daily Actions. No live category/format gain claimed until refresh."
+      },
+      "daily_actions_before": {
+        "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/50648767568",
+        "result": "success: test, collect and deploy",
+        "data_updated_at": "2026-12-20T10:16:29.098927-06:00"
+      },
+      "recall": {
+        "status": "deferred",
+        "next_review_after": "2026-12-24",
+        "reason": "Actual KC Daily roundup is December 18\u201320, while independent roundup is December 25\u201327. No matching current-edition benchmark was manufactured; November benchmark is expired."
+      },
+      "commit_urls": [],
+      "pull_request_urls": [],
+      "remaining_blockers": [
+        "Confirm the next actual Actions refresh and count these source IDs in its committed inventory.",
+        "Need matching current KC Daily/independent editions for a renewed recall benchmark.",
+        "No structured future Bentonville outdoor or Columbia camp dates established."
+      ],
+      "checks": {
+        "repository_validator": "passed",
+        "python_tests": 148,
+        "node_tests": 30,
+        "public_data_validator": "passed",
+        "diff_check": "passed"
       }
     }
   ]

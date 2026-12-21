@@ -2473,6 +2473,113 @@
       ],
       "reviewed_at": "2026-11-25",
       "collection_note": "Official MLB/MiLB Stats API home games for Wichita Wind Surge (teamId=3898)."
+    },
+    {
+      "region": "Kansas City metro",
+      "city": "Kansas City",
+      "kind": "organizer",
+      "format": "reviewed-capture",
+      "pattern": "/",
+      "max_details": 0,
+      "reviewed_at": "2026-12-21T14:20:12.367939+00:00",
+      "id": "crossroads-golf-bays",
+      "name": "Crossroads Golf KC simulator bays",
+      "url": "https://www.crossroadsgolfkc.com/golf",
+      "categories": [
+        "sports_participation",
+        "fitness_wellness"
+      ],
+      "activity_kinds": [
+        "evergreen"
+      ],
+      "required_text": [
+        "Book a bay by the hour.",
+        "Reservations open 10 days in advance.",
+        "1656 Washington St"
+      ],
+      "captures": [
+        {
+          "name": "Indoor simulator golf at Crossroads Golf KC",
+          "location": {
+            "name": "Crossroads Golf KC"
+          },
+          "description": "Trackman simulator bays at 1656 Washington St, Suite 100, Kansas City. Booking rates vary by day and time; confirm the provider booking calendar, age policies and capacity. League signup panels are separate from this permanent bay offering.",
+          "_schedule": {
+            "kind": "evergreen",
+            "start_date": null,
+            "end_date": null,
+            "note": "Permanent venue offering, not a confirmed reservation or an open time slot. Public opening hours and child eligibility remain unknown."
+          }
+        }
+      ],
+      "required_leaves": [
+        "specific participation dates and availability",
+        "registration versus participation dates",
+        "venue hours and seasonal exceptions",
+        "explicit age rules and pricing"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://www.kcdaily.com/p/burgers-in-brookside",
+          "relationship": "KC Daily producer lead; official venue page and footer address verified",
+          "observed_at": "2026-12-21T14:22:50.871100+00:00"
+        }
+      ]
+    },
+    {
+      "region": "Kansas City metro",
+      "city": "Kansas City",
+      "kind": "organizer",
+      "format": "reviewed-capture",
+      "pattern": "/",
+      "max_details": 0,
+      "reviewed_at": "2026-12-21T14:20:12.367939+00:00",
+      "id": "kc-zoo-indoor-overnights",
+      "name": "Kansas City Zoo indoor group overnights",
+      "url": "https://kansascityzoo.org/camp/overnight/indoor",
+      "categories": [
+        "nature_animals",
+        "camps",
+        "science_technology"
+      ],
+      "activity_kinds": [
+        "program_catalog"
+      ],
+      "required_text": [
+        "3 years and older",
+        "Helzberg Penguin Plaza",
+        "Sobela Ocean Aquarium",
+        "Book your Overnight!"
+      ],
+      "captures": [
+        {
+          "name": "Kansas City Zoo indoor group overnight program catalog",
+          "location": {
+            "name": "Kansas City Zoo & Aquarium"
+          },
+          "typicalAgeRange": "3+",
+          "description": "Organizer catalog for indoor group overnights, including Penguin Plaza and Sobela Ocean Aquarium. Published minimum age is 3. Locations have different seasonal patterns, group prices, capacity and ending times. A request/booking form is linked; specific dates and booking availability are not confirmed. This is a catalog, not an individual public overnight session.",
+          "_schedule": {
+            "kind": "program_catalog",
+            "start_date": null,
+            "end_date": null,
+            "note": "Review the organizer-linked booking form for a specific participation date, group arrangement and availability. Registration and booking windows are not activity dates."
+          }
+        }
+      ],
+      "required_leaves": [
+        "specific participation dates and availability",
+        "registration versus participation dates",
+        "venue hours and seasonal exceptions",
+        "explicit age rules and pricing"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://kansascityzoo.org/events/",
+          "relationship": "Existing first-party event route outbound link",
+          "observed_at": "2026-12-21T14:22:50.871100+00:00"
+        }
+      ]
     }
   ],
   "reviewed_at": "2026-11-25"

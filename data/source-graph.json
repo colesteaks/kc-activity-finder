@@ -1,7 +1,7 @@
 {
   "$schema": "../schemas/source-graph.schema.json",
   "version": 1,
-  "last_reviewed": "2026-11-25",
+  "last_reviewed": "2026-12-21",
   "seed_material": {
     "path": "data/primary-sources.txt",
     "preservation": "verbatim",
@@ -1262,6 +1262,76 @@
           "season schedule or exhibit run",
           "opening hours closures and exceptions",
           "registration deadline and participation commitment"
+        ]
+      }
+    },
+    {
+      "id": "crossroads-golf-bays",
+      "label": "Crossroads Golf KC simulator bays",
+      "canonical_url": "https://www.crossroadsgolfkc.com/golf",
+      "source_class": "event-organizer",
+      "roles": [
+        "first-party-sweep"
+      ],
+      "status": "active",
+      "coverage": [
+        "Kansas City metro"
+      ],
+      "provenance": {
+        "kind": "reviewed-supplement",
+        "discovered_on": "https://www.kcdaily.com/p/burgers-in-brookside",
+        "observed_relation": "Verified official producer page; guarded existing reviewed-capture adapter returned one schema-valid offering."
+      },
+      "verification": {
+        "last_checked": "2026-12-21",
+        "evidence_url": "https://www.crossroadsgolfkc.com/golf",
+        "collector_status": "verified-parser",
+        "captured_records": 1
+      },
+      "crawl": {
+        "entrypoints": [
+          "https://www.crossroadsgolfkc.com/golf"
+        ],
+        "sweep_targets": [
+          "specific participation dates and availability",
+          "registration versus participation dates",
+          "venue hours and seasonal exceptions",
+          "explicit age rules and pricing"
+        ]
+      }
+    },
+    {
+      "id": "kc-zoo-indoor-overnights",
+      "label": "Kansas City Zoo indoor group overnights",
+      "canonical_url": "https://kansascityzoo.org/camp/overnight/indoor",
+      "source_class": "event-organizer",
+      "roles": [
+        "first-party-sweep"
+      ],
+      "status": "active",
+      "coverage": [
+        "Kansas City metro"
+      ],
+      "provenance": {
+        "kind": "reviewed-supplement",
+        "discovered_on": "https://kansascityzoo.org/events/",
+        "observed_relation": "Verified official producer page; guarded existing reviewed-capture adapter returned one schema-valid offering."
+      },
+      "verification": {
+        "last_checked": "2026-12-21",
+        "evidence_url": "https://kansascityzoo.org/camp/overnight/indoor",
+        "collector_status": "verified-parser",
+        "captured_records": 1
+      },
+      "crawl": {
+        "entrypoints": [
+          "https://kansascityzoo.org/camp/overnight/indoor"
+        ],
+        "sweep_targets": [
+          "specific participation dates and availability",
+          "registration versus participation dates",
+          "venue hours and seasonal exceptions",
+          "explicit age rules and pricing"
         ]
       }
     }
