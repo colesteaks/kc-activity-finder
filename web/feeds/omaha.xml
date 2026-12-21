@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>American Ocarinas Before Zelda Exhibit</title>
-<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
-<guid isPermaLink="false">5fe3329040024d3f4333</guid>
-<description>2026-12-20T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>Omaha Men's Basketball vs Kent State University</title>
-<link>https://events.unomaha.edu/event/omaha-mens-basketball-vs-kent-state-university</link>
-<guid isPermaLink="false">7f2d3755f9c3c294f770</guid>
-<description>2026-12-20T18:00:00-06:00 · El Paso, TX · Omaha</description>
-</item>
-<item>
 <title>2027 Spring UNO Art Gallery</title>
 <link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
 <guid isPermaLink="false">a0cdf0fd2566f280ff21</guid>
@@ -53,7 +41,7 @@
 <description>2026-12-21T13:00:00-06:00 · Saddlebrook Branch · Omaha</description>
 </item>
 <item>
-<title>Omaha Men's Basketball vs Howard/UTEP</title>
+<title>Omaha Men's Basketball vs Howard University</title>
 <link>https://events.unomaha.edu/event/omaha-mens-basketball-vs-howardutep</link>
 <guid isPermaLink="false">7c4baca9300dd6d21aab</guid>
 <description>2026-12-21T00:00:00-06:00 · El Paso, TX · Omaha</description>
@@ -243,6 +231,18 @@
 <link>https://events.unomaha.edu/event/holiday-closedown</link>
 <guid isPermaLink="false">a1904684397cb28d33df</guid>
 <description>2026-12-28T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
+</item>
+<item>
+<title>American Ocarinas Before Zelda Exhibit</title>
+<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
+<guid isPermaLink="false">dc580a10e8de3a742e31</guid>
+<description>2026-12-28T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
+</item>
+<item>
+<title>Baby Storytime</title>
+<link>https://omaha.bibliocommons.com/events/68d1838b3e4d010064871b72</link>
+<guid isPermaLink="false">ee883b4157882a100bf1</guid>
+<description>2026-12-28T09:15:00-06:00 · Willa Cather Branch · Omaha</description>
 </item>
 </channel>
 </rss>

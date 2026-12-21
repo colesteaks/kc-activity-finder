@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Drake University Women's Basketball vs Southern Illinois - Grow the Game Day</title>
-<link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-southern-illinois-624</link>
-<guid isPermaLink="false">490f1d2624dfeec0e3d5</guid>
-<description>2026-12-20T02:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
-</item>
-<item>
-<title>Drake University Women's Basketball vs Southern Illinois - Grow the Game Day</title>
-<link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-southern-illinois-624</link>
-<guid isPermaLink="false">fa54f3cb47d719a60e0d</guid>
-<description>2026-12-20T14:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
-</item>
-<item>
 <title>Drake University Men's Basketball vs Southern Illinois - Dad's Night Out</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-southern-illinois-4228</link>
 <guid isPermaLink="false">d007abecac8874cb5fde</guid>
@@ -67,8 +55,8 @@
 <item>
 <title>Drake University Men's Basketball at Indiana State</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-indiana-state-8532</link>
-<guid isPermaLink="false">a73011d596e26bedd272</guid>
-<description>2026-12-29T00:00:00-06:00 · Terre Haute, Ind. · Des Moines</description>
+<guid isPermaLink="false">47475b5cce564c672902</guid>
+<description>2026-12-29T18:00:00-06:00 · Terre Haute, Ind. · Des Moines</description>
 </item>
 <item>
 <title>Winter Break (classes do not meet)</title>
@@ -103,8 +91,8 @@
 <item>
 <title>Drake University Men's Basketball at Murray State</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-murray-state-9089</link>
-<guid isPermaLink="false">b5515781fcecafaa088b</guid>
-<description>2027-01-01T00:00:00-06:00 · Murray, Ky. · Des Moines</description>
+<guid isPermaLink="false">bd4f60a4ade520e51093</guid>
+<description>2027-01-01T15:00:00-06:00 · Murray, Ky. · Des Moines</description>
 </item>
 <item>
 <title>Meal Plan Change Period Begins (Spring)</title>
@@ -243,6 +231,18 @@
 <link>https://desmoinesartcenter.org/event/museum-highlights-tour-4/</link>
 <guid isPermaLink="false">454a676c2a1eb222bb29</guid>
 <description>2027-01-16T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Men's Basketball at Illinois State</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-illinois-state-6042</link>
+<guid isPermaLink="false">f86ec694250f3f71aca6</guid>
+<description>2027-01-18T00:00:00-06:00 · Normal, Ill. · Des Moines</description>
+</item>
+<item>
+<title>Martin Luther King, Jr. Day (University Holiday)</title>
+<link>https://calendar.drake.edu/event/martin_luther_king_jr_day_university_holiday</link>
+<guid isPermaLink="false">ec8988d94c991cd8634f</guid>
+<description>2027-01-18T00:00:00-06:00 · Drake University · Des Moines</description>
 </item>
 </channel>
 </rss>
