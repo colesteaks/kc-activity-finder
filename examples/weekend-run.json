@@ -27,7 +27,7 @@
     "regional_wildcards": true,
     "filters": {}
   },
-  "graph_digest": "d478dace6c99b9998a1e694ac91a217a2b8d6916e7045a21ead17a3bf5901d0d",
+  "graph_digest": "1916cc11e132d552cb605667eb5634bd1d47e29a6039dd18d01734fd7d5853e6",
   "completed": [
     "source-graph",
     "deep-first-party-sweep",
@@ -373,6 +373,24 @@
     },
     {
       "node_id": "naturals-schedule",
+      "status": "checked",
+      "observed_at": "2030-09-05T12:00:00-05:00",
+      "visited_urls": [
+        "https://example.test/synthetic-route"
+      ],
+      "notes": "Synthetic sweep only; not a claim of live visits"
+    },
+    {
+      "node_id": "crossroads-golf-bays",
+      "status": "checked",
+      "observed_at": "2030-09-05T12:00:00-05:00",
+      "visited_urls": [
+        "https://example.test/synthetic-route"
+      ],
+      "notes": "Synthetic sweep only; not a claim of live visits"
+    },
+    {
+      "node_id": "kc-zoo-indoor-overnights",
       "status": "checked",
       "observed_at": "2030-09-05T12:00:00-05:00",
       "visited_urls": [
@@ -810,6 +828,6 @@
         }
       ]
     },
-    "digest": "b2ae09701cbecaa3150acf6ef3f57fd29c38461a3d98560dfe956594fa11f25c"
+    "digest": "41db101963af4af8f73fb8ab3969fa04f43a7403b3318d1aae433231d3339d19"
   }
 }

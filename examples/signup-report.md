@@ -68,6 +68,8 @@ Evidence: https://example.test/arts-campus/trail-photo-workshop (observed 2030-0
 - {"node_id": "wichita-wind-surge", "status": "checked", "observed_at": "2030-09-05T12:00:00-05:00", "visited_urls": ["https://example.test/synthetic-route"], "notes": "Synthetic sweep only; not a claim of live visits"}
 - {"node_id": "lawrence-library", "status": "checked", "observed_at": "2030-09-05T12:00:00-05:00", "visited_urls": ["https://example.test/synthetic-route"], "notes": "Synthetic sweep only; not a claim of live visits"}
 - {"node_id": "naturals-schedule", "status": "checked", "observed_at": "2030-09-05T12:00:00-05:00", "visited_urls": ["https://example.test/synthetic-route"], "notes": "Synthetic sweep only; not a claim of live visits"}
+- {"node_id": "crossroads-golf-bays", "status": "checked", "observed_at": "2030-09-05T12:00:00-05:00", "visited_urls": ["https://example.test/synthetic-route"], "notes": "Synthetic sweep only; not a claim of live visits"}
+- {"node_id": "kc-zoo-indoor-overnights", "status": "checked", "observed_at": "2030-09-05T12:00:00-05:00", "visited_urls": ["https://example.test/synthetic-route"], "notes": "Synthetic sweep only; not a claim of live visits"}
 
 ## Broader search coverage
 
