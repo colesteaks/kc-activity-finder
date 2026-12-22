@@ -5,30 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Glow-in-the-Dark Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520873</link>
-<guid isPermaLink="false">f14aee1d6e4102c4f407</guid>
-<description>2026-12-21T18:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>Pajama Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520308</link>
-<guid isPermaLink="false">829334791d451e48268b</guid>
-<description>2026-12-21T18:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Teen Art Studio: Paper Making</title>
-<link>https://thelibrary.libnet.info/event/17518725</link>
-<guid isPermaLink="false">9853cbf82cbc85cad5c5</guid>
-<description>2026-12-21T18:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Winter Solstice Celebration</title>
-<link>https://thelibrary.libnet.info/event/17498984</link>
-<guid isPermaLink="false">8623e1e086d73c870b24</guid>
-<description>2026-12-21T14:00:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
 <title>Adaptations: Winter Wonderland Discovery Table</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222531</link>
 <guid isPermaLink="false">51bd3dc3957e2f5404ab</guid>
@@ -243,6 +219,30 @@
 <link>https://thelibrary.libnet.info/event/17518403</link>
 <guid isPermaLink="false">68c9f17c395a70f7a983</guid>
 <description>2026-12-30T14:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520816</link>
+<guid isPermaLink="false">487b8a0ad226194f5714</guid>
+<description>2026-12-30T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>Wildlife: Nature Escape Room</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222761</link>
+<guid isPermaLink="false">77388aa4135577107ca7</guid>
+<description>2026-12-30T09:30:00-06:00 · Shoal Creek Conservation Education Center · Joplin</description>
+</item>
+<item>
+<title>Winter Crafternoon</title>
+<link>https://thelibrary.libnet.info/event/17524053</link>
+<guid isPermaLink="false">a77eb97ae554e51a2add</guid>
+<description>2026-12-30T14:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Libraries Closing Early</title>
+<link>https://thelibrary.libnet.info/event/14775127</link>
+<guid isPermaLink="false">84dc2da0005f74aaa46b</guid>
+<description>2026-12-31T17:00:00-06:00 · Library Center · Springfield</description>
 </item>
 </channel>
 </rss>

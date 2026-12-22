@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Winter Crafting</title>
-<link>https://wichitalibrary.libnet.info/event/16696289</link>
-<guid isPermaLink="false">7d691e3cb431ff1f4c94</guid>
-<description>2026-12-21T14:30:00-06:00 · Rockwell Branch Library · Wichita</description>
-</item>
-<item>
 <title>Christmas Puppet Show</title>
 <link>https://wichitalibrary.libnet.info/event/16699077</link>
 <guid isPermaLink="false">67227c733a66660e77e3</guid>
@@ -243,6 +237,12 @@
 <link>https://wichitalibrary.libnet.info/event/17504098</link>
 <guid isPermaLink="false">4794eb35dd5d9a3d0135</guid>
 <description>2027-01-07T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
+</item>
+<item>
+<title>Teen Dungeons &amp; Dragons</title>
+<link>https://wichitalibrary.libnet.info/event/17525728</link>
+<guid isPermaLink="false">c7a03f26b7945c296316</guid>
+<description>2027-01-08T16:00:00-06:00 · Advanced Learning Library · Wichita</description>
 </item>
 </channel>
 </rss>
