@@ -7,24 +7,6 @@
 <item>
 <title>2027 Spring UNO Art Gallery</title>
 <link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">cdb2475a4b64689932bb</guid>
-<description>2026-12-22T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
-</item>
-<item>
-<title>American Ocarinas Before Zelda Exhibit</title>
-<link>https://events.unomaha.edu/event/american-ocarinas-before-zelda-exhibit</link>
-<guid isPermaLink="false">fe11ea60bbd625a06515</guid>
-<description>2026-12-22T00:00:00-06:00 · Dr. C.C. and Mabel L. Criss Library · Omaha</description>
-</item>
-<item>
-<title>Tae Kwon Do</title>
-<link>https://omaha.bibliocommons.com/events/6acaf375035faf0033dbd7e9</link>
-<guid isPermaLink="false">b2173f4916d170d42ea8</guid>
-<description>2026-12-22T13:00:00-06:00 · South Omaha Library · Omaha</description>
-</item>
-<item>
-<title>2027 Spring UNO Art Gallery</title>
-<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
 <guid isPermaLink="false">a7aed5532f13e12c58ba</guid>
 <description>2026-12-23T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
 </item>
@@ -45,12 +27,6 @@
 <link>https://omaha.bibliocommons.com/events/68cdb8853e4d0100648690ac</link>
 <guid isPermaLink="false">fc5daff2b4a97bf96ca9</guid>
 <description>2026-12-23T16:30:00-06:00 · Willa Cather Branch · Omaha</description>
-</item>
-<item>
-<title>Storytime</title>
-<link>https://omaha.bibliocommons.com/events/6ac57866ebad2200454396da</link>
-<guid isPermaLink="false">9c64749dd0df81a620bd</guid>
-<description>2026-12-23T10:30:00-06:00 · Downtown Branch · Omaha</description>
 </item>
 <item>
 <title>Storytime</title>
@@ -243,6 +219,30 @@
 <link>https://omaha.bibliocommons.com/events/6acaf1ef96ec3a003ad9c4f9</link>
 <guid isPermaLink="false">49aa5644a91056db9ff2</guid>
 <description>2026-12-30T13:00:00-06:00 · Saddlebrook Branch · Omaha</description>
+</item>
+<item>
+<title>2027 Spring UNO Art Gallery</title>
+<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
+<guid isPermaLink="false">0fa603ccc74f2d018cb8</guid>
+<description>2026-12-31T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
+</item>
+<item>
+<title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
+<link>https://events.unomaha.edu/event/holiday-closedown</link>
+<guid isPermaLink="false">b382d870b6c0a010c191</guid>
+<description>2026-12-31T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
+</item>
+<item>
+<title>Omaha Men's Basketball vs Park (AZ.)</title>
+<link>https://events.unomaha.edu/event/omaha-mens-basketball-vs-park-az</link>
+<guid isPermaLink="false">58ac206d770157f069b5</guid>
+<description>2026-12-31T13:00:00-06:00 · Omaha, Neb., Baxter Arena · Omaha</description>
+</item>
+<item>
+<title>Storytime</title>
+<link>https://omaha.bibliocommons.com/events/696a5c5bc967cb41208237b3</link>
+<guid isPermaLink="false">6db64a0e46a40d8a99c9</guid>
+<description>2026-12-31T10:30:00-06:00 · Willa Cather Branch · Omaha</description>
 </item>
 </channel>
 </rss>

@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Drake University Men's Basketball vs Southern Illinois - Dad's Night Out</title>
-<link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-southern-illinois-4228</link>
-<guid isPermaLink="false">d007abecac8874cb5fde</guid>
-<description>2026-12-22T18:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
-</item>
-<item>
 <title>Winter Break (classes do not meet)</title>
 <link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
 <guid isPermaLink="false">416de4e1f6a41ea7b3fb</guid>
@@ -209,6 +203,12 @@
 <description>2027-01-14T00:00:00-06:00 · Capitol Hill Club · Des Moines</description>
 </item>
 <item>
+<title>Cowles Library Crafternoon: Quilled Snowflakes</title>
+<link>https://calendar.drake.edu/event/cowles-library-crafternoon-quilled-snowflakes</link>
+<guid isPermaLink="false">1764033b83c9c7632242</guid>
+<description>2027-01-15T12:00:00-06:00 · Cowles Library · Des Moines</description>
+</item>
+<item>
 <title>Drake Board of Trustees &amp; Alumni Reception - Atlanta</title>
 <link>https://calendar.drake.edu/event/drake-board-of-trustees-alumni-reception-atlanta</link>
 <guid isPermaLink="false">6977bf0c54918c25bb8c</guid>
@@ -233,16 +233,16 @@
 <description>2027-01-16T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 <item>
+<title>Gallery Talk: “A Portrait is a Mirror: New Objectivity”</title>
+<link>https://desmoinesartcenter.org/event/gallery-talk-a-portrait-is-a-mirror-new-objectivity/</link>
+<guid isPermaLink="false">cb8936ede14e397d6594</guid>
+<description>2027-01-17T13:30:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
 <title>Drake University Men's Basketball at Illinois State</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-illinois-state-6042</link>
 <guid isPermaLink="false">f86ec694250f3f71aca6</guid>
 <description>2027-01-18T00:00:00-06:00 · Normal, Ill. · Des Moines</description>
-</item>
-<item>
-<title>Martin Luther King, Jr. Day (University Holiday)</title>
-<link>https://calendar.drake.edu/event/martin_luther_king_jr_day_university_holiday</link>
-<guid isPermaLink="false">ec8988d94c991cd8634f</guid>
-<description>2027-01-18T00:00:00-06:00 · Drake University · Des Moines</description>
 </item>
 </channel>
 </rss>

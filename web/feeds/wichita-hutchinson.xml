@@ -5,24 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Christmas Puppet Show</title>
-<link>https://wichitalibrary.libnet.info/event/16699077</link>
-<guid isPermaLink="false">67227c733a66660e77e3</guid>
-<description>2026-12-22T10:30:00-06:00 · Westlink Branch Library · Wichita</description>
-</item>
-<item>
-<title>Teen Paint a Keepsake Box</title>
-<link>https://wichitalibrary.libnet.info/event/16693627</link>
-<guid isPermaLink="false">59d4d8ac134a51a41a02</guid>
-<description>2026-12-22T14:30:00-06:00 · Alford Branch Library · Wichita</description>
-</item>
-<item>
-<title>Teens Create: Chaos Embroidery</title>
-<link>https://wichitalibrary.libnet.info/event/16688726</link>
-<guid isPermaLink="false">cfddabba5c32d60edf93</guid>
-<description>2026-12-22T14:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Crochet, Knitting, and Fiber Arts Group</title>
 <link>https://wichitalibrary.libnet.info/event/16593896</link>
 <guid isPermaLink="false">285a136cd46548714fa3</guid>
@@ -243,6 +225,24 @@
 <link>https://wichitalibrary.libnet.info/event/17525728</link>
 <guid isPermaLink="false">c7a03f26b7945c296316</guid>
 <description>2027-01-08T16:00:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Teen Tea Time</title>
+<link>https://wichitalibrary.libnet.info/event/17504099</link>
+<guid isPermaLink="false">f2ef4d5b2f9649d3ef1c</guid>
+<description>2027-01-08T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
+</item>
+<item>
+<title>3D Printing Basics</title>
+<link>https://wichitalibrary.libnet.info/event/17363268</link>
+<guid isPermaLink="false">8617bf92934bf5e1850b</guid>
+<description>2027-01-09T10:30:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Breaking Free: Crafting Your Freelance Writing Career</title>
+<link>https://wichitalibrary.libnet.info/event/17516302</link>
+<guid isPermaLink="false">99c0557fd978779e9eb0</guid>
+<description>2027-01-09T12:30:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>
