@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Crochet, Knitting, and Fiber Arts Group</title>
-<link>https://wichitalibrary.libnet.info/event/16593896</link>
-<guid isPermaLink="false">285a136cd46548714fa3</guid>
-<description>2026-12-23T10:00:00-06:00 · Alford Branch Library · Wichita</description>
-</item>
-<item>
-<title>Third Place on 21st Street: Connecting Threads</title>
-<link>https://wichitalibrary.libnet.info/event/16419277</link>
-<guid isPermaLink="false">db3b3909da33c957401e</guid>
-<description>2026-12-23T16:30:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
-</item>
-<item>
 <title>Silent Book Club</title>
 <link>https://wichitalibrary.libnet.info/event/14985935</link>
 <guid isPermaLink="false">c1131184f375fc6105aa</guid>
@@ -243,6 +231,18 @@
 <link>https://wichitalibrary.libnet.info/event/17516302</link>
 <guid isPermaLink="false">99c0557fd978779e9eb0</guid>
 <description>2027-01-09T12:30:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
+</item>
+<item>
+<title>Life Hacks</title>
+<link>https://wichitalibrary.libnet.info/event/17533651</link>
+<guid isPermaLink="false">e78468f042f7b2898985</guid>
+<description>2027-01-09T13:00:00-06:00 · Westlink Branch Library · Wichita</description>
+</item>
+<item>
+<title>ReadICT Kickoff and Book Swap</title>
+<link>https://wichitalibrary.libnet.info/event/17502223</link>
+<guid isPermaLink="false">c7f0c4779898154e6f39</guid>
+<description>2027-01-09T11:00:00-06:00 · Advanced Learning Library · Wichita</description>
 </item>
 </channel>
 </rss>

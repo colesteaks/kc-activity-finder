@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T11:58:50.541322-06:00",
+  "generated_at": "2026-12-24T11:50:44.406123-06:00",
   "seed_sha256": "0a268fbfd2c4098c22795598bd4b11fa81809878f0928e9469945e1d479627d3",
   "authority": "data/source-graph.json",
   "approved_registry": "data/collection-sources.json",
@@ -5147,7 +5147,7 @@
     },
     {
       "from": "lawrence-arts",
-      "to_url": "https://lawrenceartscenter.org/event/roura-young-still-in-the-flow-moving-with-nature",
+      "to_url": "https://lawrenceartscenter.org/event/jennifer-nelson-on-circles",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://lawrenceartscenter.org/events-at-lawrence-arts-center/"
     },
@@ -5159,7 +5159,7 @@
     },
     {
       "from": "lawrence-arts",
-      "to_url": "https://lawrenceartscenter.org/event/jennifer-nelson-on-circles",
+      "to_url": "https://lawrenceartscenter.org/event/roura-young-still-in-the-flow-moving-with-nature",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://lawrenceartscenter.org/events-at-lawrence-arts-center/"
     },
@@ -5183,7 +5183,7 @@
     },
     {
       "from": "lawrence-arts",
-      "to_url": "https://lawrenceartscenter.org/event/black-lawrence-open-mic-2",
+      "to_url": "https://lawrenceartscenter.org/event/black-lawrence-feb27",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://lawrenceartscenter.org/events-at-lawrence-arts-center/"
     },
@@ -5382,12 +5382,6 @@
     {
       "from": "momentary",
       "to_url": "https://themomentary.org/calendar/sound-bath-experience-the-sacred-pause",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://themomentary.org/calendar/"
-    },
-    {
-      "from": "momentary",
-      "to_url": "https://tickets.crystalbridges-themomentary.org/99993/99994",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://themomentary.org/calendar/"
     },
@@ -5627,66 +5621,6 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-collection-highlights",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2026-drop-in-tour-women-in-the-arts",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-lights-and-market",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided-dec-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
@@ -5729,31 +5663,13 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/exhibition-tour-keith-haring-in-3d",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-collection-highlights",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2026-drop-in-tour-women-in-the-arts",
+      "to_url": "https://crystalbridges.org/events/exhibition-tour-keith-haring-in-3d",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -5783,6 +5699,24 @@
     },
     {
       "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/winter-lights-and-market",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
@@ -5795,7 +5729,25 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
+      "to_url": "https://crystalbridges.org/events/2026-drop-in-tour-women-in-the-arts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-collection-highlights",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -5807,7 +5759,37 @@
     },
     {
       "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/noon-years-eve",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -5844,6 +5826,12 @@
     {
       "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/2026-drop-in-tour-women-in-the-arts",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -5939,67 +5927,43 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination-dec-24?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection-dec-24?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d-dec-24?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work-dec-24?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided-dec-24?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided-dec-24?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-break-wonders?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2026-drop-in-tour-women-in-the-arts?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-collection-highlights?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-lights-and-market?visitStart=2026-12-23&visitEnd=2026-12-29&selectedDate=2026-12-23",
+      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture?visitStart=2026-12-24&visitEnd=2026-12-30&selectedDate=2026-12-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -6077,7 +6041,61 @@
     },
     {
       "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/film-feast-a-magical-evening-at-the-tiger-hotel",
+      "to_url": "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-mississippi-state",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/the-hooten-hallers-new-years-eve-show",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/new-years-feast-at-endwell-taverna",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/new-years-eve-on-the-blufftop",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -6132,78 +6150,6 @@
     {
       "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/new-years-eve-drag-show-at-hexagon-alley",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/the-hooten-hallers-new-years-eve-show",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-mississippi-state",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/new-years-feast-at-endwell-taverna",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/new-years-eve-on-the-blufftop",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -6293,6 +6239,24 @@
     },
     {
       "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-6",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/mizzou-mens-basketball-vs-kentucky",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
@@ -6329,7 +6293,7 @@
     },
     {
       "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-6",
+      "to_url": "https://www.visitcolumbiamo.com/event/mizzou-wrestling-vs-west-virginia",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -8105,13 +8069,13 @@
     },
     {
       "from": "weston-bend",
-      "to_url": "https://mostateparks.com/park/knob-noster-state-park",
+      "to_url": "https://mostateparks.com/park/wallace-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/weston-bend-state-park"
     },
     {
       "from": "weston-bend",
-      "to_url": "https://mostateparks.com/park/mark-twain-state-park",
+      "to_url": "https://mostateparks.com/park/crowder-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/weston-bend-state-park"
     },
@@ -12143,30 +12107,6 @@
     },
     {
       "from": "crystal-exhibits",
-      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/art-exhibitions"
-    },
-    {
-      "from": "crystal-exhibits",
-      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/art-exhibitions"
-    },
-    {
-      "from": "crystal-exhibits",
-      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/art-exhibitions"
-    },
-    {
-      "from": "crystal-exhibits",
-      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/art-exhibitions"
-    },
-    {
-      "from": "crystal-exhibits",
       "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work-dec-24",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/art-exhibitions"
@@ -12186,6 +12126,30 @@
     {
       "from": "crystal-exhibits",
       "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination-dec-24",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/art-exhibitions"
+    },
+    {
+      "from": "crystal-exhibits",
+      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/art-exhibitions"
+    },
+    {
+      "from": "crystal-exhibits",
+      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/art-exhibitions"
+    },
+    {
+      "from": "crystal-exhibits",
+      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/art-exhibitions"
+    },
+    {
+      "from": "crystal-exhibits",
+      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/art-exhibitions"
     },
@@ -12545,13 +12509,13 @@
     },
     {
       "from": "rock-bridge-state-park",
-      "to_url": "https://mostateparks.com/park/katy-trail-state-park",
+      "to_url": "https://mostateparks.com/park/rock-bridge-memorial-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park"
     },
     {
       "from": "rock-bridge-state-park",
-      "to_url": "https://mostateparks.com/historic-site/battle-island-mound-state-historic-site",
+      "to_url": "https://mostateparks.com/park/mark-twain-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park"
     },
@@ -14405,18 +14369,6 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/a-ruby-room-christmas",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/exhibits",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14430,30 +14382,6 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/listings/the-nelson-atkins-museum-of-art",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/health-wellness",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/art-bar-at-casual-animal",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/kid-centric",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/camp-winterview-at-the-view-session-1",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14489,6 +14417,30 @@
     },
     {
       "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/music-dance",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/dueling-pianos-2",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/festivals",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/evergy-festival-of-lights",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/holiday-activities",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14513,6 +14465,24 @@
     },
     {
       "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/free-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/jollys-holiday-pop-up",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/listings/grinders-kc-event-venue",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/holiday-activities",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14531,7 +14501,7 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/karaoke-night",
+      "to_url": "https://www.visitkc.com/events/karaoke-night-2",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14555,7 +14525,7 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/live-music-wednesdays",
+      "to_url": "https://www.visitkc.com/events/live-music-thursday",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14585,30 +14555,6 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/nightlife",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/mike-pagan-trio-2",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/free-events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/music-bingo-2",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/exhibits",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14622,30 +14568,6 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/listings/the-national-museum-of-toys-and-miniatures",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/kid-centric",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/preschool-age-play-times-at-bump-city",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/free-events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/rogue-writers-group-in-wolf-den",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14699,30 +14621,6 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/music-dance",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/spin-focus-the-allman-brothers-band-brothers-and-sisters",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/free-events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/game-night-and-tv-dinners",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/free-events",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14730,18 +14628,6 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/the-6th-annual-iron-christmas-at-iron-horse-bar-grill",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/the-great-christmas-cookie-bake-off",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14801,25 +14687,25 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/nightlife",
+      "to_url": "https://www.visitkc.com/events/type/special-events",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/border-brew-co-trivia-night-2",
+      "to_url": "https://www.visitkc.com/events/trivia-night-2",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "to_url": "https://www.visitkc.com/events/type/theatre",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/yayas-alpaca-farm-annual-christmas",
+      "to_url": "https://www.visitkc.com/events/werwulf-35mm",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14874,6 +14760,90 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/listings/the-nelson-atkins-museum-of-art",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/theatre",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/black-christmas",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/free-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/christmas-in-the-park",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/listings/jackson-county-parks-rec",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/copy-of-bar-north-pole",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/music-dance",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/dj-night-shot-specials-2",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/dj-night-shot-specials",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/music-dance",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/dueling-pianos",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/festivals",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/evergy-festival-of-lights",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -18821,6 +18791,336 @@
     },
     {
       "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/hours-rates",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/gift-cards",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/jobs",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/advertise-here",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/contact",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/toptracer-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/driving-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/par-3-course",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/lessons",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/custom-club-fitting",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/go-karts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/batting-cages",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/axe-throwing",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/archery-tag",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/blitzball-field",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/yard-games",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/44-tavern",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/concessions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/private-gatherings",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/birthday-parties",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/group-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/promotions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/toptracer-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/driving-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/par-3-course",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/lessons",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/custom-club-fitting",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/go-karts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/batting-cages",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/axe-throwing",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/archery-tag",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/blitzball-field",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/yard-games",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/44-tavern",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/concessions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/private-gatherings",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/birthday-parties",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/group-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/promotions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
       "to_url": "https://midwaygolfgames.com/events/birthday-parties",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
@@ -18828,6 +19128,414 @@
     {
       "from": "midway-mini-golf",
       "to_url": "https://midwaygolfgames.com/events/birthday-parties",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/hours-rates",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/jobs",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/gift-cards",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/advertise-here",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/contact",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/toptracer-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/driving-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/par-3-course",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/lessons",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/custom-club-fitting",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/go-karts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/batting-cages",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/axe-throwing",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/archery-tag",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/blitzball-field",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/yard-games",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/44-tavern",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/concessions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/private-gatherings",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/birthday-parties",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/group-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/promotions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/toptracer-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/driving-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/par-3-course",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/lessons",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/custom-club-fitting",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/toptracer-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/driving-range",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/par-3-course",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/lessons",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/custom-club-fitting",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/go-karts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/batting-cages",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/axe-throwing",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/archery-tag",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/yard-games",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/miniature-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/go-karts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/batting-cages",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/golf/foot-golf",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/axe-throwing",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/archery-tag",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/yard-games",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/44-tavern",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/concessions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/44-tavern",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/games/concessions",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events-2",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/birthday-parties",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/group-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events-2",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/birthday-parties",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
+    },
+    {
+      "from": "midway-mini-golf",
+      "to_url": "https://midwaygolfgames.com/events/group-events",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://midwaygolfgames.com/golf/miniature-golf/"
     },
@@ -18911,25 +19619,13 @@
     },
     {
       "from": "mdc-events",
-      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222321",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://mdc.mo.gov/events"
-    },
-    {
-      "from": "mdc-events",
       "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222191",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mdc.mo.gov/events"
     },
     {
       "from": "mdc-events",
-      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222320",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://mdc.mo.gov/events"
-    },
-    {
-      "from": "mdc-events",
-      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222979",
+      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/223179",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mdc.mo.gov/events"
     },
@@ -18941,7 +19637,19 @@
     },
     {
       "from": "mdc-events",
-      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/223179",
+      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222979",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://mdc.mo.gov/events"
+    },
+    {
+      "from": "mdc-events",
+      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222321",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://mdc.mo.gov/events"
+    },
+    {
+      "from": "mdc-events",
+      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222320",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mdc.mo.gov/events"
     },
@@ -18959,13 +19667,13 @@
     },
     {
       "from": "mdc-events",
-      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222925",
+      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222735",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mdc.mo.gov/events"
     },
     {
       "from": "mdc-events",
-      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222535",
+      "to_url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222197",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mdc.mo.gov/events"
     },
@@ -19971,9 +20679,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 58,
-        "live_calendar_offerings": 57,
-        "first_party_offerings": 10,
+        "distinct_offerings": 75,
+        "live_calendar_offerings": 74,
+        "first_party_offerings": 28,
         "next_search": "Kansas City metro youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -19992,9 +20700,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 451,
-        "live_calendar_offerings": 451,
-        "first_party_offerings": 408,
+        "distinct_offerings": 460,
+        "live_calendar_offerings": 460,
+        "first_party_offerings": 417,
         "next_search": "Kansas City metro professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -20031,9 +20739,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 30,
-        "live_calendar_offerings": 29,
-        "first_party_offerings": 11,
+        "distinct_offerings": 39,
+        "live_calendar_offerings": 38,
+        "first_party_offerings": 20,
         "next_search": "Kansas City metro temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -20114,8 +20822,8 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 255,
-        "live_calendar_offerings": 255,
+        "distinct_offerings": 253,
+        "live_calendar_offerings": 253,
         "first_party_offerings": 146,
         "next_search": "Kansas City metro concerts theater dance opera comedy official programs calendar registration"
       },
@@ -20152,13 +20860,14 @@
         "collecting_routes": [
           "kc-culinary-catalog",
           "jocolibrary",
+          "jcprd-parks",
           "mdc-events"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 25,
-        "live_calendar_offerings": 24,
-        "first_party_offerings": 25,
+        "distinct_offerings": 32,
+        "live_calendar_offerings": 31,
+        "first_party_offerings": 32,
         "next_search": "Kansas City metro classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -20177,8 +20886,8 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 7,
-        "live_calendar_offerings": 5,
+        "distinct_offerings": 6,
+        "live_calendar_offerings": 4,
         "first_party_offerings": 4,
         "next_search": "Kansas City metro day camps overnight camps summer school break official programs calendar registration"
       },
@@ -20252,8 +20961,8 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 36,
-        "live_calendar_offerings": 36,
+        "distinct_offerings": 33,
+        "live_calendar_offerings": 33,
         "first_party_offerings": 7,
         "next_search": "Kansas City metro festivals fairs holiday seasonal celebrations official programs calendar registration"
       },
@@ -20270,9 +20979,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 8,
-        "live_calendar_offerings": 8,
-        "first_party_offerings": 8,
+        "distinct_offerings": 14,
+        "live_calendar_offerings": 14,
+        "first_party_offerings": 14,
         "next_search": "Kansas City metro board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -20301,9 +21010,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 66,
-        "live_calendar_offerings": 66,
-        "first_party_offerings": 41,
+        "distinct_offerings": 88,
+        "live_calendar_offerings": 88,
+        "first_party_offerings": 64,
         "next_search": "Kansas City metro meetups cultural community social clubs official programs calendar registration"
       },
       {
@@ -20361,8 +21070,8 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 10,
-        "live_calendar_offerings": 9,
+        "distinct_offerings": 9,
+        "live_calendar_offerings": 8,
         "first_party_offerings": 2,
         "next_search": "Kansas City metro walking tours architecture day trips agritourism official programs calendar registration"
       },
@@ -20395,9 +21104,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 32,
-        "live_calendar_offerings": 31,
-        "first_party_offerings": 32,
+        "distinct_offerings": 31,
+        "live_calendar_offerings": 30,
+        "first_party_offerings": 31,
         "next_search": "Lawrence youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -20407,9 +21116,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 218,
-        "live_calendar_offerings": 218,
-        "first_party_offerings": 218,
+        "distinct_offerings": 216,
+        "live_calendar_offerings": 216,
+        "first_party_offerings": 216,
         "next_search": "Lawrence professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -20544,9 +21253,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 84,
-        "live_calendar_offerings": 84,
-        "first_party_offerings": 84,
+        "distinct_offerings": 85,
+        "live_calendar_offerings": 85,
+        "first_party_offerings": 85,
         "next_search": "Lawrence classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -20673,9 +21382,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 363,
-        "live_calendar_offerings": 363,
-        "first_party_offerings": 363,
+        "distinct_offerings": 359,
+        "live_calendar_offerings": 359,
+        "first_party_offerings": 359,
         "next_search": "Lawrence libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -20718,13 +21427,14 @@
         ],
         "collecting_routes": [
           "rock-bridge-state-park",
+          "midway-mini-golf",
           "mdc-events"
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 12,
+        "distinct_offerings": 13,
         "live_calendar_offerings": 11,
-        "first_party_offerings": 12,
+        "first_party_offerings": 13,
         "next_search": "Columbia hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -20757,8 +21467,8 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 79,
-        "live_calendar_offerings": 79,
+        "distinct_offerings": 80,
+        "live_calendar_offerings": 80,
         "first_party_offerings": 75,
         "next_search": "Columbia professional college amateur sports season schedules official programs calendar registration"
       },
@@ -20794,9 +21504,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 49,
-        "live_calendar_offerings": 47,
-        "first_party_offerings": 47,
+        "distinct_offerings": 51,
+        "live_calendar_offerings": 49,
+        "first_party_offerings": 49,
         "next_search": "Columbia temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -20860,9 +21570,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 29,
-        "live_calendar_offerings": 29,
-        "first_party_offerings": 29,
+        "distinct_offerings": 28,
+        "live_calendar_offerings": 28,
+        "first_party_offerings": 28,
         "next_search": "Columbia concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -20878,9 +21588,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 50,
-        "live_calendar_offerings": 49,
-        "first_party_offerings": 50,
+        "distinct_offerings": 55,
+        "live_calendar_offerings": 54,
+        "first_party_offerings": 55,
         "next_search": "Columbia cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -20901,9 +21611,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 50,
-        "live_calendar_offerings": 49,
-        "first_party_offerings": 50,
+        "distinct_offerings": 51,
+        "live_calendar_offerings": 50,
+        "first_party_offerings": 51,
         "next_search": "Columbia classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -20927,12 +21637,14 @@
           "columbia-parks",
           "midway-mini-golf"
         ],
-        "collecting_routes": [],
-        "status": "route_only",
-        "depth_tier": "route_only",
-        "distinct_offerings": 0,
+        "collecting_routes": [
+          "midway-mini-golf"
+        ],
+        "status": "collecting",
+        "depth_tier": "thin",
+        "distinct_offerings": 1,
         "live_calendar_offerings": 0,
-        "first_party_offerings": 0,
+        "first_party_offerings": 1,
         "next_search": "Columbia playgrounds indoor play amusement escape rooms mini golf official programs calendar registration"
       },
       {
@@ -20983,13 +21695,14 @@
           "dbrl-events"
         ],
         "collecting_routes": [
+          "midway-mini-golf",
           "dbrl-events"
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 5,
+        "distinct_offerings": 6,
         "live_calendar_offerings": 5,
-        "first_party_offerings": 5,
+        "first_party_offerings": 6,
         "next_search": "Columbia board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -21006,8 +21719,8 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 58,
-        "live_calendar_offerings": 58,
+        "distinct_offerings": 57,
+        "live_calendar_offerings": 57,
         "first_party_offerings": 52,
         "next_search": "Columbia meetups cultural community social clubs official programs calendar registration"
       },
@@ -21036,9 +21749,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 199,
-        "live_calendar_offerings": 198,
-        "first_party_offerings": 199,
+        "distinct_offerings": 205,
+        "live_calendar_offerings": 204,
+        "first_party_offerings": 205,
         "next_search": "Columbia libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -21050,13 +21763,14 @@
           "midway-mini-golf"
         ],
         "collecting_routes": [
-          "columbia-fall-winter-catalog"
+          "columbia-fall-winter-catalog",
+          "midway-mini-golf"
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 3,
+        "distinct_offerings": 4,
         "live_calendar_offerings": 2,
-        "first_party_offerings": 3,
+        "first_party_offerings": 4,
         "next_search": "Columbia adaptive sports inclusive recreation sensory friendly ASL official programs calendar registration"
       },
       {
@@ -21251,9 +21965,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 24,
-        "live_calendar_offerings": 24,
-        "first_party_offerings": 24,
+        "distinct_offerings": 25,
+        "live_calendar_offerings": 25,
+        "first_party_offerings": 25,
         "next_search": "Bentonville classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -21426,9 +22140,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 9,
-        "live_calendar_offerings": 9,
-        "first_party_offerings": 9,
+        "distinct_offerings": 11,
+        "live_calendar_offerings": 11,
+        "first_party_offerings": 11,
         "next_search": "surrounding areas hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -21452,9 +22166,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 4,
-        "live_calendar_offerings": 4,
-        "first_party_offerings": 4,
+        "distinct_offerings": 5,
+        "live_calendar_offerings": 5,
+        "first_party_offerings": 5,
         "next_search": "surrounding areas professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -21518,9 +22232,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 9,
-        "live_calendar_offerings": 9,
-        "first_party_offerings": 9,
+        "distinct_offerings": 11,
+        "live_calendar_offerings": 11,
+        "first_party_offerings": 11,
         "next_search": "surrounding areas nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -21557,10 +22271,10 @@
           "mdc-events"
         ],
         "status": "collecting",
-        "depth_tier": "thin",
-        "distinct_offerings": 2,
-        "live_calendar_offerings": 2,
-        "first_party_offerings": 2,
+        "depth_tier": "active",
+        "distinct_offerings": 3,
+        "live_calendar_offerings": 3,
+        "first_party_offerings": 3,
         "next_search": "surrounding areas classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -21736,9 +22450,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 77,
-        "live_calendar_offerings": 77,
-        "first_party_offerings": 77,
+        "distinct_offerings": 83,
+        "live_calendar_offerings": 83,
+        "first_party_offerings": 83,
         "next_search": "Topeka & Flint Hills professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -21766,9 +22480,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 40,
-        "live_calendar_offerings": 40,
-        "first_party_offerings": 40,
+        "distinct_offerings": 39,
+        "live_calendar_offerings": 39,
+        "first_party_offerings": 39,
         "next_search": "Topeka & Flint Hills temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -21794,9 +22508,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 6,
-        "live_calendar_offerings": 6,
-        "first_party_offerings": 6,
+        "distinct_offerings": 7,
+        "live_calendar_offerings": 7,
+        "first_party_offerings": 7,
         "next_search": "Topeka & Flint Hills science planetarium STEM makers robotics official programs calendar registration"
       },
       {
@@ -21822,9 +22536,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 5,
-        "live_calendar_offerings": 5,
-        "first_party_offerings": 5,
+        "distinct_offerings": 7,
+        "live_calendar_offerings": 7,
+        "first_party_offerings": 7,
         "next_search": "Topeka & Flint Hills concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -21838,9 +22552,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 18,
-        "live_calendar_offerings": 18,
-        "first_party_offerings": 18,
+        "distinct_offerings": 19,
+        "live_calendar_offerings": 19,
+        "first_party_offerings": 19,
         "next_search": "Topeka & Flint Hills cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -21856,9 +22570,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 40,
-        "live_calendar_offerings": 40,
-        "first_party_offerings": 40,
+        "distinct_offerings": 42,
+        "live_calendar_offerings": 42,
+        "first_party_offerings": 42,
         "next_search": "Topeka & Flint Hills classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -21892,9 +22606,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 16,
-        "live_calendar_offerings": 16,
-        "first_party_offerings": 16,
+        "distinct_offerings": 18,
+        "live_calendar_offerings": 18,
+        "first_party_offerings": 18,
         "next_search": "Topeka & Flint Hills food festivals tastings dining cooking breweries official programs calendar registration"
       },
       {
@@ -21904,9 +22618,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 1,
-        "live_calendar_offerings": 1,
-        "first_party_offerings": 1,
+        "distinct_offerings": 2,
+        "live_calendar_offerings": 2,
+        "first_party_offerings": 2,
         "next_search": "Topeka & Flint Hills farmers markets craft fairs vintage holiday markets official programs calendar registration"
       },
       {
@@ -21945,9 +22659,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 13,
-        "live_calendar_offerings": 13,
-        "first_party_offerings": 13,
+        "distinct_offerings": 14,
+        "live_calendar_offerings": 14,
+        "first_party_offerings": 14,
         "next_search": "Topeka & Flint Hills meetups cultural community social clubs official programs calendar registration"
       },
       {
@@ -21973,9 +22687,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 100,
-        "live_calendar_offerings": 100,
-        "first_party_offerings": 100,
+        "distinct_offerings": 103,
+        "live_calendar_offerings": 103,
+        "first_party_offerings": 103,
         "next_search": "Topeka & Flint Hills libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -22291,9 +23005,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 2,
-        "live_calendar_offerings": 2,
-        "first_party_offerings": 2,
+        "distinct_offerings": 1,
+        "live_calendar_offerings": 1,
+        "first_party_offerings": 1,
         "next_search": "Omaha hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -22303,9 +23017,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 45,
-        "live_calendar_offerings": 45,
-        "first_party_offerings": 45,
+        "distinct_offerings": 44,
+        "live_calendar_offerings": 44,
+        "first_party_offerings": 44,
         "next_search": "Omaha youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -22319,9 +23033,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 165,
-        "live_calendar_offerings": 165,
-        "first_party_offerings": 165,
+        "distinct_offerings": 157,
+        "live_calendar_offerings": 157,
+        "first_party_offerings": 157,
         "next_search": "Omaha professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -22347,9 +23061,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 28,
-        "live_calendar_offerings": 28,
-        "first_party_offerings": 28,
+        "distinct_offerings": 25,
+        "live_calendar_offerings": 25,
+        "first_party_offerings": 25,
         "next_search": "Omaha temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -22359,9 +23073,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 9,
-        "live_calendar_offerings": 9,
-        "first_party_offerings": 9,
+        "distinct_offerings": 8,
+        "live_calendar_offerings": 8,
+        "first_party_offerings": 8,
         "next_search": "Omaha history museums heritage cultural celebrations official programs calendar registration"
       },
       {
@@ -22383,9 +23097,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 12,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 12,
+        "distinct_offerings": 11,
+        "live_calendar_offerings": 11,
+        "first_party_offerings": 11,
         "next_search": "Omaha nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -22399,9 +23113,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 232,
-        "live_calendar_offerings": 232,
-        "first_party_offerings": 232,
+        "distinct_offerings": 270,
+        "live_calendar_offerings": 270,
+        "first_party_offerings": 270,
         "next_search": "Omaha concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -22415,9 +23129,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 208,
-        "live_calendar_offerings": 208,
-        "first_party_offerings": 208,
+        "distinct_offerings": 216,
+        "live_calendar_offerings": 216,
+        "first_party_offerings": 216,
         "next_search": "Omaha cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -22433,9 +23147,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 66,
-        "live_calendar_offerings": 66,
-        "first_party_offerings": 66,
+        "distinct_offerings": 64,
+        "live_calendar_offerings": 64,
+        "first_party_offerings": 64,
         "next_search": "Omaha classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -22505,9 +23219,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 12,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 12,
+        "distinct_offerings": 8,
+        "live_calendar_offerings": 8,
+        "first_party_offerings": 8,
         "next_search": "Omaha board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -22550,9 +23264,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 355,
-        "live_calendar_offerings": 355,
-        "first_party_offerings": 355,
+        "distinct_offerings": 375,
+        "live_calendar_offerings": 375,
+        "first_party_offerings": 375,
         "next_search": "Omaha libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -22614,9 +23328,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 126,
-        "live_calendar_offerings": 126,
-        "first_party_offerings": 126,
+        "distinct_offerings": 127,
+        "live_calendar_offerings": 127,
+        "first_party_offerings": 127,
         "next_search": "Des Moines professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -22878,9 +23592,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 13,
-        "live_calendar_offerings": 13,
-        "first_party_offerings": 13,
+        "distinct_offerings": 12,
+        "live_calendar_offerings": 12,
+        "first_party_offerings": 12,
         "next_search": "Springfield & Ozarks hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -22930,9 +23644,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 35,
-        "live_calendar_offerings": 35,
-        "first_party_offerings": 35,
+        "distinct_offerings": 37,
+        "live_calendar_offerings": 37,
+        "first_party_offerings": 37,
         "next_search": "Springfield & Ozarks temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -22970,9 +23684,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 8,
-        "live_calendar_offerings": 8,
-        "first_party_offerings": 8,
+        "distinct_offerings": 7,
+        "live_calendar_offerings": 7,
+        "first_party_offerings": 7,
         "next_search": "Springfield & Ozarks nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -22998,9 +23712,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 85,
-        "live_calendar_offerings": 85,
-        "first_party_offerings": 85,
+        "distinct_offerings": 87,
+        "live_calendar_offerings": 87,
+        "first_party_offerings": 87,
         "next_search": "Springfield & Ozarks cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -23130,9 +23844,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 173,
-        "live_calendar_offerings": 173,
-        "first_party_offerings": 173,
+        "distinct_offerings": 176,
+        "live_calendar_offerings": 176,
+        "first_party_offerings": 176,
         "next_search": "Springfield & Ozarks libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -23218,9 +23932,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 12,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 12,
+        "distinct_offerings": 11,
+        "live_calendar_offerings": 11,
+        "first_party_offerings": 11,
         "next_search": "Wichita & Hutchinson temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -23266,9 +23980,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 23,
-        "live_calendar_offerings": 23,
-        "first_party_offerings": 23,
+        "distinct_offerings": 24,
+        "live_calendar_offerings": 24,
+        "first_party_offerings": 24,
         "next_search": "Wichita & Hutchinson concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -23282,9 +23996,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 26,
-        "live_calendar_offerings": 26,
-        "first_party_offerings": 26,
+        "distinct_offerings": 28,
+        "live_calendar_offerings": 28,
+        "first_party_offerings": 28,
         "next_search": "Wichita & Hutchinson cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -23374,9 +24088,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 10,
-        "live_calendar_offerings": 10,
-        "first_party_offerings": 10,
+        "distinct_offerings": 8,
+        "live_calendar_offerings": 8,
+        "first_party_offerings": 8,
         "next_search": "Wichita & Hutchinson board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -23400,9 +24114,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 1,
-        "live_calendar_offerings": 1,
-        "first_party_offerings": 1,
+        "distinct_offerings": 2,
+        "live_calendar_offerings": 2,
+        "first_party_offerings": 2,
         "next_search": "Wichita & Hutchinson volunteer service conservation citizen science official programs calendar registration"
       },
       {
@@ -23416,9 +24130,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 189,
-        "live_calendar_offerings": 189,
-        "first_party_offerings": 189,
+        "distinct_offerings": 194,
+        "live_calendar_offerings": 194,
+        "first_party_offerings": 194,
         "next_search": "Wichita & Hutchinson libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -23698,6 +24412,7 @@
           "crystal-trails",
           "science-city",
           "lawrence-indoor-aquatic",
+          "midway-mini-golf",
           "crossroads-golf-bays"
         ]
       },
@@ -23726,18 +24441,18 @@
     "summary_metrics": {
       "depth_tier_counts": {
         "strong": 53,
-        "active": 28,
+        "active": 29,
         "thin": 11,
-        "route_only": 23,
+        "route_only": 22,
         "gap": 127
       },
-      "total_records": 6646,
-      "distinct_offerings": 4280,
-      "concentration_top3_share": 0.468,
-      "pct_with_verified_age": 0.19,
+      "total_records": 6677,
+      "distinct_offerings": 4373,
+      "concentration_top3_share": 0.4629,
+      "pct_with_verified_age": 0.1951,
       "pct_with_audience_hint": 1.0,
-      "pct_with_geo": 0.4616,
-      "pct_stale": 0.1777
+      "pct_with_geo": 0.4499,
+      "pct_stale": 0.1745
     },
     "note": "A route is a research lead, not proof that every program has been collected. Depth tiers distinguish single-stub thin cells from active/strong live calendars."
   },

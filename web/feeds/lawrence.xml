@@ -11,54 +11,6 @@
 <description>2026-12-20T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 <item>
-<title>Book Club in the Kettle (Wednesday)</title>
-<link>https://calendar.ku.edu/event/book-club-in-the-kettle-wed</link>
-<guid isPermaLink="false">85b39c7f322cedfd4ed1</guid>
-<description>2026-12-23T12:00:00-06:00 · Watson Library · Lawrence</description>
-</item>
-<item>
-<title>Common Work of Art</title>
-<link>https://calendar.ku.edu/event/common-work-of-art</link>
-<guid isPermaLink="false">0d80616f0fbbfe67a592</guid>
-<description>2026-12-23T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
-</item>
-<item>
-<title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
-<link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
-<guid isPermaLink="false">f61862e263f3f8621c8d</guid>
-<description>2026-12-23T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
-</item>
-<item>
-<title>LPL at LMH</title>
-<link>https://lawrence.bibliocommons.com/events/695c3856491b809c6f1121b9</link>
-<guid isPermaLink="false">03425856c343b7bddb18</guid>
-<description>2026-12-23T12:30:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>SMART Recovery Groups</title>
-<link>https://lawrence.bibliocommons.com/events/696128a5491b809c6f11e0ec</link>
-<guid isPermaLink="false">39f24138f901868a15cf</guid>
-<description>2026-12-23T17:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>School’s Out Scavenger Hunt</title>
-<link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75b9</link>
-<guid isPermaLink="false">81d8891aa04efd2cf69c</guid>
-<description>2026-12-23T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>Walking Soccer with LPRCD</title>
-<link>https://lawrence.bibliocommons.com/events/6b0632753377ce00332d7b26</link>
-<guid isPermaLink="false">4f16a762c62cf372302b</guid>
-<description>2026-12-23T13:30:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
-<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
-<guid isPermaLink="false">05cfc0473dfacaaba5d3</guid>
-<description>2026-12-23T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
 <title>Common Work of Art</title>
 <link>https://calendar.ku.edu/event/common-work-of-art</link>
 <guid isPermaLink="false">6ec6b9d9ec4f69b2cc24</guid>
@@ -243,6 +195,54 @@
 <link>https://calendar.ku.edu/event/common-work-of-art</link>
 <guid isPermaLink="false">9b258ebe5c467513527e</guid>
 <description>2026-12-29T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
+</item>
+<item>
+<title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
+<link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
+<guid isPermaLink="false">990028502e23af95ea43</guid>
+<description>2026-12-29T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
+</item>
+<item>
+<title>Fall 2026: Collection of non-posted grades begins (excludes Law)</title>
+<link>https://calendar.ku.edu/event/fall-2026-collection-of-non-posted-grades-begins-excludes-law</link>
+<guid isPermaLink="false">09d9a0817956e5cbefd8</guid>
+<description>2026-12-29T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>Fall 2026: Grade roster entry access shut off (excludes Law)</title>
+<link>https://calendar.ku.edu/event/fall-2026-grade-roster-entry-access-shut-off-excludes-law</link>
+<guid isPermaLink="false">e8cc038105563279a1a8</guid>
+<description>2026-12-29T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>Game Day Parking - LSU New Orleans (MBB)</title>
+<link>https://calendar.ku.edu/event/copy-of-game-day-parking-indiana-state-mbb</link>
+<guid isPermaLink="false">4fff88f9c9b9bdd35585</guid>
+<description>2026-12-29T14:00:00-06:00 · Allen Fieldhouse · Lawrence</description>
+</item>
+<item>
+<title>Kwanzaa</title>
+<link>https://calendar.ku.edu/event/kwanzaa</link>
+<guid isPermaLink="false">c574032b6f82f6ad300c</guid>
+<description>2026-12-29T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>School’s Out Scavenger Hunt</title>
+<link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75bd</link>
+<guid isPermaLink="false">166e2562f9c35de6668b</guid>
+<description>2026-12-29T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
+<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
+<guid isPermaLink="false">107890a3d047850f7b47</guid>
+<description>2026-12-29T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>Book Club in the Kettle (Wednesday)</title>
+<link>https://calendar.ku.edu/event/book-club-in-the-kettle-wed</link>
+<guid isPermaLink="false">70bfdd37a5eaa43e31f4</guid>
+<description>2026-12-30T12:00:00-06:00 · Watson Library · Lawrence</description>
 </item>
 </channel>
 </rss>

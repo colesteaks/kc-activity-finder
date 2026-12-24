@@ -6,14 +6,14 @@
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
 <title>Nature Art: Call for Nature's Art Exhibition</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222320</link>
-<guid isPermaLink="false">b8409510e0611cfcb079</guid>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222980</link>
+<guid isPermaLink="false">893b207e877419f4c59e</guid>
 <description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
 </item>
 <item>
 <title>Nature Art: Exhibit: Greg Renner's Historic Decoy Collection</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222321</link>
-<guid isPermaLink="false">1716588f5b4eb7189c1a</guid>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222979</link>
+<guid isPermaLink="false">768863cf990eefe24a21</guid>
 <description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
 </item>
 <item>
@@ -27,30 +27,6 @@
 <link>https://calendar.missouri.edu/visual-studies/event/21597-visual-studies-faculty-showcase</link>
 <guid isPermaLink="false">44fb3826412a356ce92c</guid>
 <description>2026-12-07T08:30:00-06:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Bookmobile Stop at Harrisburg</title>
-<link>https://events.dbrl.org/event/17520886</link>
-<guid isPermaLink="false">d5fdc5a19291f5520390</guid>
-<description>2026-12-23T13:30:00-06:00 · Lions Club Park · Columbia</description>
-</item>
-<item>
-<title>Family Story Time</title>
-<link>https://events.dbrl.org/event/17383745</link>
-<guid isPermaLink="false">d67d394dc577be928179</guid>
-<description>2026-12-23T09:30:00-06:00 · Southern Boone County Public Library · Columbia</description>
-</item>
-<item>
-<title>Film &amp; Feast: A Magical Evening at The Tiger Hotel</title>
-<link>https://www.visitcolumbiamo.com/event/film-feast-a-magical-evening-at-the-tiger-hotel</link>
-<guid isPermaLink="false">73bfad30fa39bf90a152</guid>
-<description>2026-12-23T17:30:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>Friends of the Columbia Public Library Lobby Book Sale</title>
-<link>https://events.dbrl.org/event/15498329</link>
-<guid isPermaLink="false">2aa847c7b09593f538cb</guid>
-<description>2026-12-23T12:00:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 <item>
 <title>International Student Workshop: Optional Practical Training</title>
@@ -243,6 +219,30 @@
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223322</link>
 <guid isPermaLink="false">d0296c6eaf45ef5996de</guid>
 <description>2027-01-02T10:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
+</item>
+<item>
+<title>Wrestling - Missouri at Soldier Salute</title>
+<link>https://calendar.missouri.edu/athletics/event/21697-wrestling-missouri-at-soldier-salute</link>
+<guid isPermaLink="false">b15e6675dacc027998eb</guid>
+<description>2027-01-02T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Women’s Basketball - Missouri at Oklahoma</title>
+<link>https://calendar.missouri.edu/athletics/event/20030-womens-basketball-missouri-at-oklahoma</link>
+<guid isPermaLink="false">1f07ed8fb1f68594f348</guid>
+<description>2027-01-03T15:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Baby &amp; Toddler Time</title>
+<link>https://events.dbrl.org/event/17924140</link>
+<guid isPermaLink="false">22e7455883f374fd9e40</guid>
+<description>2027-01-04T09:30:00-06:00 · Southern Boone County Public Library · Columbia</description>
+</item>
+<item>
+<title>Chess: Play &amp; Learn</title>
+<link>https://events.dbrl.org/event/17913947</link>
+<guid isPermaLink="false">744a00d14a18fd7ba7b1</guid>
+<description>2027-01-04T17:30:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 </channel>
 </rss>

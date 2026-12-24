@@ -11,42 +11,6 @@
 <description>2026-12-22T08:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 <item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520693</link>
-<guid isPermaLink="false">41f0df6a532a0f74f900</guid>
-<description>2026-12-23T10:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520215</link>
-<guid isPermaLink="false">742baf87a99f2f70a8e1</guid>
-<description>2026-12-23T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520194</link>
-<guid isPermaLink="false">dd910c5cc73b56b1cf90</guid>
-<description>2026-12-23T10:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520841</link>
-<guid isPermaLink="false">502e74c3f2d7991a5211</guid>
-<description>2026-12-23T11:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520815</link>
-<guid isPermaLink="false">b76ccb6051558f6e70d3</guid>
-<description>2026-12-23T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>Wildlife: Winter Bingo</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222535</link>
-<guid isPermaLink="false">bec5699fcf0016cab082</guid>
-<description>2026-12-23T14:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
-</item>
-<item>
 <title>Libraries Closed</title>
 <link>https://thelibrary.libnet.info/event/14775108</link>
 <guid isPermaLink="false">9a4720463fa2d45325ca</guid>
@@ -243,6 +207,42 @@
 <link>https://thelibrary.libnet.info/event/17505629</link>
 <guid isPermaLink="false">b8fa9fac78b8e4b687e7</guid>
 <description>2027-01-02T00:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Young Historians Club</title>
+<link>https://thelibrary.libnet.info/event/17518061</link>
+<guid isPermaLink="false">a2716cff886676270884</guid>
+<description>2027-01-02T14:00:00-06:00 · History Museum on the Square · Springfield</description>
+</item>
+<item>
+<title>The Frozen Fortune Escape Room</title>
+<link>https://thelibrary.libnet.info/event/17505630</link>
+<guid isPermaLink="false">6ab8f3e125d118a741f8</guid>
+<description>2027-01-03T00:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Craft &amp; Chat</title>
+<link>https://thelibrary.libnet.info/event/17498910</link>
+<guid isPermaLink="false">e86e96393b8580b77c1d</guid>
+<description>2027-01-04T13:00:00-06:00 · Fair Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Exploring Genealogy</title>
+<link>https://thelibrary.libnet.info/event/17504610</link>
+<guid isPermaLink="false">6016c30d4bb3d1d82e9e</guid>
+<description>2027-01-04T19:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Kindergarten Camp</title>
+<link>https://thelibrary.libnet.info/event/17523740</link>
+<guid isPermaLink="false">98050edfba43961b24d7</guid>
+<description>2027-01-04T10:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Mini Mondays</title>
+<link>https://thelibrary.libnet.info/event/17506451</link>
+<guid isPermaLink="false">626f4e56648b98c92014</guid>
+<description>2027-01-04T16:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>
