@@ -12,12 +12,6 @@
 </item>
 <item>
 <title>Libraries Closed</title>
-<link>https://thelibrary.libnet.info/event/14775108</link>
-<guid isPermaLink="false">9a4720463fa2d45325ca</guid>
-<description>2026-12-24T07:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Libraries Closed</title>
 <link>https://thelibrary.libnet.info/event/14775119</link>
 <guid isPermaLink="false">063f4382c6a9b59e692f</guid>
 <description>2026-12-25T07:00:00-06:00 · Library Center · Springfield</description>
@@ -243,6 +237,12 @@
 <link>https://thelibrary.libnet.info/event/17506451</link>
 <guid isPermaLink="false">626f4e56648b98c92014</guid>
 <description>2027-01-04T16:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Pajama Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520310</link>
+<guid isPermaLink="false">c17e0ea75cd8e7ce5a1b</guid>
+<description>2027-01-04T18:00:00-06:00 · Library Center · Springfield</description>
 </item>
 </channel>
 </rss>

@@ -11,36 +11,6 @@
 <description>2026-12-20T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 <item>
-<title>Common Work of Art</title>
-<link>https://calendar.ku.edu/event/common-work-of-art</link>
-<guid isPermaLink="false">6ec6b9d9ec4f69b2cc24</guid>
-<description>2026-12-24T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
-</item>
-<item>
-<title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
-<link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
-<guid isPermaLink="false">a378f3efd2b101fdca56</guid>
-<description>2026-12-24T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
-</item>
-<item>
-<title>Kiswahili Language Table</title>
-<link>https://calendar.ku.edu/event/copy-of-kiswahili-language-table</link>
-<guid isPermaLink="false">87801b4f78867788c027</guid>
-<description>2026-12-24T16:00:00-06:00 · Kansas Union · Lawrence</description>
-</item>
-<item>
-<title>Library Closed for Holiday</title>
-<link>https://lawrence.bibliocommons.com/events/6b187f2d14ad16002cb96b21</link>
-<guid isPermaLink="false">2f37b7734600473ee4a9</guid>
-<description>2026-12-24T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
-<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
-<guid isPermaLink="false">8c069e3b21de298bda71</guid>
-<description>2026-12-24T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
 <title>Christmas</title>
 <link>https://calendar.ku.edu/event/christmas</link>
 <guid isPermaLink="false">bc7d3b0d0ea6fb5023ad</guid>
@@ -243,6 +213,36 @@
 <link>https://calendar.ku.edu/event/book-club-in-the-kettle-wed</link>
 <guid isPermaLink="false">70bfdd37a5eaa43e31f4</guid>
 <description>2026-12-30T12:00:00-06:00 · Watson Library · Lawrence</description>
+</item>
+<item>
+<title>Common Work of Art</title>
+<link>https://calendar.ku.edu/event/common-work-of-art</link>
+<guid isPermaLink="false">7ca5030226200013ad98</guid>
+<description>2026-12-30T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
+</item>
+<item>
+<title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
+<link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
+<guid isPermaLink="false">68ad6e10ddd9814cbcb8</guid>
+<description>2026-12-30T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
+</item>
+<item>
+<title>Jackbox Games</title>
+<link>https://lawrence.bibliocommons.com/events/6ada7427901b02002cc46b26</link>
+<guid isPermaLink="false">144a64c76eeb3ed6d18e</guid>
+<description>2026-12-30T16:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Kwanzaa</title>
+<link>https://calendar.ku.edu/event/kwanzaa</link>
+<guid isPermaLink="false">575ba36890dbdf7887eb</guid>
+<description>2026-12-30T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>SMART Recovery Groups</title>
+<link>https://lawrence.bibliocommons.com/events/696128a5491b809c6f11e0ed</link>
+<guid isPermaLink="false">a3d889bcf2c741e8108e</guid>
+<description>2026-12-30T17:00:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 </channel>
 </rss>

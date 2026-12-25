@@ -29,12 +29,6 @@
 <description>2026-12-07T08:30:00-06:00 · University of Missouri Events Calendar · Columbia</description>
 </item>
 <item>
-<title>International Student Workshop: Optional Practical Training</title>
-<link>https://calendar.missouri.edu/internatonal-programs/event/21787-international-student-workshop-optional-practical-trai</link>
-<guid isPermaLink="false">e3f8b2a4e34a5e9c42c6</guid>
-<description>2026-12-24T15:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
 <title>Human subjects research applications, amendments and updates due</title>
 <link>https://calendar.missouri.edu/research/event/18122-human-subjects-research-applications-amendments-and-up</link>
 <guid isPermaLink="false">66bc46cd4860a68b9c7a</guid>
@@ -243,6 +237,12 @@
 <link>https://events.dbrl.org/event/17913947</link>
 <guid isPermaLink="false">744a00d14a18fd7ba7b1</guid>
 <description>2027-01-04T17:30:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Drop in and Play</title>
+<link>https://events.dbrl.org/event/17921727</link>
+<guid isPermaLink="false">5a07243bd021b3d716a0</guid>
+<description>2027-01-04T10:00:00-06:00 · Callaway County Public Library · Columbia</description>
 </item>
 </channel>
 </rss>
