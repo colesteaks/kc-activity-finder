@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>2027 Spring UNO Art Gallery</title>
-<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">7e6710c6300f19d42b9d</guid>
-<description>2026-12-25T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
-</item>
-<item>
-<title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
-<link>https://events.unomaha.edu/event/holiday-closedown</link>
-<guid isPermaLink="false">736db7a063165268b6b5</guid>
-<description>2026-12-25T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
-</item>
-<item>
 <title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
 <link>https://events.unomaha.edu/event/holiday-closedown</link>
 <guid isPermaLink="false">8c8447759a3feb8ec977</guid>
@@ -243,6 +231,18 @@
 <link>https://events.unomaha.edu/event/faculty-and-staff-winter-wellness-challenge-january-2nd-16th</link>
 <guid isPermaLink="false">117426a03ba5d210e61a</guid>
 <description>2027-01-04T00:00:00-06:00 · Health &amp; Kinesiology · Omaha</description>
+</item>
+<item>
+<title>Hunger Games Escape Room</title>
+<link>https://omaha.bibliocommons.com/events/6acae9cc96ec3a003ad9c319</link>
+<guid isPermaLink="false">98a1c49728b12b056dfa</guid>
+<description>2027-01-04T13:00:00-06:00 · Millard Branch · Omaha</description>
+</item>
+<item>
+<title>Introduction to 3D Printing</title>
+<link>https://omaha.bibliocommons.com/events/6ae7a06d9d27a0004554eb19</link>
+<guid isPermaLink="false">be82d9c7a90d0df6a80f</guid>
+<description>2027-01-04T17:30:00-06:00 · Central Library · Omaha</description>
 </item>
 </channel>
 </rss>

@@ -11,12 +11,6 @@
 <description>2026-12-22T08:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 <item>
-<title>Libraries Closed</title>
-<link>https://thelibrary.libnet.info/event/14775119</link>
-<guid isPermaLink="false">063f4382c6a9b59e692f</guid>
-<description>2026-12-25T07:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
 <title>Racing to Read Storytime</title>
 <link>https://thelibrary.libnet.info/event/17520464</link>
 <guid isPermaLink="false">daa9ff517221760fd5e6</guid>
@@ -243,6 +237,12 @@
 <link>https://thelibrary.libnet.info/event/17520310</link>
 <guid isPermaLink="false">c17e0ea75cd8e7ce5a1b</guid>
 <description>2027-01-04T18:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Brentwood Literary Society Social Hour</title>
+<link>https://thelibrary.libnet.info/event/17475147</link>
+<guid isPermaLink="false">7b0fd582eafcb81c6dd2</guid>
+<description>2027-01-05T18:30:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>

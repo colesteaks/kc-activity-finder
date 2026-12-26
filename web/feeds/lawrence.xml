@@ -11,42 +11,6 @@
 <description>2026-12-20T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 <item>
-<title>Christmas</title>
-<link>https://calendar.ku.edu/event/christmas</link>
-<guid isPermaLink="false">bc7d3b0d0ea6fb5023ad</guid>
-<description>2026-12-25T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
-<title>Common Work of Art</title>
-<link>https://calendar.ku.edu/event/common-work-of-art</link>
-<guid isPermaLink="false">840f67e73ceadfbf1a54</guid>
-<description>2026-12-25T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
-</item>
-<item>
-<title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
-<link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
-<guid isPermaLink="false">4970fe5699a9f4e2029b</guid>
-<description>2026-12-25T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
-</item>
-<item>
-<title>Library Closed for Holiday</title>
-<link>https://lawrence.bibliocommons.com/events/6b187f2d14ad16002cb96b22</link>
-<guid isPermaLink="false">206e37544140067b0193</guid>
-<description>2026-12-25T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>MBA Dissertation Openhouse</title>
-<link>https://calendar.ku.edu/event/mba_dissertation_openhouse</link>
-<guid isPermaLink="false">a800623fb915e4eae766</guid>
-<description>2026-12-25T09:00:00-06:00 · Green Hall · Lawrence</description>
-</item>
-<item>
-<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
-<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
-<guid isPermaLink="false">fa54235ae3565867e28e</guid>
-<description>2026-12-25T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
 <title>Common Work of Art</title>
 <link>https://calendar.ku.edu/event/common-work-of-art</link>
 <guid isPermaLink="false">d88438606da59713f3a0</guid>
@@ -243,6 +207,42 @@
 <link>https://lawrence.bibliocommons.com/events/696128a5491b809c6f11e0ed</link>
 <guid isPermaLink="false">a3d889bcf2c741e8108e</guid>
 <description>2026-12-30T17:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>School’s Out Scavenger Hunt</title>
+<link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75be</link>
+<guid isPermaLink="false">975858bd7e8d4729be83</guid>
+<description>2026-12-30T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Walking Soccer with LPRCD</title>
+<link>https://lawrence.bibliocommons.com/events/6b0632753377ce00332d7b27</link>
+<guid isPermaLink="false">290925f0cf320b2d39a1</guid>
+<description>2026-12-30T13:30:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
+<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
+<guid isPermaLink="false">a2481908d38e638d4e08</guid>
+<description>2026-12-30T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>Common Work of Art</title>
+<link>https://calendar.ku.edu/event/common-work-of-art</link>
+<guid isPermaLink="false">8eb6b6466594912b97f1</guid>
+<description>2026-12-31T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
+</item>
+<item>
+<title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
+<link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
+<guid isPermaLink="false">fb4528301afad108daf5</guid>
+<description>2026-12-31T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
+</item>
+<item>
+<title>Kiswahili Language Table</title>
+<link>https://calendar.ku.edu/event/copy-of-kiswahili-language-table</link>
+<guid isPermaLink="false">6675983b7ff62aef440f</guid>
+<description>2026-12-31T16:00:00-06:00 · Kansas Union · Lawrence</description>
 </item>
 </channel>
 </rss>
