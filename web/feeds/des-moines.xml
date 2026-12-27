@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Museum Highlights Tour</title>
-<link>https://desmoinesartcenter.org/event/museum-highlights-tour-5/</link>
-<guid isPermaLink="false">8ac5da0f077cc7238011</guid>
-<description>2026-12-26T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
-<title>Winter Break (classes do not meet)</title>
-<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
-<guid isPermaLink="false">e38e6504f70acfef3bf3</guid>
-<description>2026-12-26T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
 <title>Winter Break (classes do not meet)</title>
 <link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
 <guid isPermaLink="false">9a8588ef389bac70b41c</guid>
@@ -243,6 +231,18 @@
 <link>https://desmoinesartcenter.org/event/creative-aging/</link>
 <guid isPermaLink="false">39623c993868013a4936</guid>
 <description>2027-01-19T12:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Women's Basketball at Valparaiso</title>
+<link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-valparaiso-6894</link>
+<guid isPermaLink="false">69a9a94e5263e567ac43</guid>
+<description>2027-01-19T18:00:00-06:00 · Valparaiso, Ind. · Des Moines</description>
+</item>
+<item>
+<title>Blackboard Hours</title>
+<link>https://calendar.drake.edu/event/blackboard-hours</link>
+<guid isPermaLink="false">55937a5f5e8a58428cc0</guid>
+<description>2027-01-20T10:00:00-06:00 · Howard Hall · Des Moines</description>
 </item>
 </channel>
 </rss>

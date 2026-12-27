@@ -29,18 +29,6 @@
 <description>2026-12-07T08:30:00-06:00 · University of Missouri Events Calendar · Columbia</description>
 </item>
 <item>
-<title>Friends of the Columbia Public Library Lobby Book Sale</title>
-<link>https://events.dbrl.org/event/15498330</link>
-<guid isPermaLink="false">8746f9505cdd0cf725bc</guid>
-<description>2026-12-26T12:00:00-06:00 · Columbia Public Library · Columbia</description>
-</item>
-<item>
-<title>Wildlife: Wild Winter Feeding</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222197</link>
-<guid isPermaLink="false">08cce8dd0ece447dfff8</guid>
-<description>2026-12-26T10:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
-</item>
-<item>
 <title>Women’s Basketball - Missouri vs. Columbia College (Scrimmage)</title>
 <link>https://calendar.missouri.edu/athletics/event/20560-womens-basketball-missouri-vs-columbia-college</link>
 <guid isPermaLink="false">cff0339b4cfb22854230</guid>
@@ -243,6 +231,18 @@
 <link>https://calendar.missouri.edu/academic-calendar/event/21973-early-registration-begins-summer-2027</link>
 <guid isPermaLink="false">8358c4267f8593b1874b</guid>
 <description>2027-01-04T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Institutional Biosafety Committee Protocols Due</title>
+<link>https://calendar.missouri.edu/research/event/18136-institutional-biosafety-committee-protocols-due</link>
+<guid isPermaLink="false">6ea420ce99538dda258a</guid>
+<description>2027-01-04T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Baby &amp; Toddler Play</title>
+<link>https://events.dbrl.org/event/17909705</link>
+<guid isPermaLink="false">995cd89af631b3ba93b7</guid>
+<description>2027-01-05T10:00:00-06:00 · Callaway County Public Library · Columbia</description>
 </item>
 </channel>
 </rss>

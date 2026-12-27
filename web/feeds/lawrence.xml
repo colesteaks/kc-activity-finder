@@ -11,36 +11,6 @@
 <description>2026-12-20T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 <item>
-<title>Common Work of Art</title>
-<link>https://calendar.ku.edu/event/common-work-of-art</link>
-<guid isPermaLink="false">d88438606da59713f3a0</guid>
-<description>2026-12-26T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
-</item>
-<item>
-<title>Kwanzaa</title>
-<link>https://calendar.ku.edu/event/kwanzaa</link>
-<guid isPermaLink="false">1e96a89356b5fcbf49b5</guid>
-<description>2026-12-26T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
-<title>School’s Out Scavenger Hunt</title>
-<link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75ba</link>
-<guid isPermaLink="false">4ed7cbabbe176d97a838</guid>
-<description>2026-12-26T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
-<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
-<guid isPermaLink="false">126710bb6db9216abcdc</guid>
-<description>2026-12-26T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
-<title>Zartosht No-Diso</title>
-<link>https://calendar.ku.edu/event/zartosht-no-diso</link>
-<guid isPermaLink="false">4ec04a5bbd78e37c5236</guid>
-<description>2026-12-26T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
 <title>Chess At The Library</title>
 <link>https://lawrence.bibliocommons.com/events/6999d9e34dacf581ff7cd98a</link>
 <guid isPermaLink="false">f272d93597aa70259513</guid>
@@ -243,6 +213,36 @@
 <link>https://calendar.ku.edu/event/copy-of-kiswahili-language-table</link>
 <guid isPermaLink="false">6675983b7ff62aef440f</guid>
 <description>2026-12-31T16:00:00-06:00 · Kansas Union · Lawrence</description>
+</item>
+<item>
+<title>Kwanzaa</title>
+<link>https://calendar.ku.edu/event/kwanzaa</link>
+<guid isPermaLink="false">0c03db698891d41b7aa5</guid>
+<description>2026-12-31T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+</item>
+<item>
+<title>Library Closes at 6 PM for Holiday</title>
+<link>https://lawrence.bibliocommons.com/events/6b19ac6387ef2025680617e5</link>
+<guid isPermaLink="false">85a1174063bb54be4fe2</guid>
+<description>2026-12-31T18:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Noon Year’s Eve Party</title>
+<link>https://lawrence.bibliocommons.com/events/6aea3a118389bd86bfa460e0</link>
+<guid isPermaLink="false">d8cfa45ed07daddb27cc</guid>
+<description>2026-12-31T11:30:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>School’s Out Scavenger Hunt</title>
+<link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75bf</link>
+<guid isPermaLink="false">9b2299748a7244ec86dc</guid>
+<description>2026-12-31T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
+<link>https://calendar.ku.edu/event/yulemidwinteralban-arthanwinter-solstice</link>
+<guid isPermaLink="false">df0fc66c0b081c767205</guid>
+<description>2026-12-31T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
 </item>
 </channel>
 </rss>

@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Silent Book Club</title>
-<link>https://wichitalibrary.libnet.info/event/14985935</link>
-<guid isPermaLink="false">c1131184f375fc6105aa</guid>
-<description>2026-12-26T13:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
 <title>Be Internet Awesome: Online Safety Tools for Families</title>
 <link>https://wichitalibrary.libnet.info/event/16700579</link>
 <guid isPermaLink="false">9e2d81727e0c2be952a0</guid>
@@ -243,6 +237,12 @@
 <link>https://wichitalibrary.libnet.info/event/17502223</link>
 <guid isPermaLink="false">c7f0c4779898154e6f39</guid>
 <description>2027-01-09T11:00:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Teen Tea Time</title>
+<link>https://wichitalibrary.libnet.info/event/17504100</link>
+<guid isPermaLink="false">0e840b718fb6e3c4369e</guid>
+<description>2027-01-09T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
 </item>
 </channel>
 </rss>
