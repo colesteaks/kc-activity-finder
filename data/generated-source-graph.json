@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T11:27:24.078440-06:00",
+  "generated_at": "2026-12-28T08:23:29.269611-06:00",
   "seed_sha256": "0a268fbfd2c4098c22795598bd4b11fa81809878f0928e9469945e1d479627d3",
   "authority": "data/source-graph.json",
   "approved_registry": "data/collection-sources.json",
@@ -1992,6 +1992,37 @@
       ],
       "provenance": "reviewed-supplement",
       "place_ids": []
+    },
+    {
+      "id": "op-bietigheim-bissingen-park",
+      "label": "Bietigheim-Bissingen Park",
+      "url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "role": "organizer",
+      "region": "Kansas City metro",
+      "categories": [
+        "outdoor_recreation",
+        "play_attractions",
+        "games_hobbies"
+      ],
+      "activity_kinds": [
+        "evergreen"
+      ],
+      "required_leaves": [
+        "published access hours and exceptions",
+        "amenity-specific seasonal operation",
+        "age and participation evidence"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://www.kcdaily.com/p/wish-you-were-bier",
+          "relationship": "Preserved newsletter proposal leads to city park; canonical .gov page now contains full amenities, address and hours.",
+          "observed_at": "2026-12-28T14:18:04.911045+00:00"
+        }
+      ],
+      "provenance": "reviewed-supplement",
+      "place_ids": [
+        "op-bietigheim-bissingen-park"
+      ]
     }
   ],
   "edges": [
@@ -2072,6 +2103,162 @@
       "to_url": "https://www.kcdaily.com/p/your-passport-to-local-dining",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.kcdaily.com/archive?page=2"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://wowwindowboxes.com/overland-park",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://nye-2027-8xzaf.tripleseattickets.com/registration/select",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://powerandlightdistrict.com/events-and-entertainment/events/nye-live",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://atlas9.rezdy.com/789125/nye-2026-special-transmission-the-fifth-element?_ga_data=e30%253D",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.margaritavilleresorts.com/margaritaville-hotel-kansas-city/special-offers/newyearseveinparadise26",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.eventbrite.com/e/new-years-eve-midnight-utopia-tickets-2004456242580?aff=oddtdtcreator&keep_tld=true",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://seatgeek.com/light-up-the-pitch-tickets?sgo_ac_passthrough=LUTPKCDAILY&aid=16179&pid=kc_daily&rid=1000127",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://designglxygroup.com/studio",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://maps.app.goo.gl/ZodHBYDa5GqkZbRc7",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://presley-pierce-interiors.square.site",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.bizjournals.com/kansascity/news/2026/12/24/molzer-west-bottoms-redevelopment-someraroad.html",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.instagram.com/p/DhV4opbpDu_?hl=en",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://kcdaily.myshopify.com/products/2027-kc-daily-daily-dine-card",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://jobs.kcdaily.com",
+      "relationship": "unreviewed-newsletter-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.kcdaily.com/guides",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://kcdaily.dnnr.io",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://wowwindowboxes.com/overland-park",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://wowwindowboxes.com/overland-park",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://nye-2027-8xzaf.tripleseattickets.com/registration/select",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://powerandlightdistrict.com/events-and-entertainment/events/nye-live",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.eventbrite.com/e/new-years-eve-midnight-utopia-tickets-2004456242580?aff=oddtdtcreator&keep_tld=true",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.kcdaily.com/login?postSlug=%2Fp%2Fmidnight-or-bust",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.kcdaily.com/login?postSlug=%2Fp%2Fmidnight-or-bust",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://seatgeek.com/light-up-the-pitch-tickets?sgo_ac_passthrough=LUTPKCDAILY&aid=16179&pid=kc_daily&rid=1000127&utm_id=2026_light_up_the_pitch&utm_source=kc_daily&utm_medium=kc_daily&utm_campaign=2026_light_up_the_pitch&utm_content=kc_daily",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://kcdaily.dnnr.io",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
+    },
+    {
+      "from": "kc-daily",
+      "to_url": "https://www.kcdaily.com/p/12-must-visit-museums-in-kansas-city",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.kcdaily.com/p/midnight-or-bust"
     },
     {
       "from": "kc-daily",
@@ -4780,198 +4967,6 @@
       "observed_on": "https://www.kcdaily.com/p/your-passport-to-local-dining"
     },
     {
-      "from": "kc-daily",
-      "to_url": "https://fieldsedge.bookeddirectly.host",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://fieldsedge.bookeddirectly.host/property/8bd3fa",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "http://luminarypark.org",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://luminarypark.org/construction",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions/american-prospects-and-landscape-photography-1839-to-today",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions/personal-best",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions/form-and-flow-contemporary-shanshui-landscapes",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.theaterleague.org",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://therealest.org/ms01/nl/index.html",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.si.com/college/kansas/olympic-sports/kansas-soccer-upsets-michigan-state-in-2ot-to-advance-to-first-ever-elite-8",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.betus.com.pa/nfl/news/best-sports-bars-2026",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.instagram.com/p/DgX03CwGrHJ",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.t-mobilecenter.com/events/detail/kumu26",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://kclibrary.org/news/2022-02/new-folly-theater-collection-now-open-researchers",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.instagram.com/kansascitydaily",
-      "relationship": "unreviewed-newsletter-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.kcdaily.com/guides",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://kcdaily.dnnr.io",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "http://luminarypark.org",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://luminarypark.org/construction",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "http://luminarypark.org",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions?utm_source=KC_daily&utm_medium=enews&utm_campaign=FY27winter_collections",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions/american-prospects-and-landscape-photography-1839-to-today?utm_source=KC_daily&utm_medium=enews&utm_campaign=FY27winter_collections",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions/personal-best?utm_source=KC_daily&utm_medium=enews&utm_campaign=FY27winter_collections",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions/form-and-flow-contemporary-shanshui-landscapes?utm_source=KC_daily&utm_medium=enews&utm_campaign=FY27winter_collections",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://nelson-atkins.org/art/exhibitions?utm_source=KC_daily&utm_medium=enews&utm_campaign=FY27winter_collections",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.theaterleague.org?utm_campaign=kc-daily-live-on-stage-december-2026&utm_medium=referral&utm_source=www.kcdaily.com",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.si.com/college/kansas/olympic-sports/kansas-soccer-upsets-michigan-state-in-2ot-to-advance-to-first-ever-elite-8",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.betus.com.pa/nfl/news/best-sports-bars-2026",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.t-mobilecenter.com/events/detail/kumu26",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://kcdaily.dnnr.io",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
-      "from": "kc-daily",
-      "to_url": "https://www.kcdaily.com/p/12-must-visit-museums-in-kansas-city",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.kcdaily.com/p/please-seek-an-alternate-route"
-    },
-    {
       "from": "lawrence-arts",
       "to_url": "https://lawrenceartscenter.org/events-at-lawrence-arts-center",
       "relationship": "unreviewed-outbound-link",
@@ -5663,18 +5658,6 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
@@ -5682,6 +5665,12 @@
     {
       "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -5735,6 +5724,12 @@
     },
     {
       "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
@@ -5771,18 +5766,6 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-break-wonders",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
-    },
-    {
-      "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
@@ -5814,6 +5797,12 @@
     {
       "from": "crystal-bridges",
       "to_url": "https://crystalbridges.org/events/exhibition-tour-keith-haring-in-3d",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -5903,55 +5892,61 @@
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-guided?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/grandma-moses-a-good-days-work?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/keith-haring-in-3d?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/winter-break-wonders?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/many-ways-of-seeing-the-alfred-stieglitz-collection?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/nature-adorned-the-artistry-of-tiffany-and-co-and-the-american-imagination?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-architecture?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/winter-break-wonders?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/special-exhibition-tour-grandma-moses-a-good-days-work?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-big-picture?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
     {
       "from": "crystal-bridges",
-      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-collection-highlights?visitStart=2026-12-27&visitEnd=2027-01-02&selectedDate=2026-12-27",
+      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-architecture?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://crystalbridges.org/calendar/2026-12/"
+    },
+    {
+      "from": "crystal-bridges",
+      "to_url": "https://crystalbridges.org/events/2025-drop-in-tour-collection-highlights?visitStart=2026-12-28&visitEnd=2027-01-03&selectedDate=2026-12-28",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://crystalbridges.org/calendar/2026-12/"
     },
@@ -6012,24 +6007,6 @@
     {
       "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/latin-night-como-black-white-new-years-eve-celebration",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -6138,6 +6115,24 @@
     {
       "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/new-years-eve-on-the-blufftop",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/latin-night-como-black-white-new-years-eve-celebration",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -6786,6 +6781,12 @@
     {
       "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/directory/d-sport-graphics",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -8051,7 +8052,7 @@
     },
     {
       "from": "weston-bend",
-      "to_url": "https://mostateparks.com/park/big-lake-state-park",
+      "to_url": "https://mostateparks.com/park/lewis-and-clark-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/weston-bend-state-park"
     },
@@ -12467,13 +12468,13 @@
     },
     {
       "from": "rock-bridge-state-park",
-      "to_url": "https://mostateparks.com/park/annie-and-abel-van-meter-state-park",
+      "to_url": "https://mostateparks.com/park/rock-bridge-memorial-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park"
     },
     {
       "from": "rock-bridge-state-park",
-      "to_url": "https://mostateparks.com/park/lake-ozarks-state-park",
+      "to_url": "https://mostateparks.com/park/pershing-state-park",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park"
     },
@@ -14345,37 +14346,13 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/music-dance",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/aubrey-vineyards-live-music",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/kid-centric",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/bingo-benefit-2",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/free-events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/chiefs-watch-party-at-casual-animal-brewing",
+      "to_url": "https://www.visitkc.com/events/camp-winterview-at-the-view-session-2",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14411,18 +14388,6 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/festivals",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/evergy-festival-of-lights",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/exhibits",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14436,48 +14401,6 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/listings/the-nelson-atkins-museum-of-art",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/free-events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/free-sunday-jam-hosted-by-levee-town",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/free-events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/free-weekend-fun-bach-to-nature",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/listings/the-nelson-atkins-museum-of-art",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/sports",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/game-day-watch-party-chiefs-vs-49ers",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14507,13 +14430,13 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/outdoors",
+      "to_url": "https://www.visitkc.com/events/type/music-dance",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/kansas-city-chiefs-vs-san-francisco-49ers",
+      "to_url": "https://www.visitkc.com/events/karaoke-monday-with-hannah",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14531,18 +14454,6 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/live-jazz",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/live-jazz-with-bram-wijnands",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/exhibits",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14550,6 +14461,18 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/mayors-christmas-tree-ornaments-through-the-years",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/free-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/monday-story-time",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14568,54 +14491,6 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/listings/the-national-museum-of-toys-and-miniatures",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/on-the-road-again-a-new-years-bash",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/kid-centric",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/penguin-march",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/kid-centric",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/play-times-for-kids-at-bump-city",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/tours",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/plaza-lights-and-crestwood-urban-hike",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14675,37 +14550,7 @@
     },
     {
       "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/the-phantom-carriage",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/theatre",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/the-pigeon-gets-a-big-time-holiday-extravaganza",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/type/exhibits",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/events/the-unseen",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitkc.com/events/"
-    },
-    {
-      "from": "visitkc",
-      "to_url": "https://www.visitkc.com/listings/nerman-museum-of-contemporary-art-2",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -14789,6 +14634,18 @@
     },
     {
       "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/free-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/beer-kitchen-music-bingo",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
       "to_url": "https://www.visitkc.com/events/type/kid-centric",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
@@ -14814,6 +14671,138 @@
     {
       "from": "visitkc",
       "to_url": "https://www.visitkc.com/listings/jackson-county-parks-rec",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/concerts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/colby-gile-live-music-tuesdays-at-sail-away-wine",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/copy-of-bar-north-pole",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/glow-north-illuminated-walk-through-experience",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/special-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/half-off-tuesdays-at-atlas9",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/ice-skating-at-crown-center-2",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/light-up-the-pitch-at-cpkc-stadium",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/exhibits",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/mayors-christmas-tree-ornaments-through-the-years",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/music-dance",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/new-jazz-order",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/free-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/sar-ko-aglow",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/holiday-activities",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/snowday-hideaway-rooftop-igloos",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/type/free-events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitkc.com/events/"
+    },
+    {
+      "from": "visitkc",
+      "to_url": "https://www.visitkc.com/events/spectacle-of-lights",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitkc.com/events/"
     },
@@ -20162,6 +20151,78 @@
       "to_url": "https://kansascityzoo.org/camp/overnight/public",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://kansascityzoo.org/camp/overnight/indoor"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/parks-and-trails",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/parks",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/list-of-city-parks",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/855/City-Events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.tiktok.com/@cityofoverlandpark",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/469/Overland-Park-Arboretum-Botanical-Garden",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/380/Farmers-Market",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://www.opkansas.gov/159/Scheels-Soccer-Complex",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://online.encodeplus.com/regs/overlandpark-ks/index.aspx",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+    },
+    {
+      "from": "op-bietigheim-bissingen-park",
+      "to_url": "https://opkansas.myshopify.com",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
     }
   ],
   "discovery_health": [
@@ -20343,7 +20404,7 @@
     {
       "id": "mavericks",
       "status": "failed",
-      "error": "HTTP Error 403: Forbidden"
+      "error": "HTTP Error 405: Not Allowed"
     },
     {
       "id": "independence-japan",
@@ -20519,6 +20580,11 @@
       "id": "kc-zoo-indoor-overnights",
       "status": "checked",
       "pages": 1
+    },
+    {
+      "id": "op-bietigheim-bissingen-park",
+      "status": "checked",
+      "pages": 1
     }
   ],
   "newsletter_source_map": {
@@ -20553,18 +20619,20 @@
           "weston-bend",
           "visitkc",
           "jcprd-parks",
-          "mdc-events"
+          "mdc-events",
+          "op-bietigheim-bissingen-park"
         ],
         "collecting_routes": [
           "weston-bend",
           "visitkc",
-          "mdc-events"
+          "mdc-events",
+          "op-bietigheim-bissingen-park"
         ],
         "status": "collecting",
         "depth_tier": "strong",
         "distinct_offerings": 30,
-        "live_calendar_offerings": 29,
-        "first_party_offerings": 10,
+        "live_calendar_offerings": 28,
+        "first_party_offerings": 11,
         "next_search": "Kansas City metro hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -20583,9 +20651,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 66,
-        "live_calendar_offerings": 65,
-        "first_party_offerings": 26,
+        "distinct_offerings": 64,
+        "live_calendar_offerings": 63,
+        "first_party_offerings": 27,
         "next_search": "Kansas City metro youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -20604,9 +20672,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 457,
-        "live_calendar_offerings": 457,
-        "first_party_offerings": 413,
+        "distinct_offerings": 456,
+        "live_calendar_offerings": 456,
+        "first_party_offerings": 414,
         "next_search": "Kansas City metro professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -20643,9 +20711,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 33,
-        "live_calendar_offerings": 32,
-        "first_party_offerings": 14,
+        "distinct_offerings": 37,
+        "live_calendar_offerings": 36,
+        "first_party_offerings": 18,
         "next_search": "Kansas City metro temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -20704,9 +20772,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 22,
-        "live_calendar_offerings": 20,
-        "first_party_offerings": 19,
+        "distinct_offerings": 29,
+        "live_calendar_offerings": 27,
+        "first_party_offerings": 26,
         "next_search": "Kansas City metro nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -20726,9 +20794,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 246,
-        "live_calendar_offerings": 246,
-        "first_party_offerings": 144,
+        "distinct_offerings": 247,
+        "live_calendar_offerings": 247,
+        "first_party_offerings": 146,
         "next_search": "Kansas City metro concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -20769,9 +20837,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 35,
-        "live_calendar_offerings": 34,
-        "first_party_offerings": 35,
+        "distinct_offerings": 36,
+        "live_calendar_offerings": 35,
+        "first_party_offerings": 36,
         "next_search": "Kansas City metro classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -20800,16 +20868,18 @@
         "category": "play_attractions",
         "routes": [
           "science-city",
-          "wonderscope-volunteer"
+          "wonderscope-volunteer",
+          "op-bietigheim-bissingen-park"
         ],
         "collecting_routes": [
-          "science-city"
+          "science-city",
+          "op-bietigheim-bissingen-park"
         ],
         "status": "collecting",
         "depth_tier": "thin",
-        "distinct_offerings": 1,
+        "distinct_offerings": 2,
         "live_calendar_offerings": 0,
-        "first_party_offerings": 1,
+        "first_party_offerings": 2,
         "next_search": "Kansas City metro playgrounds indoor play amusement escape rooms mini golf official programs calendar registration"
       },
       {
@@ -20824,8 +20894,8 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 39,
-        "live_calendar_offerings": 38,
+        "distinct_offerings": 35,
+        "live_calendar_offerings": 34,
         "first_party_offerings": 7,
         "next_search": "Kansas City metro food festivals tastings dining cooking breweries official programs calendar registration"
       },
@@ -20864,9 +20934,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 21,
-        "live_calendar_offerings": 21,
-        "first_party_offerings": 0,
+        "distinct_offerings": 22,
+        "live_calendar_offerings": 22,
+        "first_party_offerings": 1,
         "next_search": "Kansas City metro festivals fairs holiday seasonal celebrations official programs calendar registration"
       },
       {
@@ -20875,16 +20945,18 @@
         "routes": [
           "kc-library",
           "kc-convention",
-          "jcprd-parks"
+          "jcprd-parks",
+          "op-bietigheim-bissingen-park"
         ],
         "collecting_routes": [
-          "jcprd-parks"
+          "jcprd-parks",
+          "op-bietigheim-bissingen-park"
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 13,
+        "distinct_offerings": 14,
         "live_calendar_offerings": 13,
-        "first_party_offerings": 13,
+        "first_party_offerings": 14,
         "next_search": "Kansas City metro board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -20907,14 +20979,16 @@
           "liberty-mo"
         ],
         "collecting_routes": [
+          "kc-parks",
           "visitkc",
-          "kc-convention"
+          "kc-convention",
+          "liberty-mo"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 83,
-        "live_calendar_offerings": 83,
-        "first_party_offerings": 60,
+        "distinct_offerings": 87,
+        "live_calendar_offerings": 87,
+        "first_party_offerings": 65,
         "next_search": "Kansas City metro meetups cultural community social clubs official programs calendar registration"
       },
       {
@@ -20927,9 +21001,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 15,
-        "live_calendar_offerings": 15,
-        "first_party_offerings": 15,
+        "distinct_offerings": 17,
+        "live_calendar_offerings": 17,
+        "first_party_offerings": 17,
         "next_search": "Kansas City metro volunteer service conservation citizen science official programs calendar registration"
       },
       {
@@ -20988,9 +21062,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 8,
-        "live_calendar_offerings": 8,
-        "first_party_offerings": 8,
+        "distinct_offerings": 2,
+        "live_calendar_offerings": 2,
+        "first_party_offerings": 2,
         "next_search": "Lawrence hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -21006,9 +21080,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 31,
-        "live_calendar_offerings": 30,
-        "first_party_offerings": 31,
+        "distinct_offerings": 15,
+        "live_calendar_offerings": 14,
+        "first_party_offerings": 15,
         "next_search": "Lawrence youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -21018,9 +21092,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 219,
-        "live_calendar_offerings": 219,
-        "first_party_offerings": 219,
+        "distinct_offerings": 93,
+        "live_calendar_offerings": 93,
+        "first_party_offerings": 93,
         "next_search": "Lawrence professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -21054,10 +21128,10 @@
           "ku-events"
         ],
         "status": "collecting",
-        "depth_tier": "strong",
-        "distinct_offerings": 19,
-        "live_calendar_offerings": 19,
-        "first_party_offerings": 19,
+        "depth_tier": "active",
+        "distinct_offerings": 13,
+        "live_calendar_offerings": 13,
+        "first_party_offerings": 13,
         "next_search": "Lawrence temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -21069,9 +21143,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 13,
-        "live_calendar_offerings": 13,
-        "first_party_offerings": 13,
+        "distinct_offerings": 11,
+        "live_calendar_offerings": 11,
+        "first_party_offerings": 11,
         "next_search": "Lawrence history museums heritage cultural celebrations official programs calendar registration"
       },
       {
@@ -21086,9 +21160,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 12,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 12,
+        "distinct_offerings": 6,
+        "live_calendar_offerings": 6,
+        "first_party_offerings": 6,
         "next_search": "Lawrence science planetarium STEM makers robotics official programs calendar registration"
       },
       {
@@ -21101,9 +21175,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 15,
-        "live_calendar_offerings": 15,
-        "first_party_offerings": 15,
+        "distinct_offerings": 5,
+        "live_calendar_offerings": 5,
+        "first_party_offerings": 5,
         "next_search": "Lawrence nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -21118,9 +21192,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 45,
-        "live_calendar_offerings": 45,
-        "first_party_offerings": 45,
+        "distinct_offerings": 22,
+        "live_calendar_offerings": 22,
+        "first_party_offerings": 22,
         "next_search": "Lawrence concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -21134,9 +21208,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 142,
-        "live_calendar_offerings": 142,
-        "first_party_offerings": 142,
+        "distinct_offerings": 35,
+        "live_calendar_offerings": 35,
+        "first_party_offerings": 35,
         "next_search": "Lawrence cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -21155,9 +21229,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 88,
-        "live_calendar_offerings": 88,
-        "first_party_offerings": 88,
+        "distinct_offerings": 48,
+        "live_calendar_offerings": 48,
+        "first_party_offerings": 48,
         "next_search": "Lawrence classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -21171,9 +21245,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 7,
-        "live_calendar_offerings": 7,
-        "first_party_offerings": 7,
+        "distinct_offerings": 1,
+        "live_calendar_offerings": 1,
+        "first_party_offerings": 1,
         "next_search": "Lawrence day camps overnight camps summer school break official programs calendar registration"
       },
       {
@@ -21200,9 +21274,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 16,
-        "live_calendar_offerings": 16,
-        "first_party_offerings": 16,
+        "distinct_offerings": 5,
+        "live_calendar_offerings": 5,
+        "first_party_offerings": 5,
         "next_search": "Lawrence food festivals tastings dining cooking breweries official programs calendar registration"
       },
       {
@@ -21212,9 +21286,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 2,
-        "live_calendar_offerings": 2,
-        "first_party_offerings": 2,
+        "distinct_offerings": 0,
+        "live_calendar_offerings": 0,
+        "first_party_offerings": 0,
         "next_search": "Lawrence farmers markets craft fairs vintage holiday markets official programs calendar registration"
       },
       {
@@ -21224,9 +21298,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 19,
-        "live_calendar_offerings": 19,
-        "first_party_offerings": 19,
+        "distinct_offerings": 14,
+        "live_calendar_offerings": 14,
+        "first_party_offerings": 14,
         "next_search": "Lawrence festivals fairs holiday seasonal celebrations official programs calendar registration"
       },
       {
@@ -21236,9 +21310,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 21,
-        "live_calendar_offerings": 21,
-        "first_party_offerings": 21,
+        "distinct_offerings": 9,
+        "live_calendar_offerings": 9,
+        "first_party_offerings": 9,
         "next_search": "Lawrence board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -21268,9 +21342,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 4,
-        "live_calendar_offerings": 4,
-        "first_party_offerings": 4,
+        "distinct_offerings": 0,
+        "live_calendar_offerings": 0,
+        "first_party_offerings": 0,
         "next_search": "Lawrence volunteer service conservation citizen science official programs calendar registration"
       },
       {
@@ -21284,9 +21358,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 357,
-        "live_calendar_offerings": 357,
-        "first_party_offerings": 357,
+        "distinct_offerings": 88,
+        "live_calendar_offerings": 88,
+        "first_party_offerings": 88,
         "next_search": "Lawrence libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -21313,9 +21387,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 5,
-        "live_calendar_offerings": 5,
-        "first_party_offerings": 5,
+        "distinct_offerings": 1,
+        "live_calendar_offerings": 1,
+        "first_party_offerings": 1,
         "next_search": "Lawrence walking tours architecture day trips agritourism official programs calendar registration"
       },
       {
@@ -21351,9 +21425,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 7,
-        "live_calendar_offerings": 6,
-        "first_party_offerings": 7,
+        "distinct_offerings": 9,
+        "live_calendar_offerings": 8,
+        "first_party_offerings": 9,
         "next_search": "Columbia youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -21369,9 +21443,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 83,
-        "live_calendar_offerings": 83,
-        "first_party_offerings": 78,
+        "distinct_offerings": 85,
+        "live_calendar_offerings": 85,
+        "first_party_offerings": 80,
         "next_search": "Columbia professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -21406,9 +21480,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 55,
-        "live_calendar_offerings": 53,
-        "first_party_offerings": 53,
+        "distinct_offerings": 57,
+        "live_calendar_offerings": 55,
+        "first_party_offerings": 55,
         "next_search": "Columbia temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -21472,9 +21546,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 30,
-        "live_calendar_offerings": 30,
-        "first_party_offerings": 30,
+        "distinct_offerings": 31,
+        "live_calendar_offerings": 31,
+        "first_party_offerings": 31,
         "next_search": "Columbia concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -21490,9 +21564,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 57,
-        "live_calendar_offerings": 56,
-        "first_party_offerings": 57,
+        "distinct_offerings": 60,
+        "live_calendar_offerings": 59,
+        "first_party_offerings": 60,
         "next_search": "Columbia cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -21651,9 +21725,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 222,
-        "live_calendar_offerings": 221,
-        "first_party_offerings": 222,
+        "distinct_offerings": 230,
+        "live_calendar_offerings": 229,
+        "first_party_offerings": 230,
         "next_search": "Columbia libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -22158,9 +22232,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 1,
-        "live_calendar_offerings": 1,
-        "first_party_offerings": 1,
+        "distinct_offerings": 2,
+        "live_calendar_offerings": 2,
+        "first_party_offerings": 2,
         "next_search": "surrounding areas cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -22248,9 +22322,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 0,
-        "live_calendar_offerings": 0,
-        "first_party_offerings": 0,
+        "distinct_offerings": 1,
+        "live_calendar_offerings": 1,
+        "first_party_offerings": 1,
         "next_search": "surrounding areas board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -22352,9 +22426,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 99,
-        "live_calendar_offerings": 99,
-        "first_party_offerings": 99,
+        "distinct_offerings": 100,
+        "live_calendar_offerings": 100,
+        "first_party_offerings": 100,
         "next_search": "Topeka & Flint Hills professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -22382,9 +22456,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 45,
-        "live_calendar_offerings": 45,
-        "first_party_offerings": 45,
+        "distinct_offerings": 46,
+        "live_calendar_offerings": 46,
+        "first_party_offerings": 46,
         "next_search": "Topeka & Flint Hills temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -22394,9 +22468,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 17,
-        "live_calendar_offerings": 17,
-        "first_party_offerings": 17,
+        "distinct_offerings": 16,
+        "live_calendar_offerings": 16,
+        "first_party_offerings": 16,
         "next_search": "Topeka & Flint Hills history museums heritage cultural celebrations official programs calendar registration"
       },
       {
@@ -22438,9 +22512,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 8,
-        "live_calendar_offerings": 8,
-        "first_party_offerings": 8,
+        "distinct_offerings": 9,
+        "live_calendar_offerings": 9,
+        "first_party_offerings": 9,
         "next_search": "Topeka & Flint Hills concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -22454,9 +22528,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 30,
-        "live_calendar_offerings": 30,
-        "first_party_offerings": 30,
+        "distinct_offerings": 32,
+        "live_calendar_offerings": 32,
+        "first_party_offerings": 32,
         "next_search": "Topeka & Flint Hills cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -22472,9 +22546,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 57,
-        "live_calendar_offerings": 57,
-        "first_party_offerings": 57,
+        "distinct_offerings": 58,
+        "live_calendar_offerings": 58,
+        "first_party_offerings": 58,
         "next_search": "Topeka & Flint Hills classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -22508,9 +22582,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 24,
-        "live_calendar_offerings": 24,
-        "first_party_offerings": 24,
+        "distinct_offerings": 25,
+        "live_calendar_offerings": 25,
+        "first_party_offerings": 25,
         "next_search": "Topeka & Flint Hills food festivals tastings dining cooking breweries official programs calendar registration"
       },
       {
@@ -22561,9 +22635,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 19,
-        "live_calendar_offerings": 19,
-        "first_party_offerings": 19,
+        "distinct_offerings": 21,
+        "live_calendar_offerings": 21,
+        "first_party_offerings": 21,
         "next_search": "Topeka & Flint Hills meetups cultural community social clubs official programs calendar registration"
       },
       {
@@ -22589,9 +22663,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 122,
-        "live_calendar_offerings": 122,
-        "first_party_offerings": 122,
+        "distinct_offerings": 125,
+        "live_calendar_offerings": 125,
+        "first_party_offerings": 125,
         "next_search": "Topeka & Flint Hills libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -23524,9 +23598,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 20,
-        "live_calendar_offerings": 20,
-        "first_party_offerings": 20,
+        "distinct_offerings": 21,
+        "live_calendar_offerings": 21,
+        "first_party_offerings": 21,
         "next_search": "Springfield & Ozarks professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -23548,9 +23622,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 40,
-        "live_calendar_offerings": 40,
-        "first_party_offerings": 40,
+        "distinct_offerings": 42,
+        "live_calendar_offerings": 42,
+        "first_party_offerings": 42,
         "next_search": "Springfield & Ozarks temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -23616,9 +23690,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 90,
-        "live_calendar_offerings": 90,
-        "first_party_offerings": 90,
+        "distinct_offerings": 97,
+        "live_calendar_offerings": 97,
+        "first_party_offerings": 97,
         "next_search": "Springfield & Ozarks cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -23634,9 +23708,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 9,
-        "live_calendar_offerings": 9,
-        "first_party_offerings": 9,
+        "distinct_offerings": 11,
+        "live_calendar_offerings": 11,
+        "first_party_offerings": 11,
         "next_search": "Springfield & Ozarks classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -23706,9 +23780,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 5,
-        "live_calendar_offerings": 5,
-        "first_party_offerings": 5,
+        "distinct_offerings": 6,
+        "live_calendar_offerings": 6,
+        "first_party_offerings": 6,
         "next_search": "Springfield & Ozarks board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -23748,9 +23822,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 186,
-        "live_calendar_offerings": 186,
-        "first_party_offerings": 186,
+        "distinct_offerings": 197,
+        "live_calendar_offerings": 197,
+        "first_party_offerings": 197,
         "next_search": "Springfield & Ozarks libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -23836,9 +23910,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 12,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 12,
+        "distinct_offerings": 13,
+        "live_calendar_offerings": 13,
+        "first_party_offerings": 13,
         "next_search": "Wichita & Hutchinson temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -23900,9 +23974,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 28,
-        "live_calendar_offerings": 28,
-        "first_party_offerings": 28,
+        "distinct_offerings": 29,
+        "live_calendar_offerings": 29,
+        "first_party_offerings": 29,
         "next_search": "Wichita & Hutchinson cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -23916,9 +23990,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 12,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 12,
+        "distinct_offerings": 13,
+        "live_calendar_offerings": 13,
+        "first_party_offerings": 13,
         "next_search": "Wichita & Hutchinson classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -23992,9 +24066,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 8,
-        "live_calendar_offerings": 8,
-        "first_party_offerings": 8,
+        "distinct_offerings": 9,
+        "live_calendar_offerings": 9,
+        "first_party_offerings": 9,
         "next_search": "Wichita & Hutchinson board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -24034,9 +24108,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 204,
-        "live_calendar_offerings": 204,
-        "first_party_offerings": 204,
+        "distinct_offerings": 214,
+        "live_calendar_offerings": 214,
+        "first_party_offerings": 214,
         "next_search": "Wichita & Hutchinson libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -24122,6 +24196,7 @@
           "columbia-cvb",
           "kc-zoo",
           "nelson",
+          "kc-parks",
           "bentonville-downtown",
           "lawrence-library",
           "naturals-schedule",
@@ -24307,7 +24382,8 @@
           "bentonville-trails",
           "lawrence-indoor-aquatic",
           "midway-mini-golf",
-          "crossroads-golf-bays"
+          "crossroads-golf-bays",
+          "op-bietigheim-bissingen-park"
         ],
         "collecting_routes": [
           "weston-bend",
@@ -24316,7 +24392,8 @@
           "science-city",
           "lawrence-indoor-aquatic",
           "midway-mini-golf",
-          "crossroads-golf-bays"
+          "crossroads-golf-bays",
+          "op-bietigheim-bissingen-park"
         ]
       },
       {
@@ -24343,19 +24420,19 @@
     ],
     "summary_metrics": {
       "depth_tier_counts": {
-        "strong": 57,
-        "active": 25,
+        "strong": 56,
+        "active": 26,
         "thin": 12,
         "route_only": 21,
         "gap": 127
       },
-      "total_records": 6245,
-      "distinct_offerings": 4091,
-      "concentration_top3_share": 0.4756,
-      "pct_with_verified_age": 0.2053,
+      "total_records": 6234,
+      "distinct_offerings": 4119,
+      "concentration_top3_share": 0.4694,
+      "pct_with_verified_age": 0.206,
       "pct_with_audience_hint": 1.0,
-      "pct_with_geo": 0.4602,
-      "pct_stale": 0.13
+      "pct_with_geo": 0.454,
+      "pct_stale": 0.1691
     },
     "note": "A route is a research lead, not proof that every program has been collected. Depth tiers distinguish single-stub thin cells from active/strong live calendars."
   },
@@ -24841,6 +24918,20 @@
       "hours_source": null,
       "coordinate_source": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=1400+W+Museum+Blvd%2C+Wichita%2C+KS+67203&benchmark=Public_AR_Current&format=json",
       "offering_sources": [],
+      "provenance": "reviewed-place-registry"
+    },
+    {
+      "id": "op-bietigheim-bissingen-park",
+      "label": "Bietigheim-Bissingen Park",
+      "url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "parent_route_ids": [
+        "op-bietigheim-bissingen-park"
+      ],
+      "hours_source": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "coordinate_source": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "offering_sources": [
+        "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+      ],
       "provenance": "reviewed-place-registry"
     }
   ]
