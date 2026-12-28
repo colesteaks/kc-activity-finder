@@ -64,12 +64,33 @@ def downtown_events(body, page):
     """Read explicit dated cards; never infer years, age limits or ticket stock."""
     soup = BeautifulSoup(body, 'html.parser')
     rows = []
-    clock = r'\d{1,2}(?::\d{2})?\s*(?:am|pm)'
+    entries = []
     for card in soup.select('a.evcard[href]'):
-        title = text(card.select_one('.evcard-content-headline'))
-        stamp = text(card.select_one('.evcard-content-date'))
-        times = text(card.select_one('.evcard-content-time'))
-        link = urljoin(page, card['href'])
+        entries.append((
+            text(card.select_one('.evcard-content-headline')),
+            text(card.select_one('.evcard-content-date')),
+            text(card.select_one('.evcard-content-time')),
+            urljoin(page, card['href']),
+            text(card.select_one('.evcard-content-venue')),
+            'Visible organizer calendar card.',
+        ))
+    # Only explicit Dates and Times rows on the same offering's detail page.
+    # Never expand a season sentence or infer dates omitted for holidays.
+    target = urlsplit(page)
+    if target.scheme == 'https' and target.path.startswith('/do/') and not target.username and not target.password:
+        title = text(soup.select_one('main h1'))
+        venue = ''
+        for heading in soup.select('main h2.on-detail'):
+            if text(heading) == 'Location':
+                box = heading.find_next_sibling()
+                venue = text(box.select_one('a[href^="/go/"]')) if box else ''
+                break
+        for item in soup.select('main ul.datelist li'):
+            entries.append((title, text(item.select_one('.dldate')),
+                            text(item.select_one('.dltime')), page, venue,
+                            'Explicit organizer detail-page occurrence.'))
+    clock = r'\d{1,2}(?::\d{2})?\s*(?:am|pm)'
+    for title, stamp, times, link, venue, description in entries:
         target = urlsplit(link)
         if (
             not title
@@ -110,14 +131,14 @@ def downtown_events(body, page):
             'startDate': start,
             'endDate': finish,
             'url': link,
-            'location': {'name': text(card.select_one('.evcard-content-venue'))},
+            'location': {'name': venue},
             '_all_day': all_day,
             '_evidence_quote': stamp + (' ' + times if times else ''),
             '_schedule': {
                 'kind': 'one_off',
                 'note': 'Explicit visible calendar occurrence; additional series dates may exist on the detail page.',
             },
-            'description': 'Visible organizer calendar card. Confirm admission, age rules and registration on the linked detail page.',
+            'description': description + ' Confirm admission, age rules and registration with the organizer.',
         })
     return rows
 
