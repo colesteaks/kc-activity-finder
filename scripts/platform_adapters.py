@@ -789,6 +789,8 @@ def mlb_schedule_events(data: dict, source: dict, page: str) -> list[dict]:
     rows: list[dict] = []
     team_id = source.get('team_id')
     home_only = source.get('home_only', True)
+    # The API calls spring-training games "home" even when they are played in Arizona.
+    home_venues = source.get('home_venues')
     for day_entry in data.get('dates', []):
         for game in day_entry.get('games', []):
             teams = game.get('teams') or {}
@@ -803,6 +805,8 @@ def mlb_schedule_events(data: dict, source: dict, page: str) -> list[dict]:
             home_name = home.get('name') or source['name']
             title = f'{away_name} at {home_name}'
             venue = (game.get('venue') or {}).get('name') or source['name']
+            if home_venues and venue not in home_venues:
+                continue
             state = ((game.get('status') or {}).get('detailedState') or '').lower()
             ev_status = 'EventCancelled' if 'cancel' in state else 'EventPostponed' if 'postpon' in state else 'EventScheduled'
             rows.append({

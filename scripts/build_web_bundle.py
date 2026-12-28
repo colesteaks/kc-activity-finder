@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from enrichment import is_promo_listing
+from enrichment import is_closure_notice, is_promo_listing
 
 ROOT = Path(__file__).resolve().parents[1]
 SOFT_BUNDLE_TARGET = 1_000_000
@@ -223,6 +223,7 @@ def _items(activities: list[dict], limit: int = 40) -> list[dict]:
         if row.get('date') and row.get('url')
         and not row.get('stale') and not row.get('disappeared')
         and not is_promo_listing(row)
+        and not is_closure_notice(row)
     ]
     dated.sort(key=lambda row: (row.get('date') or '9999', row.get('title') or ''))
     return dated[:limit]

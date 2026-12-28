@@ -2,14 +2,16 @@ import json
 import sys
 import tempfile
 import unittest
+import unittest.mock
 from datetime import datetime, timedelta
+from email.message import Message
 from pathlib import Path
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from calendar_adapters import infer_metro_city, visitkc_events
-from collect_activities import (TZ, age_rules, jsonld_events, normalize, reconcile,
+from collect_activities import (TZ, Fetcher, age_rules, jsonld_events, normalize, reconcile,
                                 structured_events, run, safe_url, columbia_event, explicit_age_guidance)
 from validate_public_data import validate_public
 
@@ -157,6 +159,37 @@ class CollectorTests(unittest.TestCase):
                         f.fetch(f'http://127.0.0.1:{srv.server_port}/cross', robots=False)
         finally:
             srv.shutdown(); srv.server_close()
+
+    def _redirect(self, final_url, robots_body='User-agent: *\nDisallow:'):
+        """Serve one page whose response came from final_url, plus robots.txt everywhere."""
+        def open_(request, timeout=None):
+            resp = unittest.mock.MagicMock(); resp.__enter__.return_value = resp; resp.headers = Message()
+            url = request.full_url
+            is_robots = url.endswith('/robots.txt')
+            resp.url = url if is_robots else final_url
+            resp.read.return_value = (robots_body if is_robots and '//www.' in url else 'User-agent: *\nDisallow:' if is_robots else '<p>calendar</p>').encode()
+            return resp
+        return patch('collect_activities.OPENER.open', side_effect=open_)
+
+    def test_www_twin_redirect_is_followed_but_its_robots_rules_apply(self):
+        with tempfile.TemporaryDirectory() as tmp, self._redirect('https://www.library.example.test/calendar'):
+            self.assertEqual(Fetcher(Path(tmp)).fetch('https://library.example.test/calendar'), '<p>calendar</p>')
+        with tempfile.TemporaryDirectory() as tmp, self._redirect('https://www.library.example.test/calendar', 'User-agent: *\nDisallow: /calendar'):
+            with self.assertRaisesRegex(ValueError, 'robots.txt disallows'):
+                Fetcher(Path(tmp)).fetch('https://library.example.test/calendar')
+
+    def test_other_host_redirect_is_refused_and_named(self):
+        for host in ('events.library.example.test', 'www.notlibrary.example.test'):
+            with tempfile.TemporaryDirectory() as tmp, self._redirect(f'https://{host}/calendar'):
+                with self.assertRaisesRegex(ValueError, 'registry review: ' + host.replace('.', r'\.')):
+                    Fetcher(Path(tmp)).fetch('https://library.example.test/calendar')
+
+    def test_copied_listing_loses_editor_prefix_and_merges(self):
+        src = {'id': 'visitkc', 'name': 'Area', 'region': 'Kansas City metro', 'city': 'Kansas City', 'kind': 'official-calendar', 'format': 'visitkc', 'url': 'https://example.test'}
+        rows = [normalize({'name': name, 'startDate': '2026-12-30', 'url': 'https://example.test/' + str(i), 'location': {'name': 'North Italia'}}, src, NOW.isoformat(), src['url'])
+                for i, name in enumerate(('Bar North Pole', 'Copy of Bar North Pole'))]
+        self.assertEqual([r['title'] for r in rows], ['Bar North Pole'] * 2)
+        self.assertEqual(len(reconcile([], rows, [], NOW)), 1)
 
     def test_public_dataset(self):
         if (ROOT/'web/activities.json').exists():validate_public(json.loads((ROOT/'web/activities.json').read_text()))

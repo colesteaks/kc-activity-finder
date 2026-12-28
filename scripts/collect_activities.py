@@ -114,26 +114,34 @@ def local_datetime(value):
     return d.astimezone(TZ).isoformat()
 
 
+def same_site(a, b):
+    """The bare domain and its www. twin are one site; other hosts need review."""
+    strip = lambda h: (h or '').lower().removeprefix('www.')
+    return bool(strip(a)) and strip(a) == strip(b)
+
+
 class Fetcher:
     def __init__(self, cache):
         self.cache = cache; cache.mkdir(parents=True, exist_ok=True)
         self.robots = {}; self.requests = 0
 
+    def require_robots(self, origin, url):
+        if origin not in self.robots:
+            rp = urllib.robotparser.RobotFileParser()
+            try:
+                body = self.fetch(origin + '/robots.txt', robots=False)
+                rp.parse(body.splitlines())
+            except urllib.error.HTTPError as e:
+                if e.code not in (404, 410): raise
+                rp.parse([])
+            self.robots[origin] = rp
+        if not self.robots[origin].can_fetch(AGENT, url):
+            raise ValueError('robots.txt disallows this route')
+
     def fetch(self, url, robots=True):
         if not safe_url(url): raise ValueError('Invalid URL')
         p = urlsplit(url); origin = p.scheme + '://' + p.netloc
-        if robots:
-            if origin not in self.robots:
-                rp = urllib.robotparser.RobotFileParser()
-                try:
-                    body = self.fetch(origin + '/robots.txt', robots=False)
-                    rp.parse(body.splitlines())
-                except urllib.error.HTTPError as e:
-                    if e.code not in (404, 410): raise
-                    rp.parse([])
-                self.robots[origin] = rp
-            if not self.robots[origin].can_fetch(AGENT, url):
-                raise ValueError('robots.txt disallows this route')
+        if robots: self.require_robots(origin, url)
         key = hashlib.sha256(url.encode()).hexdigest()
         meta_path = self.cache / (key + '.json'); body_path = self.cache / (key + '.gz')
         meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
@@ -146,8 +154,12 @@ class Fetcher:
         self.requests += 1
         try:
             with OPENER.open(urllib.request.Request(url, headers=headers), timeout=20) as response:
-                if urlsplit(response.url).hostname != p.hostname:
-                    raise ValueError('Cross-host redirect requires source registry review')
+                final = urlsplit(response.url)
+                if final.hostname != p.hostname:
+                    if not same_site(final.hostname, p.hostname):
+                        raise ValueError('Cross-host redirect requires source registry review: ' + str(final.hostname))
+                    # The twin host may publish its own robots rules; honor them too.
+                    if robots: self.require_robots(final.scheme + '://' + final.netloc, response.url)
                 body = response.read(MAX_BYTES + 1)
                 if len(body) > MAX_BYTES: raise ValueError('Source response exceeded size limit')
                 body = response_body(body, response.headers.get('Content-Encoding', ''))
@@ -280,7 +292,8 @@ def explicit_age_guidance(title, description):
 
 
 def normalize(raw, source, observed, page):
-    title = clean(raw.get('name')); start_raw = raw.get('startDate')
+    # Calendar editors duplicate a listing and forget to rename it.
+    title = re.sub(r'^copy of\s+(?=\S)', '', clean(raw.get('name')), flags=re.I); start_raw = raw.get('startDate')
     if not title or (not start_raw and not raw.get('_schedule')): return None
     start = local_datetime(start_raw); end = local_datetime(raw.get('endDate'))
     if end and isoparse(end) < isoparse(start): raise ValueError('Event end precedes start')
@@ -316,14 +329,28 @@ def normalize(raw, source, observed, page):
             'stale': False, 'conflicts': [], 'disappeared': False}, raw, source)
 
 
-def tribe_events(raw):
+def tribe_events(raw, source=None):
+    source = source or {}
     venue = raw.get('venue') or {}
     if not isinstance(venue, dict): venue = {}
-    return {'name': raw.get('title'), 'startDate': raw.get('utc_start_date') + '+00:00' if raw.get('utc_start_date') else raw.get('start_date'),
-            'endDate': raw.get('utc_end_date') + '+00:00' if raw.get('utc_end_date') else raw.get('end_date'),
-            'url': raw.get('url'), 'description': raw.get('excerpt') or raw.get('description') or '', '_all_day': raw.get('all_day', False),
-            'location': {'name': venue.get('venue'), 'address': {'addressLocality': venue.get('city')}},
-            'eventStatus': 'EventScheduled', 'keywords': ' '.join(c.get('name', '') for c in raw.get('categories', []))}
+    title = clean(raw.get('title')); place = clean(venue.get('venue')); city = clean(venue.get('city'))
+    if source.get('venue_in_title') and not place and ' @ ' in title:
+        title, place = (part.strip() for part in title.rsplit(' @ ', 1))
+    city = re.sub(r'^city of\s+', '', city, flags=re.I)
+    if not city and place and source.get('region') == 'Kansas City metro': city = infer_metro_city(place, source['city'])
+    if source.get('central_wall_time'):
+        # This calendar's site clock is set to Mountain Time, but the times typed
+        # into it are Central. Trust the published clock, not the UTC conversion.
+        start, end = raw.get('start_date'), raw.get('end_date')
+    else:
+        start = raw.get('utc_start_date') + '+00:00' if raw.get('utc_start_date') else raw.get('start_date')
+        end = raw.get('utc_end_date') + '+00:00' if raw.get('utc_end_date') else raw.get('end_date')
+    row = {'name': title, 'startDate': start, 'endDate': end,
+           'url': raw.get('url'), 'description': raw.get('excerpt') or raw.get('description') or '', '_all_day': raw.get('all_day', False),
+           'location': {'name': place, 'address': {'addressLocality': city}},
+           'eventStatus': 'EventScheduled', 'keywords': ' '.join(c.get('name', '') for c in raw.get('categories', []))}
+    if city in source.get('city_regions', {}): row['_region'] = source['city_regions'][city]
+    return row
 
 
 def columbia_event(body, page):
@@ -389,7 +416,7 @@ def collect_source(source, start, until, observed, cache):
                 data = json.loads(f.fetch(target)); visited.append(target)
                 for event in data.get('events', []):
                     try:
-                        row = normalize(tribe_events(event), source, observed, event.get('url') or target)
+                        row = normalize(tribe_events(event, source), source, observed, event.get('url') or target)
                         if row: records.append(row)
                     except (ValueError, TypeError) as e: errors.append(str(e))
                 if page >= data.get('total_pages', 1): break
@@ -685,6 +712,27 @@ def reconcile(old, fresh, health, now, disappeared_ttl_days=14):
         if kept['status'] != row['status']:
             kept['conflicts'].append('Organizer and area-calendar status disagreement')
         removed.add(row['id'])
+    # Two area calendars can carry the same outing. Fold an untimed listing into the
+    # one other listing that matches, which also supplies its start time.
+    absorbed = set()
+    area_rows = [r for r in rows if r['source_kind'] == 'official-calendar' and r['id'] not in removed and r.get('date')]
+    by_date = {}
+    for other in area_rows: by_date.setdefault(other['date'], []).append(other)
+    for row in area_rows:
+        if not row.get('all_day') or row['id'] in absorbed or row.get('end_date') not in (None, row['date']): continue
+        matches = [
+            other for other in by_date[row['date']]
+            if other['source_id'] != row['source_id'] and other['id'] not in removed
+            and other.get('end_date') in (None, row['date']) and other.get('stale') == row.get('stale')
+            and _venues_match(row, other) and _titles_similar(row['title'], other['title'])
+        ]
+        if len(matches) != 1: continue
+        kept = matches[0]
+        for proof in row.get('sources', [row['evidence']]):
+            if proof not in kept['sources']: kept['sources'].append(proof)
+        if not kept.get('geo') and row.get('geo'): kept['geo'] = row['geo']
+        if kept['status'] != row['status']: kept['conflicts'].append('Area-calendar status disagreement')
+        removed.add(row['id']); absorbed.add(kept['id'])
     return sorted((r for r in rows if r['id'] not in removed), key=lambda r: (r['start'] or '9999', r['title']))
 
 

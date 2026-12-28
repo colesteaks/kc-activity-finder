@@ -212,6 +212,8 @@ def visitkc_events(body, page):
         venue = node.select_one('.card-text')
         if not link:
             continue
+        if day.endswith('-01-01') and re.search(r"\bNYE\b|new years?[’']?s?[’']? eve\b", text(link), re.I):
+            continue  # The area calendar repeats overnight parties on the morning after.
         venue_name = text(venue)
         loc = {'name': venue_name}
         inferred_city = infer_metro_city(venue_name, '')

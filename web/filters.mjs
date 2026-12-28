@@ -85,6 +85,7 @@ function audienceMatches(activity, wanted) {
 
 export function matches(a, f, places = []) {
   if (!f.include_offers && isPromotion(a)) return false;
+  if (isClosureNotice(a)) return false;
   if (f.audience && !audienceMatches(a, f.audience)) return false;
   if ((f.free_likely === "yes" || f.free_likely === true) && a.hints?.free_likely !== true)
     return false;
@@ -150,6 +151,12 @@ export function matches(a, f, places = []) {
   }
   return true;
 }
+// Keep these patterns in step with scripts/enrichment.py.
+export function isClosureNotice(a) {
+  return /^closed\b(?! caption)|\bclosed (?:for|on|in observance)\b|\bclosedown\b|\b(?:office|offices|facilities|library|libraries|center|centers|branches) closed\b/i.test(
+    a.title || "",
+  );
+}
 export function isPromotion(a) {
   const title = a.title || "";
   const venue = a.venue || "";
@@ -160,7 +167,14 @@ export function isPromotion(a) {
   )
     return false;
   if (
-    /happy hour refresh|half[- ]price happy hour|new .+ drinks|back at minsky|is back at minsky|\bhappy hour\b|\bdrink specials?\b|\b12-step\b|\brecovery group\b|\brooftop igloos?\b|\bhalf[- ]price\b|\btaco tuesday\b|\bdaily specials?\b|\bbrunch specials?\b/i.test(
+    /happy hour refresh|half[- ]price happy hour|new .+ drinks|back at minsky|is back at minsky|\bhappy hour\b|\bdrink specials?\b|\b12-step\b|\brecovery group\b|\brooftop igloos?\b|\bhalf[- ]price\b|\btaco tuesday\b|\bdaily specials?\b|\bbrunch specials?\b|\bdaily deals?\b|\blunch deals?\b|\bweekly specials?\b|\bgift cards?\b|\bopen for lunch\b|\b\d+% off\b|\bhalf off\b|^\$\d+ (?:mon|tues|wednes|thurs|fri|satur|sun)days?\b|^\$\d+ .*\bfries\b/i.test(
+      title,
+    )
+  )
+    return true;
+  if (
+    /minsky[’']s pizza|^beer (?:kitchen|kithcen)\b/i.test(venue) &&
+    !/\bbingo\b|\bkaraoke\b|\bopen mic\b|\bparty\b|\bbeer dinner\b|\brelease\b/i.test(
       title,
     )
   )

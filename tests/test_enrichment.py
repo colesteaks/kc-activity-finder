@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from activity_model import coverage_matrix, enrich
-from enrichment import build_hints, is_promo_listing
+from enrichment import build_hints, is_closure_notice, is_promo_listing
 from geo_model import geo_metadata
 from geocode_places import geocode_address, geocode_places_file
 
@@ -40,6 +40,21 @@ class EnrichmentAndGeoTest(unittest.TestCase):
         self.assertTrue(is_promo_listing({'title': "Christmas at Minsky's!", 'venue': "Minsky's Pizza"}))
         self.assertFalse(is_promo_listing({'title': 'Holiday Pottery Class', 'venue': 'Belger Crane Yard'}))
         self.assertFalse(is_promo_listing({'title': 'Bourbon Tasting Workshop', 'venue': 'J. Rieger'}))
+
+    def test_menu_offers_and_closures_are_separate_from_activities(self):
+        for title, venue in (
+            ('Minsky’s Seasonal Winter Salads are Back!', 'Minsky’s Pizza – Plaza'), ('$8 Daily Deals at Minsky’s', 'Minsky’s Pizza – Plaza'),
+            ('Mussel Mondays', 'Beer Kitchen'), ('$5 Fridays At KC Wine Co', 'KC Wine Co.'), ('Holiday Gift Card Offer | Buy $125 Get $25', 'Melting Pot'),
+            ('$10 Burger + Fries Mondays', 'Iron Horse Bar & Grill'), ('Half Off Tuesdays at Atlas9', 'Atlas9')):
+            self.assertTrue(is_promo_listing({'title': title, 'venue': venue}), title)
+        for title, venue in (
+            ('Beer Kitchen Music Bingo', 'Beer Kitchen'), ('Bar North Pole', 'North Italia'), ('Trivia Night', 'Rockcreek Brewing Co.'),
+            ('Lenexa’s Winter Farmers Market', 'City of Lenexa, Kansas'), ('KC Masonic BBQ', 'Rice-Tremonti Home')):
+            self.assertFalse(is_promo_listing({'title': title, 'venue': venue}), title)
+        for title in ("Closed on New Year's Day", "JCPRD facilities closed in observance of New Year's Day", 'Library Closed for Holiday', 'Libraries Closed'):
+            self.assertTrue(is_closure_notice({'title': title}), title)
+        for title in ('Closed Caption Movie Night', 'Closing Night: Water for Elephants', 'The Closed Door: A Mystery Play'):
+            self.assertFalse(is_closure_notice({'title': title}), title)
 
     def test_two_layer_hints_never_mutate_verified_fields(self):
         symphony = {

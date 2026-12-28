@@ -72,6 +72,13 @@ class RecallTests(unittest.TestCase):
         self.assertEqual(rows[0]['startDate'],'2026-11-07')
         self.assertTrue(rows[0]['_all_day'])
 
+    def test_visitkc_new_years_eve_party_is_not_repeated_on_january_first(self):
+        event=api_data()['posts'][1]['content'];title=visitkc_events('<h2>December 31, 2026</h2>'+event,'https://example.test')[0]['name']
+        for name,kept in (('NYE Party!',False),('Back to the 80s: New Year’s Eve at The Fontaine',False),('New Year’s Day Run',True)):
+            body=event.replace(title,name)
+            self.assertEqual(len(visitkc_events('<h2>December 31, 2026</h2>'+body,'https://example.test')),1)
+            self.assertEqual(len(visitkc_events('<h2>January 1, 2027</h2>'+body,'https://example.test')),int(kept),name)
+
     def test_visitkc_map_point_is_tied_to_the_actual_post_id(self):
         rows=visitkc_api_events(api_data(),'https://example.test')
         self.assertEqual(rows[0]['location']['geo']['latitude'],39)
