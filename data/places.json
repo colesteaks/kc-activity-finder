@@ -67,7 +67,7 @@
         "exceptions": [],
         "complete_week": true,
         "source_url": "https://mostateparks.com/hours/691/park/weston-bend-state-park",
-        "checked_at": "2026-11-30T14:45:52.484217+00:00",
+        "checked_at": "2026-12-28T14:19:20.672306+00:00",
         "notice": "Published regular hours are not live closure or admission confirmation."
       },
       "activities": [
@@ -148,7 +148,7 @@
         "exceptions": [],
         "complete_week": true,
         "source_url": "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park",
-        "checked_at": "2026-11-30T14:45:52.484217+00:00",
+        "checked_at": "2026-12-28T14:19:20.672306+00:00",
         "notice": "Published regular hours are not live closure or admission confirmation."
       },
       "activities": [
@@ -486,7 +486,7 @@
         "exceptions": [],
         "complete_week": true,
         "source_url": "https://www.watkinsmuseum.org/visit/",
-        "checked_at": "2026-11-07T09:17:40.572854-06:00",
+        "checked_at": "2026-12-28T14:19:20.672306+00:00",
         "notice": "Published regular hours are not live closure or admission confirmation."
       },
       "activities": [
@@ -1723,6 +1723,87 @@
         "source_ids": [],
         "venue_aliases": [
           "Wichita Art Museum"
+        ]
+      }
+    },
+    {
+      "id": "op-bietigheim-bissingen-park",
+      "name": "Bietigheim-Bissingen Park",
+      "address": "11800 W 159th St, Overland Park, KS 66221",
+      "geo": {
+        "lat": 38.840798,
+        "lng": -94.721936,
+        "precision": "campus",
+        "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+        "checked_at": "2026-12-28T14:19:20.672306+00:00",
+        "note": "Map query coordinates explicitly linked from the official city page; park point, not a verified entrance."
+      },
+      "hours": {
+        "text": "Published park hours: 5 a.m. to 10 p.m.",
+        "timezone": "America/Chicago",
+        "rules": [
+          {
+            "days": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "opens": "05:00",
+            "closes": "22:00",
+            "scope": "grounds"
+          }
+        ],
+        "exceptions": [],
+        "complete_week": true,
+        "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+        "checked_at": "2026-12-28T14:19:20.672306+00:00",
+        "notice": "Regular published park hours; water-table seasons, amenity operation and temporary closures are not confirmed."
+      },
+      "activities": [
+        {
+          "id": "walking",
+          "name": "Quarter-mile loop trail and nature boardwalk",
+          "availability": "during_place_hours",
+          "hours": null,
+          "note": "Check conditions and posted restrictions.",
+          "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+        },
+        {
+          "id": "playground",
+          "name": "Bilingual playground and musical instruments",
+          "availability": "during_place_hours",
+          "hours": null,
+          "note": "No numerical age eligibility supplied.",
+          "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+        },
+        {
+          "id": "bocce",
+          "name": "Bocce ball lanes",
+          "availability": "during_place_hours",
+          "hours": null,
+          "note": "Equipment and availability require confirmation.",
+          "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+        },
+        {
+          "id": "water-table",
+          "name": "Interactive water table",
+          "availability": "unknown",
+          "hours": null,
+          "note": "Seasonal operation and operating hours are not established.",
+          "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+        }
+      ],
+      "source_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "match": {
+        "source_ids": [
+          "op-bietigheim-bissingen-park"
+        ],
+        "venue_aliases": [
+          "Bietigheim-Bissingen Park"
         ]
       }
     }

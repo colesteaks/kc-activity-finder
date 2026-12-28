@@ -2580,6 +2580,59 @@
           "observed_at": "2026-12-21T14:22:50.871100+00:00"
         }
       ]
+    },
+    {
+      "id": "op-bietigheim-bissingen-park",
+      "name": "Bietigheim-Bissingen Park",
+      "region": "Kansas City metro",
+      "city": "Overland Park",
+      "kind": "organizer",
+      "format": "reviewed-capture",
+      "url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "pattern": "/",
+      "max_details": 0,
+      "reviewed_at": "2026-12-28T14:18:04.911045+00:00",
+      "categories": [
+        "outdoor_recreation",
+        "play_attractions",
+        "games_hobbies"
+      ],
+      "activity_kinds": [
+        "evergreen"
+      ],
+      "required_text": [
+        "Bietigheim-Bissingen Park is a community destination",
+        "11800 W 159th St",
+        "5 a.m. to 10 p.m.",
+        "Loop trail: .25-mile trail"
+      ],
+      "captures": [
+        {
+          "name": "Playground, loop trail and bocce at Bietigheim-Bissingen Park",
+          "location": {
+            "name": "Bietigheim-Bissingen Park"
+          },
+          "description": "City park with bilingual playground, quarter-mile loop trail, nature boardwalk, bocce lanes and musical instruments. Water-table operation and temporary closures require confirmation.",
+          "_schedule": {
+            "kind": "evergreen",
+            "start_date": null,
+            "end_date": null,
+            "note": "Permanent park offering; published place hours do not guarantee amenity operation, weather conditions or access on a selected date."
+          }
+        }
+      ],
+      "required_leaves": [
+        "published access hours and exceptions",
+        "amenity-specific seasonal operation",
+        "age and participation evidence"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://www.kcdaily.com/p/wish-you-were-bier",
+          "relationship": "Preserved newsletter proposal leads to city park; canonical .gov page now contains full amenities, address and hours.",
+          "observed_at": "2026-12-28T14:18:04.911045+00:00"
+        }
+      ]
     }
   ],
   "reviewed_at": "2026-11-25"

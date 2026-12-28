@@ -309,10 +309,10 @@
     {
       "url": "https://www.lenexa.com/government/departments___divisions/parks___recreation/outdoor_recreation/parks/sar-_ko-_par_trails_park",
       "status": "deferred",
-      "reviewed_at": "2026-11-16T08:55:59.127244-06:00",
-      "next_review_after": "2026-11-23",
-      "reason": "Direct robots-aware fetch returned HTTP 404; search connector served a 2.6-year-old copy. Need current official canonical park page, hours and seasonal amenity restrictions; no stale promotion.",
-      "discovered_on": "https://www.kcdaily.com/p/kansas-citys-top-small-businesses",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-25",
+      "reason": "Robots-aware direct read still HTTP 404. Current official canonical page and amenities needed; no stale promotion.",
+      "discovered_on": "https://www.lenexa.com/government/departments___divisions/parks___recreation/outdoor_recreation/parks/sar-_ko-_par_trails_park",
       "evidence_urls": [
         "https://www.lenexa.com/government/departments___divisions/parks___recreation/outdoor_recreation/parks/sar-_ko-_par_trails_park"
       ],
@@ -426,18 +426,19 @@
     },
     {
       "url": "https://www.opkansas.org/recreation-fun/parks-trails/parks/bb-park",
-      "status": "deferred",
-      "reviewed_at": "2026-11-23T08:46:57.118676-06:00",
-      "next_review_after": "2026-12-07",
-      "reason": "Official legacy URL redirects to opkansas.gov. Canonical city page returned only a heading and city contact details, with no park description, facilities or access hours. A heading alone does not justify an evergreen promotion.",
+      "status": "accepted",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": null,
+      "reason": "Legacy host still triggers cross-host review. Previously documented canonical city .gov page now publishes full amenities, address, map point and 5am\u201310pm hours. Existing guarded adapter individually returns one schema-valid, previously absent evergreen offering. Child ages and water-table seasonal operation unknown.",
       "discovered_on": "https://www.kcdaily.com/p/wish-you-were-bier",
       "evidence_urls": [
         "https://www.opkansas.org/recreation-fun/parks-trails/parks/bb-park",
         "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
       ],
-      "registry_id": null,
+      "registry_id": "op-bietigheim-bissingen-park",
       "unique_offerings_added": 0,
-      "pull_request_url": null
+      "pull_request_url": null,
+      "probe_new_unique_offerings": 1
     },
     {
       "url": "https://img.mlbstatic.com/milb-images/image/upload/milb/ymhud0hcscqztqdt7s3i.pdf",
@@ -622,11 +623,11 @@
       "pull_request_url": null
     },
     {
-      "url": "https://www.watkinsmuseum.org/visit",
-      "status": "deferred",
-      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
-      "next_review_after": "2026-12-07",
-      "reason": "Hours-maintenance page failed through the browser with HTTP 520. Existing event collector succeeding in daily logs does not verify separate visitor hours. Kept the previous hours timestamp unchanged; no alternate identity or access bypass.",
+      "url": "https://www.watkinsmuseum.org/visit/",
+      "status": "accepted",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": null,
+      "reason": "Previously failing visitor page now readable. Tuesday\u2013Saturday 10am\u20134pm, Sunday/Monday closed reverified. Free admission and all-ages interactive exhibits stated. No holiday-specific exception invented.",
       "discovered_on": "https://www.watkinsmuseum.org/visit/",
       "evidence_urls": [
         "https://www.watkinsmuseum.org/visit/"
@@ -684,10 +685,10 @@
     {
       "url": "https://mostateparks.com/hours/691/park/weston-bend-state-park",
       "status": "accepted",
-      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
       "next_review_after": null,
-      "reason": "Verified official hours: day use 7am\u2013sunset; gates 7am\u20139pm April 15\u2013Oct 31 and 7am\u20136pm Nov 1\u2013April 14. Existing rules/source/coordinates retained; only the hours verification timestamp refreshed. An individual existing-adapter probe returned one valid evergreen record already present in inventory; zero new offerings.",
-      "discovered_on": "https://mostateparks.com/park/weston-bend-state-park",
+      "reason": "Official day-use 7am\u2013sunset, gates 7am\u20139pm Apr15\u2013Oct31 / 7am\u20136pm Nov1\u2013Apr14 reverified. Buildings/staff holiday policy stays separate from grounds.",
+      "discovered_on": "https://mostateparks.com/hours/691/park/weston-bend-state-park",
       "evidence_urls": [
         "https://mostateparks.com/hours/691/park/weston-bend-state-park"
       ],
@@ -698,10 +699,10 @@
     {
       "url": "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park",
       "status": "accepted",
-      "reviewed_at": "2026-11-30T14:45:52.484217+00:00",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
       "next_review_after": null,
-      "reason": "Verified official park grounds sunrise\u2013sunset year-round; office hours remain separate. Existing rules/source/coordinates retained; only the hours verification timestamp refreshed. An individual existing-adapter probe returned one valid evergreen record already present in inventory; zero new offerings.",
-      "discovered_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park",
+      "reason": "Official grounds sunrise\u2013sunset year-round reverified; office/state-holiday building closures remain separate.",
+      "discovered_on": "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park",
       "evidence_urls": [
         "https://mostateparks.com/hours/511/park/rock-bridge-memorial-state-park"
       ],
@@ -860,6 +861,107 @@
         "https://www.como.gov/parks-and-recreation/programs-registration/"
       ],
       "registry_id": "columbia-programs",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://mdc-event-web.s3licensing.com/Event/EventDetails/222191",
+      "status": "deferred",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-11",
+      "reason": "Organizer-linked provider verifies all-ages Tales on the Trail at Runge, Jefferson City, Dec 1\u201331, 2026, no registration. KC referrer geography hint is wrong. Displayed 8am/9pm boundaries do not establish daily access hours; no 2027 continuation verified. No promotion.",
+      "discovered_on": "https://mdc.mo.gov/events",
+      "evidence_urls": [
+        "https://mdc-event-web.s3licensing.com/Event/EventDetails/222191"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.bentonville.ar.gov/1260/Trail-Map",
+      "status": "deferred",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-11",
+      "reason": "Map page and Trails directory read. Directory supplies official trail-leaf links but no useful trail descriptions/hours. Two depth-two leaves trigger cross-host redirect review; no directory heading promoted as an outing.",
+      "discovered_on": "https://www.bentonville.ar.gov/1260/Trail-Map",
+      "evidence_urls": [
+        "https://www.bentonville.ar.gov/1260/Trail-Map",
+        "https://www.bentonville.ar.gov/1060/Trails"
+      ],
+      "registry_id": "bentonville-trails",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.bentonvillear.com/1061/Applegate-Trail",
+      "status": "deferred",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-11",
+      "reason": "Linked from current municipal Trails directory. Repository fetcher refuses cross-host redirect; canonical destination needs explicit review, not a redirect/identity bypass. No trail conditions or age suitability claimed.",
+      "discovered_on": "https://www.bentonville.ar.gov/1060/Trails",
+      "evidence_urls": [
+        "https://www.bentonvillear.com/1061/Applegate-Trail"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.bentonvillear.com/1071/Slaughter-Pen-Trails",
+      "status": "deferred",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-11",
+      "reason": "Linked from current municipal Trails directory. Repository fetcher refuses cross-host redirect; canonical destination needs explicit review, not a redirect/identity bypass. No trail conditions or age suitability claimed.",
+      "discovered_on": "https://www.bentonville.ar.gov/1060/Trails",
+      "evidence_urls": [
+        "https://www.bentonvillear.com/1071/Slaughter-Pen-Trails"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://www.como.gov/contacts/activity-recreation-center-arc/fitness-programs-and-equipment/",
+      "status": "deferred",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-11",
+      "reason": "Followed programs index through fitness to group exercise, depth two. Orientation dates end Feb 2026; group page includes 2025 start annotations without a current validity period. Adult/senior classes and 12\u201313 orientation/parent restrictions observed but not republished as dated 2027 sessions.",
+      "discovered_on": "https://www.como.gov/parks-and-recreation/programs-registration/",
+      "evidence_urls": [
+        "https://www.como.gov/contacts/activity-recreation-center-arc/fitness-programs-and-equipment/",
+        "https://www.como.gov/contacts/activity-recreation-center-arc/fitness-programs/group-excercise-classes/"
+      ],
+      "registry_id": null,
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://downtownbentonville.org/do/bentonville-farmers-market-indoor-season-1",
+      "status": "adapter_needed",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-01-04",
+      "reason": "Official index and detail verified. Indoor market is at Record, 104 SW A St, Saturdays 9am\u2013noon through March20,2027; explicitly no Dec26 market. Live inventory captures Jan2\u2013Feb20 but misses Feb27/Mar6/Mar13/Mar20 detail-only dates. These are additional occurrences of one existing offering, not four new offerings. Focused detail-parser PR being prepared.",
+      "discovered_on": "https://downtownbentonville.org/events/calendar",
+      "evidence_urls": [
+        "https://downtownbentonville.org/events/calendar",
+        "https://downtownbentonville.org/do/bentonville-farmers-market-indoor-season-1"
+      ],
+      "registry_id": "bentonville-downtown",
+      "unique_offerings_added": 0,
+      "pull_request_url": null
+    },
+    {
+      "url": "https://newscenter.purina.com/2026-05-12-Purina-and-KC2026-Introduce-Pet-Centered-Programming-to-Make-Kansas-City-a-Pet-Friendly-FIFA-World-Cup-2026-TM-Host-City",
+      "status": "deferred",
+      "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
+      "next_review_after": "2027-02-01",
+      "reason": "Queue-only triage: dated World Cup host-city programming press release, not individually fetched. No verified future local participation dates or adaptive access evidence. Prioritized working park/hour and detail-parser repairs instead; not treated as a verified event.",
+      "discovered_on": "https://www.kcdaily.com/p/hoopin-my-way-downtown",
+      "evidence_urls": [
+        "https://newscenter.purina.com/2026-05-12-Purina-and-KC2026-Introduce-Pet-Centered-Programming-to-Make-Kansas-City-a-Pet-Friendly-FIFA-World-Cup-2026-TM-Host-City"
+      ],
+      "registry_id": null,
       "unique_offerings_added": 0,
       "pull_request_url": null
     }
@@ -2980,6 +3082,105 @@
         "public_bundle_exact_match": true,
         "public_bundle_bytes": 961526
       }
+    },
+    {
+      "id": "2026-W53",
+      "iso_week": "2026-W53",
+      "started_at": "2026-12-28T14:13:03+00:00",
+      "updated_at": "2026-12-28T14:19:20.672306+00:00",
+      "status": "promoted_yield_pending",
+      "base_commit": "a1ce00a2237919a98cc606122d661f606f9ae4cd",
+      "baseline": {
+        "routes": 75,
+        "records": 6245,
+        "unique_offerings": 4091,
+        "coverage_cells": {
+          "collecting": 98,
+          "route_only": 17,
+          "gap": 127
+        },
+        "activity_kinds": {
+          "date_range_unknown": 101,
+          "exhibit": 100,
+          "one_off": 6033,
+          "evergreen": 7,
+          "recurring_program": 1,
+          "program_catalog": 3
+        },
+        "stale_records": 812,
+        "places": 43,
+        "unmapped_offerings": 2960,
+        "unreviewed_proposals": 5713
+      },
+      "budgets": {
+        "candidate_links": 12,
+        "gap_searches": 6,
+        "page_visits": 24,
+        "link_depth": 2,
+        "links_per_host": 2,
+        "sources_to_promote": 5,
+        "adapter_pull_requests": 1,
+        "target_minutes": 30
+      },
+      "usage": {
+        "candidate_links": 12,
+        "gap_searches": 0,
+        "page_visits": 19,
+        "maximum_link_depth": 2,
+        "source_promotions": 1,
+        "adapter_pull_requests": 0
+      },
+      "review_counts": {
+        "accepted": 4,
+        "deferred": 7,
+        "adapter_needed": 1
+      },
+      "accepted_source_ids": [
+        "op-bietigheim-bissingen-park"
+      ],
+      "place_changes": [
+        "weston-bend",
+        "rock-bridge",
+        "watkins",
+        "op-bietigheim-bissingen-park"
+      ],
+      "probe_result": {
+        "new_unique_offerings": 1,
+        "records": 1,
+        "kind": "evergreen",
+        "validation": "Individual existing-adapter record schema-validated; canonical URL absent from live baseline. No forced numerical child ages."
+      },
+      "observed_gains": {
+        "new_unique_offerings": 0,
+        "note": "Probe only; daily collection yield pending."
+      },
+      "daily_actions_before": {
+        "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/52144850616",
+        "result": "success",
+        "data_commit": "6e1aa4aa1bc3ad1043416adffb8a8afa63d1b47b",
+        "data_updated_at": "2026-12-27T11:29:22.879067-06:00"
+      },
+      "recall": {
+        "status": "deferred",
+        "next_review_after": "2027-01-01",
+        "reason": "KC Daily still serves Dec18\u201320 edition; independent roundup serves Dec27 listings. No paired current Jan1\u20133 benchmark or historical completeness claim."
+      },
+      "visibility_note": "GitHub reports PUBLIC, matching existing repository policy and prior public skill authorization. No access or hosting change. Automation private wording is stale.",
+      "discovery_limits": "No general web search connector available; zero broad searches. Rotating Columbia fitness and Bentonville market gaps investigated through first-party links. Other rotating regions remain uninvestigated this bounded run. Eighteen page reads/attempts plus one isolated park probe; robots requests not counted as content visits. No access denials bypassed.",
+      "commit_urls": [],
+      "pull_request_urls": [],
+      "checks": {
+        "repository_validator": "passed",
+        "public_data_validator": "passed",
+        "python_tests": 148,
+        "node_tests": 30,
+        "diff_check": "passed"
+      },
+      "remaining_blockers": [
+        "Actual park daily collection yield pending.",
+        "Matching current weekend benchmark unavailable.",
+        "Trail redirects and stale Columbia class date validity unresolved."
+      ]
     }
   ]
 }

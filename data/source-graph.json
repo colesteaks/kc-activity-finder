@@ -1334,6 +1334,40 @@
           "explicit age rules and pricing"
         ]
       }
+    },
+    {
+      "id": "op-bietigheim-bissingen-park",
+      "label": "Bietigheim-Bissingen Park",
+      "canonical_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+      "source_class": "event-organizer",
+      "roles": [
+        "first-party-sweep"
+      ],
+      "status": "active",
+      "coverage": [
+        "Kansas City metro"
+      ],
+      "provenance": {
+        "kind": "reviewed-supplement",
+        "discovered_on": "https://www.kcdaily.com/p/wish-you-were-bier",
+        "observed_relation": "Preserved newsletter proposal leads to city park; canonical .gov page now contains full amenities, address and hours."
+      },
+      "verification": {
+        "last_checked": "2026-12-28",
+        "evidence_url": "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park",
+        "collector_status": "verified-parser",
+        "captured_records": 1
+      },
+      "crawl": {
+        "entrypoints": [
+          "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
+        ],
+        "sweep_targets": [
+          "published access hours and exceptions",
+          "amenity-specific seasonal operation",
+          "age and participation evidence"
+        ]
+      }
     }
   ],
   "edges": [

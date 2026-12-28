@@ -27,7 +27,7 @@
     "regional_wildcards": true,
     "filters": {}
   },
-  "graph_digest": "1916cc11e132d552cb605667eb5634bd1d47e29a6039dd18d01734fd7d5853e6",
+  "graph_digest": "6f14e305658438d937aa4df5c3606305faa9041ebf2938dfeb7f06a12e0915d2",
   "completed": [
     "source-graph",
     "deep-first-party-sweep",
@@ -391,6 +391,15 @@
     },
     {
       "node_id": "kc-zoo-indoor-overnights",
+      "status": "checked",
+      "observed_at": "2030-09-05T12:00:00-05:00",
+      "visited_urls": [
+        "https://example.test/synthetic-route"
+      ],
+      "notes": "Synthetic sweep only; not a claim of live visits"
+    },
+    {
+      "node_id": "op-bietigheim-bissingen-park",
       "status": "checked",
       "observed_at": "2030-09-05T12:00:00-05:00",
       "visited_urls": [
@@ -828,6 +837,6 @@
         }
       ]
     },
-    "digest": "41db101963af4af8f73fb8ab3969fa04f43a7403b3318d1aae433231d3339d19"
+    "digest": "53f620426ef03d1ea6c67a05feb31bba89d82c5a71d14a110da9df305328f361"
   }
 }
