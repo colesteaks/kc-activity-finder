@@ -565,7 +565,7 @@ def collect_source(source, start, until, observed, cache):
                     next_page = candidate
                 else: truncated = True
             parsed_urls={canonical(r['url']) for r in records}
-            detail_links={u:v for u,v in detail_links.items() if u not in parsed_urls and u not in {canonical(x) for x in seen_pages}}
+            detail_links={u:v for u,v in detail_links.items() if (source['format']=='downtown' or u not in parsed_urls) and u not in {canonical(x) for x in seen_pages}}
             limit = source.get('max_details', 60)
             if source['format'] in ('library','carbonhouse','squarespace','downtown') and limit==0:detail_links={}
             truncated |= len(detail_links) > limit
@@ -597,7 +597,7 @@ def collect_source(source, start, until, observed, cache):
         'category_counts': dict(Counter(c for r in unique.values() for c in r['categories'])),
         'kind_counts': dict(Counter(r['schedule']['kind'] for r in unique.values())),
         'horizon_note': 'Requested through ' + until.isoformat() + '; sources may not yet publish that far ahead.'
-            + (' Visible calendar cards only; detail-only dates and date-filter results are not enumerated.' if source['format']=='downtown' else '')}
+            + (' Visible calendar cards and bounded detail pages only; date-filter results and unvisited offerings are not fully enumerated.' if source['format']=='downtown' else '')}
 
 
 def reconcile(old, fresh, health, now, disappeared_ttl_days=14):
