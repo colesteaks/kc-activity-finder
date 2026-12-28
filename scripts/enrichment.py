@@ -10,13 +10,27 @@ TZ = ZoneInfo('America/Chicago')
 _PROMO_RE = re.compile(
     r'happy hour refresh|half[- ]price happy hour|new .+ drinks|back at minsky|is back at minsky'
     r'|\bhappy hour\b|\bdrink specials?\b|\b12-step\b|\brecovery group\b|\brooftop igloos?\b'
-    r'|\bhalf[- ]price\b|\btaco tuesday\b|\bdaily specials?\b|\bbrunch specials?\b',
+    r'|\bhalf[- ]price\b|\btaco tuesday\b|\bdaily specials?\b|\bbrunch specials?\b'
+    r'|\bdaily deals?\b|\blunch deals?\b|\bweekly specials?\b|\bgift cards?\b|\bopen for lunch\b'
+    r'|\b\d+% off\b|\bhalf off\b|^\$\d+ (?:mon|tues|wednes|thurs|fri|satur|sun)days?\b|^\$\d+ .*\bfries\b',
+    re.I,
+)
+# Venues whose area-calendar listings are menu items unless the title names an activity.
+_MENU_VENUE_RE = re.compile(r"minsky[’']s pizza|^beer (?:kitchen|kithcen)\b", re.I)
+_MENU_VENUE_ACTIVITY_RE = re.compile(r'\bbingo\b|\bkaraoke\b|\bopen mic\b|\bparty\b|\bbeer dinner\b|\brelease\b', re.I)
+_CLOSURE_RE = re.compile(
+    r"^closed\b(?! caption)|\bclosed (?:for|on|in observance)\b|\bclosedown\b|\b(?:office|offices|facilities|library|libraries|center|centers|branches) closed\b",
     re.I,
 )
 _PROMO_RESCUE_RE = re.compile(
     r'workshop|\bclass\b|tasting|live music|concert|pottery|\btour\b|festival|comedy|trivia',
     re.I,
 )
+
+
+def is_closure_notice(row: dict) -> bool:
+    """A posted closure is useful inventory but never something to go do."""
+    return bool(_CLOSURE_RE.search(str(row.get('title') or '')))
 
 
 def is_promo_listing(row: dict) -> bool:
@@ -26,6 +40,8 @@ def is_promo_listing(row: dict) -> bool:
         return False
     venue = str(row.get('venue') or '')
     if _PROMO_RE.search(title):
+        return True
+    if _MENU_VENUE_RE.search(venue) and not _MENU_VENUE_ACTIVITY_RE.search(title):
         return True
     # Pure restaurant/bar recurring menu listings with no event keyword
     if re.search(r"minsky[’']s pizza|iron horse bar & grill|hammers dueling piano bar", venue, re.I) and re.search(

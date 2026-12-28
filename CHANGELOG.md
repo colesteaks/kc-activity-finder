@@ -2,6 +2,19 @@
 
 Releases follow Semantic Versioning for the skill instructions, executable contracts and helpers. Daily activity observations are timestamped data, not new software releases.
 
+## Unreleased
+
+### Fixed
+
+- Read every page of Johnson County Library's calendar. Its API does not return events in date order, so the old five-page cap read 500 of 992 events and returned nothing before January 16.
+- Follow a redirect between a site's bare domain and its `www.` twin after checking the twin's robots rules, and name the destination host when any other cross-host redirect is refused. This makes the Kansas City Public Library outage that began December 10 either recover or explain itself.
+- List only Kauffman Stadium games as Kansas City Royals home games; spring training in Surprise, Arizona is excluded.
+- Hide menu offers and closure notices from browsing and RSS, drop the "Copy of" prefix from duplicated listings so they merge, and stop repeating New Year's Eve parties on January 1. Offers stay in the inventory.
+
+### Added
+
+- `references/source-audit-2026-12-28.md`: candidate Kansas City sources, plus options for KC Parks and the Mavericks.
+
 ## [1.2.1] - 2026-12-06
 
 ### Fixed

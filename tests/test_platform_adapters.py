@@ -6,6 +6,7 @@ import unittest
 from datetime import date, datetime
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -105,6 +106,26 @@ class PlatformAdapterTests(unittest.TestCase):
         rows = mlb_schedule_events(payload, src, 'https://statsapi.mlb.com/api/v1/schedule')
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]['name'], 'Minnesota Twins at Kansas City Royals')
+        # Spring training is "home" in the API but played in Surprise, Arizona.
+        spring = json.loads(json.dumps(payload).replace('Kauffman Stadium', 'Surprise Stadium'))
+        self.assertEqual(mlb_schedule_events(spring, dict(src, home_venues=['Kauffman Stadium']), 'https://statsapi.mlb.com/api/v1/schedule'), [])
+        self.assertEqual(len(mlb_schedule_events(payload, dict(src, home_venues=['Kauffman Stadium']), 'https://statsapi.mlb.com/api/v1/schedule')), 1)
+
+    def test_bibliocommons_reads_every_page_because_order_is_not_by_date(self):
+        registry = json.loads((ROOT / 'data/collection-sources.json').read_text())['sources']
+        src = next(s for s in registry if s['id'] == 'jocolibrary')
+        seen = []
+        def fetch(_self, url, robots=True):
+            page = int(parse_qs(urlsplit(url).query)['page'][0]); seen.append(page)
+            # The nearest date sits on the last page, as observed live on 2026-12-28.
+            day = '2026-12-01' if page == 10 else '2027-03-%02d' % page
+            return json.dumps({'entities': {'events': {str(page): {'id': str(page), 'definition': {'title': 'Storytime', 'start': day + 'T10:00'}}}},
+                               'events': {'pagination': {'page': page, 'pages': 10}}})
+        with tempfile.TemporaryDirectory() as tmp, patch('collect_activities.Fetcher.fetch', fetch):
+            rows, health = collect_source(src, date(2026, 11, 24), date(2027, 6, 24), NOW.isoformat(), Path(tmp))
+        self.assertEqual(seen, list(range(1, 11)))
+        self.assertIn('2026-12-01', {r['date'] for r in rows})
+        self.assertFalse(health['truncated'])
 
     def test_mdc_and_ticketmaster_adapters_and_missing_key_graceful(self):
         mdc_html = '<article class="node--type-event"><h2><a href="/events/eagle">Eagle Watch</a></h2><p>December 12, 2026 9:00 a.m. - Free</p><span class="location">Burr Oak Woods</span></article>'

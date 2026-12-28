@@ -1839,7 +1839,7 @@
       "format": "bibliocommons",
       "url": "https://gateway.bibliocommons.com/v2/libraries/jocolibrary/events?limit=100",
       "public_base_url": "https://jocolibrary.bibliocommons.com",
-      "max_pages": 5,
+      "max_pages": 20,
       "max_details": 0,
       "pattern": "/events/",
       "categories": [
@@ -1859,7 +1859,7 @@
         "registration availability"
       ],
       "reviewed_at": "2026-11-25",
-      "collection_note": "Official BiblioCommons events API v2 across 14 Johnson County branches."
+      "collection_note": "Official BiblioCommons events API v2 across 14 Johnson County branches. The API does not return events in date order, so every page must be read; a low page cap silently drops near-term dates."
     },
     {
       "id": "kc-royals",
@@ -1886,7 +1886,10 @@
         "venue and first-pitch time"
       ],
       "reviewed_at": "2026-11-25",
-      "collection_note": "Official MLB Stats API home games at Kauffman Stadium (teamId=118)."
+      "collection_note": "Official MLB Stats API home games at Kauffman Stadium (teamId=118). Spring training at Surprise Stadium, Arizona is excluded.",
+      "home_venues": [
+        "Kauffman Stadium"
+      ]
     },
     {
       "id": "jcprd-parks",

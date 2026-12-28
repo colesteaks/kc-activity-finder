@@ -114,26 +114,34 @@ def local_datetime(value):
     return d.astimezone(TZ).isoformat()
 
 
+def same_site(a, b):
+    """The bare domain and its www. twin are one site; other hosts need review."""
+    strip = lambda h: (h or '').lower().removeprefix('www.')
+    return bool(strip(a)) and strip(a) == strip(b)
+
+
 class Fetcher:
     def __init__(self, cache):
         self.cache = cache; cache.mkdir(parents=True, exist_ok=True)
         self.robots = {}; self.requests = 0
 
+    def require_robots(self, origin, url):
+        if origin not in self.robots:
+            rp = urllib.robotparser.RobotFileParser()
+            try:
+                body = self.fetch(origin + '/robots.txt', robots=False)
+                rp.parse(body.splitlines())
+            except urllib.error.HTTPError as e:
+                if e.code not in (404, 410): raise
+                rp.parse([])
+            self.robots[origin] = rp
+        if not self.robots[origin].can_fetch(AGENT, url):
+            raise ValueError('robots.txt disallows this route')
+
     def fetch(self, url, robots=True):
         if not safe_url(url): raise ValueError('Invalid URL')
         p = urlsplit(url); origin = p.scheme + '://' + p.netloc
-        if robots:
-            if origin not in self.robots:
-                rp = urllib.robotparser.RobotFileParser()
-                try:
-                    body = self.fetch(origin + '/robots.txt', robots=False)
-                    rp.parse(body.splitlines())
-                except urllib.error.HTTPError as e:
-                    if e.code not in (404, 410): raise
-                    rp.parse([])
-                self.robots[origin] = rp
-            if not self.robots[origin].can_fetch(AGENT, url):
-                raise ValueError('robots.txt disallows this route')
+        if robots: self.require_robots(origin, url)
         key = hashlib.sha256(url.encode()).hexdigest()
         meta_path = self.cache / (key + '.json'); body_path = self.cache / (key + '.gz')
         meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
@@ -146,8 +154,12 @@ class Fetcher:
         self.requests += 1
         try:
             with OPENER.open(urllib.request.Request(url, headers=headers), timeout=20) as response:
-                if urlsplit(response.url).hostname != p.hostname:
-                    raise ValueError('Cross-host redirect requires source registry review')
+                final = urlsplit(response.url)
+                if final.hostname != p.hostname:
+                    if not same_site(final.hostname, p.hostname):
+                        raise ValueError('Cross-host redirect requires source registry review: ' + str(final.hostname))
+                    # The twin host may publish its own robots rules; honor them too.
+                    if robots: self.require_robots(final.scheme + '://' + final.netloc, response.url)
                 body = response.read(MAX_BYTES + 1)
                 if len(body) > MAX_BYTES: raise ValueError('Source response exceeded size limit')
                 body = response_body(body, response.headers.get('Content-Encoding', ''))
@@ -280,7 +292,8 @@ def explicit_age_guidance(title, description):
 
 
 def normalize(raw, source, observed, page):
-    title = clean(raw.get('name')); start_raw = raw.get('startDate')
+    # Calendar editors duplicate a listing and forget to rename it.
+    title = re.sub(r'^copy of\s+(?=\S)', '', clean(raw.get('name')), flags=re.I); start_raw = raw.get('startDate')
     if not title or (not start_raw and not raw.get('_schedule')): return None
     start = local_datetime(start_raw); end = local_datetime(raw.get('endDate'))
     if end and isoparse(end) < isoparse(start): raise ValueError('Event end precedes start')

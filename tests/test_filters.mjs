@@ -137,6 +137,24 @@ test("menu advertising stays in inventory but is optional in the activity browse
   );
   assert.equal(isPromotion({ title: "Pottery happy hour workshop" }), false);
 });
+test("food offers and closure notices do not appear as things to do", async () => {
+  const { isPromotion, isClosureNotice } = await import("../web/filters.mjs");
+  for (const [title, venue] of [
+    ["Minsky’s Seasonal Winter Salads are Back!", "Minsky’s Pizza – Plaza"],
+    ["Mussel Mondays", "Beer Kitchen"],
+    ["$5 Fridays At KC Wine Co", "KC Wine Co."],
+    ["Half Off Tuesdays at Atlas9", "Atlas9"],
+  ])
+    assert.equal(isPromotion({ title, venue }), true, title);
+  assert.equal(
+    isPromotion({ title: "Beer Kitchen Music Bingo", venue: "Beer Kitchen" }),
+    false,
+  );
+  assert.equal(isClosureNotice({ title: "Closed Caption Movie Night" }), false);
+  const closed = { ...a, title: "Closed on New Year's Day" };
+  assert.equal(matches(closed, f), false);
+  assert.equal(matches(closed, { ...f, include_offers: true }), false);
+});
 test("source coverage counts gaps rather than calling every route checked", async () => {
   const { coverageStatus } = await import("../web/filters.mjs");
   assert.deepEqual(
