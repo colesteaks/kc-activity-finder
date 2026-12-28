@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T08:23:29.269611-06:00",
+  "generated_at": "2026-12-28T08:59:44.803348-06:00",
   "seed_sha256": "0a268fbfd2c4098c22795598bd4b11fa81809878f0928e9469945e1d479627d3",
   "authority": "data/source-graph.json",
   "approved_registry": "data/collection-sources.json",
@@ -2023,6 +2023,97 @@
       "place_ids": [
         "op-bietigheim-bissingen-park"
       ]
+    },
+    {
+      "id": "martin-city-telegraph",
+      "label": "Martin City Telegraph calendar",
+      "url": "https://martincitytelegraph.com/wp-json/tribe/events/v1/events",
+      "role": "official-calendar",
+      "region": "Kansas City metro",
+      "categories": [
+        "community_social",
+        "music_performance",
+        "games_hobbies",
+        "festivals_seasonal"
+      ],
+      "activity_kinds": [
+        "one_off",
+        "recurring_program"
+      ],
+      "required_leaves": [
+        "specific event page",
+        "organizer time and admission"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://martincitytelegraph.com/calendar/",
+          "relationship": "Community newspaper publishes a public calendar with an export link.",
+          "observed_at": "2026-12-28T14:50:00+00:00"
+        }
+      ],
+      "provenance": "reviewed-supplement",
+      "place_ids": []
+    },
+    {
+      "id": "kc-parent",
+      "label": "KC Parent calendar",
+      "url": "https://kcparent.com/wp-json/tribe/events/v1/events",
+      "role": "official-calendar",
+      "region": "Kansas City metro",
+      "categories": [
+        "community_social",
+        "play_attractions",
+        "libraries_learning",
+        "classes_skills",
+        "arts_exhibits"
+      ],
+      "activity_kinds": [
+        "one_off",
+        "recurring_program"
+      ],
+      "required_leaves": [
+        "specific event page",
+        "organizer time and admission"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://kcparent.com/events/?ical=1",
+          "relationship": "Family magazine publishes a public calendar feed.",
+          "observed_at": "2026-12-28T14:50:00+00:00"
+        }
+      ],
+      "provenance": "reviewed-supplement",
+      "place_ids": []
+    },
+    {
+      "id": "community-voice",
+      "label": "The Community Voice calendar",
+      "url": "https://www.communityvoiceks.com/wp-json/tribe/events/v1/events",
+      "role": "official-calendar",
+      "region": "Kansas City metro",
+      "categories": [
+        "community_social",
+        "music_performance",
+        "arts_exhibits",
+        "sports_participation"
+      ],
+      "activity_kinds": [
+        "one_off",
+        "recurring_program"
+      ],
+      "required_leaves": [
+        "specific event page",
+        "organizer time and admission"
+      ],
+      "discovery_evidence": [
+        {
+          "url": "https://www.communityvoiceks.com/communityevents/?ical=1",
+          "relationship": "Community newspaper publishes a public calendar feed.",
+          "observed_at": "2026-12-28T14:50:00+00:00"
+        }
+      ],
+      "provenance": "reviewed-supplement",
+      "place_ids": []
     }
   ],
   "edges": [
@@ -6222,6 +6313,24 @@
     },
     {
       "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-6",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/mizzou-mens-basketball-vs-kentucky",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
@@ -6241,24 +6350,6 @@
     {
       "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/missouri-blues-fest-2",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/columbia-farmers-market-winter-season-6",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -6786,7 +6877,7 @@
     },
     {
       "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/directory/d-sport-graphics",
+      "to_url": "https://www.visitcolumbiamo.com/directory/camp-takimina",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -11113,6 +11204,12 @@
     {
       "from": "columbia-parks",
       "to_url": "https://www.como.gov/parks-and-recreation/about-us/us-contact-us-organization-charts",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.como.gov/parks-and-recreation/"
+    },
+    {
+      "from": "columbia-parks",
+      "to_url": "https://www.como.gov/city-source/december-2026/parks-and-recreation-events-january-2027",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.como.gov/parks-and-recreation/"
     },
@@ -20264,7 +20361,7 @@
     {
       "id": "kc-library",
       "status": "failed",
-      "error": "Cross-host redirect requires source registry review"
+      "error": "Cross-host redirect requires source registry review: calendar.kclibrary.org"
     },
     {
       "id": "bentonville-downtown",
@@ -20399,7 +20496,7 @@
     {
       "id": "kcopera",
       "status": "failed",
-      "error": "Cross-host redirect requires source registry review"
+      "error": "Cross-host redirect requires source registry review: tickets.kcopera.org"
     },
     {
       "id": "mavericks",
@@ -20630,8 +20727,8 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 30,
-        "live_calendar_offerings": 28,
+        "distinct_offerings": 77,
+        "live_calendar_offerings": 75,
         "first_party_offerings": 11,
         "next_search": "Kansas City metro hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
@@ -20643,17 +20740,19 @@
           "jcprd-adult-sports",
           "jcprd-youth-sports",
           "jcprd-parks",
-          "crossroads-golf-bays"
+          "crossroads-golf-bays",
+          "community-voice"
         ],
         "collecting_routes": [
           "jcprd-parks",
-          "crossroads-golf-bays"
+          "crossroads-golf-bays",
+          "community-voice"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 64,
-        "live_calendar_offerings": 63,
-        "first_party_offerings": 27,
+        "distinct_offerings": 74,
+        "live_calendar_offerings": 73,
+        "first_party_offerings": 29,
         "next_search": "Kansas City metro youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -20672,9 +20771,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 456,
-        "live_calendar_offerings": 456,
-        "first_party_offerings": 414,
+        "distinct_offerings": 814,
+        "live_calendar_offerings": 814,
+        "first_party_offerings": 772,
         "next_search": "Kansas City metro professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -20689,10 +20788,10 @@
           "crossroads-golf-bays"
         ],
         "status": "collecting",
-        "depth_tier": "active",
-        "distinct_offerings": 13,
-        "live_calendar_offerings": 12,
-        "first_party_offerings": 11,
+        "depth_tier": "strong",
+        "distinct_offerings": 23,
+        "live_calendar_offerings": 22,
+        "first_party_offerings": 19,
         "next_search": "Kansas City metro fitness yoga swimming martial arts wellness official programs calendar registration"
       },
       {
@@ -20703,17 +20802,21 @@
           "visitkc",
           "kcopera",
           "independence-japan",
-          "linda-hall-alchemy"
+          "linda-hall-alchemy",
+          "kc-parent",
+          "community-voice"
         ],
         "collecting_routes": [
           "visitkc",
-          "linda-hall-alchemy"
+          "linda-hall-alchemy",
+          "kc-parent",
+          "community-voice"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 37,
-        "live_calendar_offerings": 36,
-        "first_party_offerings": 18,
+        "distinct_offerings": 169,
+        "live_calendar_offerings": 168,
+        "first_party_offerings": 37,
         "next_search": "Kansas City metro temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -20728,9 +20831,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 24,
-        "live_calendar_offerings": 23,
-        "first_party_offerings": 24,
+        "distinct_offerings": 150,
+        "live_calendar_offerings": 149,
+        "first_party_offerings": 150,
         "next_search": "Kansas City metro history museums heritage cultural celebrations official programs calendar registration"
       },
       {
@@ -20748,10 +20851,10 @@
           "kc-zoo-indoor-overnights"
         ],
         "status": "collecting",
-        "depth_tier": "active",
-        "distinct_offerings": 5,
-        "live_calendar_offerings": 2,
-        "first_party_offerings": 4,
+        "depth_tier": "strong",
+        "distinct_offerings": 88,
+        "live_calendar_offerings": 85,
+        "first_party_offerings": 25,
         "next_search": "Kansas City metro science planetarium STEM makers robotics official programs calendar registration"
       },
       {
@@ -20772,9 +20875,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 29,
-        "live_calendar_offerings": 27,
-        "first_party_offerings": 26,
+        "distinct_offerings": 61,
+        "live_calendar_offerings": 59,
+        "first_party_offerings": 38,
         "next_search": "Kansas City metro nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -20786,17 +20889,21 @@
           "tmobile",
           "midland",
           "truman",
-          "kcopera"
+          "kcopera",
+          "martin-city-telegraph",
+          "community-voice"
         ],
         "collecting_routes": [
           "visitkc",
-          "midland"
+          "midland",
+          "martin-city-telegraph",
+          "community-voice"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 247,
-        "live_calendar_offerings": 247,
-        "first_party_offerings": 146,
+        "distinct_offerings": 301,
+        "live_calendar_offerings": 301,
+        "first_party_offerings": 164,
         "next_search": "Kansas City metro concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -20811,9 +20918,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 125,
-        "live_calendar_offerings": 125,
-        "first_party_offerings": 125,
+        "distinct_offerings": 296,
+        "live_calendar_offerings": 296,
+        "first_party_offerings": 296,
         "next_search": "Kansas City metro cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -20827,19 +20934,21 @@
           "jocolibrary",
           "jcprd-parks",
           "liberty-mo",
-          "mdc-events"
+          "mdc-events",
+          "kc-parent"
         ],
         "collecting_routes": [
           "kc-culinary-catalog",
           "jocolibrary",
           "jcprd-parks",
-          "mdc-events"
+          "mdc-events",
+          "kc-parent"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 36,
-        "live_calendar_offerings": 35,
-        "first_party_offerings": 36,
+        "distinct_offerings": 93,
+        "live_calendar_offerings": 92,
+        "first_party_offerings": 72,
         "next_search": "Kansas City metro classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -20858,8 +20967,8 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 6,
-        "live_calendar_offerings": 4,
+        "distinct_offerings": 12,
+        "live_calendar_offerings": 10,
         "first_party_offerings": 4,
         "next_search": "Kansas City metro day camps overnight camps summer school break official programs calendar registration"
       },
@@ -20869,7 +20978,8 @@
         "routes": [
           "science-city",
           "wonderscope-volunteer",
-          "op-bietigheim-bissingen-park"
+          "op-bietigheim-bissingen-park",
+          "kc-parent"
         ],
         "collecting_routes": [
           "science-city",
@@ -20894,9 +21004,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 35,
-        "live_calendar_offerings": 34,
-        "first_party_offerings": 7,
+        "distinct_offerings": 43,
+        "live_calendar_offerings": 42,
+        "first_party_offerings": 14,
         "next_search": "Kansas City metro food festivals tastings dining cooking breweries official programs calendar registration"
       },
       {
@@ -20912,9 +21022,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 19,
-        "live_calendar_offerings": 19,
-        "first_party_offerings": 16,
+        "distinct_offerings": 46,
+        "live_calendar_offerings": 46,
+        "first_party_offerings": 18,
         "next_search": "Kansas City metro farmers markets craft fairs vintage holiday markets official programs calendar registration"
       },
       {
@@ -20927,16 +21037,18 @@
           "tmobile",
           "downtown-ls",
           "independence-japan",
-          "liberty-mo"
+          "liberty-mo",
+          "martin-city-telegraph"
         ],
         "collecting_routes": [
-          "visitkc"
+          "visitkc",
+          "martin-city-telegraph"
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 22,
-        "live_calendar_offerings": 22,
-        "first_party_offerings": 1,
+        "distinct_offerings": 34,
+        "live_calendar_offerings": 34,
+        "first_party_offerings": 2,
         "next_search": "Kansas City metro festivals fairs holiday seasonal celebrations official programs calendar registration"
       },
       {
@@ -20946,16 +21058,17 @@
           "kc-library",
           "kc-convention",
           "jcprd-parks",
-          "op-bietigheim-bissingen-park"
+          "op-bietigheim-bissingen-park",
+          "martin-city-telegraph"
         ],
         "collecting_routes": [
           "jcprd-parks",
           "op-bietigheim-bissingen-park"
         ],
         "status": "collecting",
-        "depth_tier": "active",
-        "distinct_offerings": 14,
-        "live_calendar_offerings": 13,
+        "depth_tier": "strong",
+        "distinct_offerings": 15,
+        "live_calendar_offerings": 14,
         "first_party_offerings": 14,
         "next_search": "Kansas City metro board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
@@ -20976,18 +21089,24 @@
           "independence-japan",
           "kc-convention",
           "jocolibrary",
-          "liberty-mo"
+          "liberty-mo",
+          "martin-city-telegraph",
+          "kc-parent",
+          "community-voice"
         ],
         "collecting_routes": [
           "kc-parks",
           "visitkc",
           "kc-convention",
-          "liberty-mo"
+          "liberty-mo",
+          "martin-city-telegraph",
+          "kc-parent",
+          "community-voice"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 87,
-        "live_calendar_offerings": 87,
+        "distinct_offerings": 358,
+        "live_calendar_offerings": 358,
         "first_party_offerings": 65,
         "next_search": "Kansas City metro meetups cultural community social clubs official programs calendar registration"
       },
@@ -21001,9 +21120,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 17,
-        "live_calendar_offerings": 17,
-        "first_party_offerings": 17,
+        "distinct_offerings": 150,
+        "live_calendar_offerings": 150,
+        "first_party_offerings": 150,
         "next_search": "Kansas City metro volunteer service conservation citizen science official programs calendar registration"
       },
       {
@@ -21011,16 +21130,18 @@
         "category": "libraries_learning",
         "routes": [
           "kc-library",
-          "jocolibrary"
+          "jocolibrary",
+          "kc-parent"
         ],
         "collecting_routes": [
-          "jocolibrary"
+          "jocolibrary",
+          "kc-parent"
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 502,
-        "live_calendar_offerings": 502,
-        "first_party_offerings": 502,
+        "distinct_offerings": 1068,
+        "live_calendar_offerings": 1068,
+        "first_party_offerings": 994,
         "next_search": "Kansas City metro libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -21030,9 +21151,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 0,
-        "live_calendar_offerings": 0,
-        "first_party_offerings": 0,
+        "distinct_offerings": 1,
+        "live_calendar_offerings": 1,
+        "first_party_offerings": 1,
         "next_search": "Kansas City metro adaptive sports inclusive recreation sensory friendly ASL official programs calendar registration"
       },
       {
@@ -21062,9 +21183,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 2,
-        "live_calendar_offerings": 2,
-        "first_party_offerings": 2,
+        "distinct_offerings": 8,
+        "live_calendar_offerings": 8,
+        "first_party_offerings": 8,
         "next_search": "Lawrence hiking cycling paddling camping fishing climbing trails official programs calendar registration"
       },
       {
@@ -21080,9 +21201,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 15,
-        "live_calendar_offerings": 14,
-        "first_party_offerings": 15,
+        "distinct_offerings": 32,
+        "live_calendar_offerings": 31,
+        "first_party_offerings": 32,
         "next_search": "Lawrence youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -21092,9 +21213,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 93,
-        "live_calendar_offerings": 93,
-        "first_party_offerings": 93,
+        "distinct_offerings": 219,
+        "live_calendar_offerings": 219,
+        "first_party_offerings": 219,
         "next_search": "Lawrence professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -21128,10 +21249,10 @@
           "ku-events"
         ],
         "status": "collecting",
-        "depth_tier": "active",
-        "distinct_offerings": 13,
-        "live_calendar_offerings": 13,
-        "first_party_offerings": 13,
+        "depth_tier": "strong",
+        "distinct_offerings": 17,
+        "live_calendar_offerings": 17,
+        "first_party_offerings": 17,
         "next_search": "Lawrence temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -21143,9 +21264,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 11,
-        "live_calendar_offerings": 11,
-        "first_party_offerings": 11,
+        "distinct_offerings": 13,
+        "live_calendar_offerings": 13,
+        "first_party_offerings": 13,
         "next_search": "Lawrence history museums heritage cultural celebrations official programs calendar registration"
       },
       {
@@ -21160,9 +21281,9 @@
         ],
         "status": "collecting",
         "depth_tier": "active",
-        "distinct_offerings": 6,
-        "live_calendar_offerings": 6,
-        "first_party_offerings": 6,
+        "distinct_offerings": 12,
+        "live_calendar_offerings": 12,
+        "first_party_offerings": 12,
         "next_search": "Lawrence science planetarium STEM makers robotics official programs calendar registration"
       },
       {
@@ -21175,9 +21296,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 5,
-        "live_calendar_offerings": 5,
-        "first_party_offerings": 5,
+        "distinct_offerings": 15,
+        "live_calendar_offerings": 15,
+        "first_party_offerings": 15,
         "next_search": "Lawrence nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -21192,9 +21313,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 22,
-        "live_calendar_offerings": 22,
-        "first_party_offerings": 22,
+        "distinct_offerings": 45,
+        "live_calendar_offerings": 45,
+        "first_party_offerings": 45,
         "next_search": "Lawrence concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -21208,9 +21329,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 35,
-        "live_calendar_offerings": 35,
-        "first_party_offerings": 35,
+        "distinct_offerings": 143,
+        "live_calendar_offerings": 143,
+        "first_party_offerings": 143,
         "next_search": "Lawrence cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -21229,9 +21350,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 48,
-        "live_calendar_offerings": 48,
-        "first_party_offerings": 48,
+        "distinct_offerings": 91,
+        "live_calendar_offerings": 91,
+        "first_party_offerings": 91,
         "next_search": "Lawrence classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -21245,9 +21366,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 1,
-        "live_calendar_offerings": 1,
-        "first_party_offerings": 1,
+        "distinct_offerings": 7,
+        "live_calendar_offerings": 7,
+        "first_party_offerings": 7,
         "next_search": "Lawrence day camps overnight camps summer school break official programs calendar registration"
       },
       {
@@ -21274,9 +21395,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 5,
-        "live_calendar_offerings": 5,
-        "first_party_offerings": 5,
+        "distinct_offerings": 16,
+        "live_calendar_offerings": 16,
+        "first_party_offerings": 16,
         "next_search": "Lawrence food festivals tastings dining cooking breweries official programs calendar registration"
       },
       {
@@ -21286,9 +21407,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 0,
-        "live_calendar_offerings": 0,
-        "first_party_offerings": 0,
+        "distinct_offerings": 2,
+        "live_calendar_offerings": 2,
+        "first_party_offerings": 2,
         "next_search": "Lawrence farmers markets craft fairs vintage holiday markets official programs calendar registration"
       },
       {
@@ -21298,9 +21419,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 14,
-        "live_calendar_offerings": 14,
-        "first_party_offerings": 14,
+        "distinct_offerings": 18,
+        "live_calendar_offerings": 18,
+        "first_party_offerings": 18,
         "next_search": "Lawrence festivals fairs holiday seasonal celebrations official programs calendar registration"
       },
       {
@@ -21310,9 +21431,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 9,
-        "live_calendar_offerings": 9,
-        "first_party_offerings": 9,
+        "distinct_offerings": 20,
+        "live_calendar_offerings": 20,
+        "first_party_offerings": 20,
         "next_search": "Lawrence board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -21342,9 +21463,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 0,
-        "live_calendar_offerings": 0,
-        "first_party_offerings": 0,
+        "distinct_offerings": 4,
+        "live_calendar_offerings": 4,
+        "first_party_offerings": 4,
         "next_search": "Lawrence volunteer service conservation citizen science official programs calendar registration"
       },
       {
@@ -21358,9 +21479,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 88,
-        "live_calendar_offerings": 88,
-        "first_party_offerings": 88,
+        "distinct_offerings": 357,
+        "live_calendar_offerings": 357,
+        "first_party_offerings": 357,
         "next_search": "Lawrence libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -21387,9 +21508,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 1,
-        "live_calendar_offerings": 1,
-        "first_party_offerings": 1,
+        "distinct_offerings": 5,
+        "live_calendar_offerings": 5,
+        "first_party_offerings": 5,
         "next_search": "Lawrence walking tours architecture day trips agritourism official programs calendar registration"
       },
       {
@@ -21695,9 +21816,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 55,
-        "live_calendar_offerings": 55,
-        "first_party_offerings": 50,
+        "distinct_offerings": 56,
+        "live_calendar_offerings": 56,
+        "first_party_offerings": 51,
         "next_search": "Columbia meetups cultural community social clubs official programs calendar registration"
       },
       {
@@ -23958,8 +24079,8 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 27,
-        "live_calendar_offerings": 27,
+        "distinct_offerings": 31,
+        "live_calendar_offerings": 31,
         "first_party_offerings": 27,
         "next_search": "Wichita & Hutchinson concerts theater dance opera comedy official programs calendar registration"
       },
@@ -24080,8 +24201,8 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 0,
-        "live_calendar_offerings": 0,
+        "distinct_offerings": 5,
+        "live_calendar_offerings": 5,
         "first_party_offerings": 0,
         "next_search": "Wichita & Hutchinson meetups cultural community social clubs official programs calendar registration"
       },
@@ -24186,7 +24307,10 @@
           "sgcl-events",
           "springfield-cardinals",
           "wichita-library",
-          "wichita-wind-surge"
+          "wichita-wind-surge",
+          "martin-city-telegraph",
+          "kc-parent",
+          "community-voice"
         ],
         "collecting_routes": [
           "watkins",
@@ -24225,7 +24349,10 @@
           "sgcl-events",
           "springfield-cardinals",
           "wichita-library",
-          "wichita-wind-surge"
+          "wichita-wind-surge",
+          "martin-city-telegraph",
+          "kc-parent",
+          "community-voice"
         ]
       },
       {
@@ -24363,7 +24490,10 @@
           "tscpl-events",
           "omaha-library",
           "sgcl-events",
-          "wichita-library"
+          "wichita-library",
+          "martin-city-telegraph",
+          "kc-parent",
+          "community-voice"
         ],
         "collecting_routes": [
           "bentonville-soccer"
@@ -24420,19 +24550,19 @@
     ],
     "summary_metrics": {
       "depth_tier_counts": {
-        "strong": 56,
-        "active": 26,
+        "strong": 60,
+        "active": 22,
         "thin": 12,
         "route_only": 21,
         "gap": 127
       },
-      "total_records": 6234,
-      "distinct_offerings": 4119,
-      "concentration_top3_share": 0.4694,
-      "pct_with_verified_age": 0.206,
+      "total_records": 7128,
+      "distinct_offerings": 5020,
+      "concentration_top3_share": 0.4437,
+      "pct_with_verified_age": 0.2019,
       "pct_with_audience_hint": 1.0,
-      "pct_with_geo": 0.454,
-      "pct_stale": 0.1691
+      "pct_with_geo": 0.3962,
+      "pct_stale": 0.0791
     },
     "note": "A route is a research lead, not proof that every program has been collected. Depth tiers distinguish single-stub thin cells from active/strong live calendars."
   },

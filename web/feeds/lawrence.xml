@@ -125,10 +125,22 @@
 <description>2026-12-30T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
 </item>
 <item>
+<title>SMART Recovery Groups</title>
+<link>https://lawrence.bibliocommons.com/events/696128a5491b809c6f11e0ed</link>
+<guid isPermaLink="false">a3d889bcf2c741e8108e</guid>
+<description>2026-12-30T17:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
 <title>School’s Out Scavenger Hunt</title>
 <link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75be</link>
 <guid isPermaLink="false">975858bd7e8d4729be83</guid>
 <description>2026-12-30T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
+<title>Walking Soccer with LPRCD</title>
+<link>https://lawrence.bibliocommons.com/events/6b0632753377ce00332d7b27</link>
+<guid isPermaLink="false">290925f0cf320b2d39a1</guid>
+<description>2026-12-30T13:30:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 <item>
 <title>Yule/Midwinter/Alban Arthan/Winter Solstice</title>
@@ -167,6 +179,12 @@
 <description>2026-12-31T18:00:00-06:00 · Lawrence Public Library · Lawrence</description>
 </item>
 <item>
+<title>Noon Year’s Eve Party</title>
+<link>https://lawrence.bibliocommons.com/events/6aea3a118389bd86bfa460e0</link>
+<guid isPermaLink="false">d8cfa45ed07daddb27cc</guid>
+<description>2026-12-31T11:30:00-06:00 · Lawrence Public Library · Lawrence</description>
+</item>
+<item>
 <title>School’s Out Scavenger Hunt</title>
 <link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75bf</link>
 <guid isPermaLink="false">9b2299748a7244ec86dc</guid>
@@ -197,12 +215,6 @@
 <description>2027-01-01T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
 </item>
 <item>
-<title>Library Closed for Holiday</title>
-<link>https://lawrence.bibliocommons.com/events/6b19ae086aa6bd003a33d141</link>
-<guid isPermaLink="false">fd864bba6c3403549425</guid>
-<description>2027-01-01T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
 <title>MBA Dissertation Openhouse</title>
 <link>https://calendar.ku.edu/event/mba_dissertation_openhouse</link>
 <guid isPermaLink="false">387e410752c11cc3b89e</guid>
@@ -227,22 +239,10 @@
 <description>2027-01-02T08:00:00-06:00 · Allen Fieldhouse · Lawrence</description>
 </item>
 <item>
-<title>Queer Book Club</title>
-<link>https://lawrence.bibliocommons.com/events/69a71515b0595799c0a09df8</link>
-<guid isPermaLink="false">ca156401bc909d5beb9f</guid>
-<description>2027-01-02T16:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>School’s Out Scavenger Hunt</title>
-<link>https://lawrence.bibliocommons.com/events/6aea36e75ea4c386b3ec75c0</link>
-<guid isPermaLink="false">e4f044e3215298e4037f</guid>
+<title>MLK Day Donation Drive for Lawrence Community Shelter</title>
+<link>https://lawrence.bibliocommons.com/events/6b204b8ca2cc91003a5670f0</link>
+<guid isPermaLink="false">0c354e268ef096534b3e</guid>
 <description>2027-01-02T00:00:00-06:00 · Lawrence Public Library · Lawrence</description>
-</item>
-<item>
-<title>Common Work of Art</title>
-<link>https://calendar.ku.edu/event/common-work-of-art</link>
-<guid isPermaLink="false">4b05ab07195f6f603e38</guid>
-<description>2027-01-03T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
 </item>
 </channel>
 </rss>

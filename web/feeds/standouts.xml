@@ -155,12 +155,6 @@
 <description>2026-12-28T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
 </item>
 <item>
-<title>Academic Calendar: Holiday Closedown (Dec. 24 - Jan. 1)</title>
-<link>https://events.unomaha.edu/event/holiday-closedown</link>
-<guid isPermaLink="false">a1904684397cb28d33df</guid>
-<description>2026-12-28T00:00:00-06:00 · University of Nebraska Omaha Events · Omaha</description>
-</item>
-<item>
 <title>Aslyum to Institution</title>
 <link>https://tscpl.libnet.info/event/17637405</link>
 <guid isPermaLink="false">084eeb93fc2435721f02</guid>
@@ -243,6 +237,12 @@
 <link>https://www.visitkc.com/events/holiday-reflections/</link>
 <guid isPermaLink="false">3af4b15a89d07642edea</guid>
 <description>2026-12-28T00:00:00-06:00 · Union Station Kansas City · Kansas City</description>
+</item>
+<item>
+<title>K-State Men's Basketball vs Omaha</title>
+<link>https://events.k-state.edu/event/k-state-mens-basketball-vs-omaha</link>
+<guid isPermaLink="false">ebe07889f99c1a4b570d</guid>
+<description>2026-12-28T00:00:00-06:00 · Bramlage Coliseum · Manhattan</description>
 </item>
 </channel>
 </rss>

@@ -155,12 +155,6 @@
 <description>2027-01-01T10:00:00-06:00 · Shepherd of the Hills Conservation Education Cntr · Branson</description>
 </item>
 <item>
-<title>Libraries Closed</title>
-<link>https://thelibrary.libnet.info/event/17970708</link>
-<guid isPermaLink="false">6083933772d318664217</guid>
-<description>2027-01-01T00:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
 <title>Alzheimer's and Dementia Awareness</title>
 <link>https://thelibrary.libnet.info/event/17499379</link>
 <guid isPermaLink="false">85e8aec01a4dc53cfc89</guid>
@@ -243,6 +237,12 @@
 <link>https://thelibrary.libnet.info/event/17516248</link>
 <guid isPermaLink="false">0f9bd602284e0fbe5b9b</guid>
 <description>2027-01-05T14:00:00-06:00 · Strafford Branch Library · Springfield</description>
+</item>
+<item>
+<title>LEGO Brick Builders</title>
+<link>https://thelibrary.libnet.info/event/17524321</link>
+<guid isPermaLink="false">036ce787f92a3b784b3b</guid>
+<description>2027-01-05T16:00:00-06:00 · Willard Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>
