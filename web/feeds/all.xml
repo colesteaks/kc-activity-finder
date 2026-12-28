@@ -179,12 +179,6 @@
 <description>2026-12-28T09:00:00-06:00 · Topeka Room · Topeka</description>
 </item>
 <item>
-<title>Baby Storytime</title>
-<link>https://omaha.bibliocommons.com/events/68d1838b3e4d010064871b72</link>
-<guid isPermaLink="false">ee883b4157882a100bf1</guid>
-<description>2026-12-28T09:15:00-06:00 · Willa Cather Branch · Omaha</description>
-</item>
-<item>
 <title>Bar North Pole</title>
 <link>https://www.visitkc.com/events/bar-north-pole/</link>
 <guid isPermaLink="false">38bceb55d4d83a33f108</guid>
@@ -243,6 +237,12 @@
 <link>https://events.k-state.edu/event/cover-to-cover-book-club</link>
 <guid isPermaLink="false">a71231b0ca54185e9120</guid>
 <description>2026-12-28T19:00:00-06:00 · Canton Township Carnegie Library · Manhattan</description>
+</item>
+<item>
+<title>Create a Collage</title>
+<link>https://tscpl.libnet.info/event/17645855</link>
+<guid isPermaLink="false">0b60aedcce44dcc0be58</guid>
+<description>2026-12-28T19:00:00-06:00 · Topeka and Shawnee County Public Library · Topeka</description>
 </item>
 </channel>
 </rss>

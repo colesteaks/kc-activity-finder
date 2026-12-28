@@ -137,12 +137,6 @@
 <description>2027-01-04T14:30:00-06:00 · Alford Branch Library · Wichita</description>
 </item>
 <item>
-<title>Teen Tea Time</title>
-<link>https://wichitalibrary.libnet.info/event/17504095</link>
-<guid isPermaLink="false">0b53eaf411054b56d151</guid>
-<description>2027-01-04T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
-</item>
-<item>
 <title>Art for Self-Care</title>
 <link>https://wichitalibrary.libnet.info/event/17498830</link>
 <guid isPermaLink="false">a0860a862507a6016218</guid>
@@ -161,12 +155,6 @@
 <description>2027-01-05T17:00:00-06:00 · Westlink Branch Library · Wichita</description>
 </item>
 <item>
-<title>Teen Tea Time</title>
-<link>https://wichitalibrary.libnet.info/event/17504096</link>
-<guid isPermaLink="false">a533c19e1fd39f7c6e42</guid>
-<description>2027-01-05T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
-</item>
-<item>
 <title>Crochet, Knitting, and Fiber Arts Group</title>
 <link>https://wichitalibrary.libnet.info/event/17499114</link>
 <guid isPermaLink="false">eafc76b723f2fc3e0dd2</guid>
@@ -183,12 +171,6 @@
 <link>https://wichitalibrary.libnet.info/event/17439001</link>
 <guid isPermaLink="false">912071d3f770cd57b633</guid>
 <description>2027-01-06T14:30:00-06:00 · Walters Branch Library · Wichita</description>
-</item>
-<item>
-<title>Teen Tea Time</title>
-<link>https://wichitalibrary.libnet.info/event/17504097</link>
-<guid isPermaLink="false">bcea8cf08a4fecaa0c50</guid>
-<description>2027-01-06T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
 </item>
 <item>
 <title>Community Writing Workshop</title>
@@ -215,22 +197,10 @@
 <description>2027-01-07T13:00:00-06:00 · Walters Branch Library · Wichita</description>
 </item>
 <item>
-<title>Teen Tea Time</title>
-<link>https://wichitalibrary.libnet.info/event/17504098</link>
-<guid isPermaLink="false">4794eb35dd5d9a3d0135</guid>
-<description>2027-01-07T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
-</item>
-<item>
 <title>Teen Dungeons &amp; Dragons</title>
 <link>https://wichitalibrary.libnet.info/event/17525728</link>
 <guid isPermaLink="false">c7a03f26b7945c296316</guid>
 <description>2027-01-08T16:00:00-06:00 · Advanced Learning Library · Wichita</description>
-</item>
-<item>
-<title>Teen Tea Time</title>
-<link>https://wichitalibrary.libnet.info/event/17504099</link>
-<guid isPermaLink="false">f2ef4d5b2f9649d3ef1c</guid>
-<description>2027-01-08T15:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
 </item>
 <item>
 <title>3D Printing Basics</title>
@@ -243,6 +213,36 @@
 <link>https://wichitalibrary.libnet.info/event/17516302</link>
 <guid isPermaLink="false">99c0557fd978779e9eb0</guid>
 <description>2027-01-09T12:30:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
+</item>
+<item>
+<title>Life Hacks</title>
+<link>https://wichitalibrary.libnet.info/event/17533651</link>
+<guid isPermaLink="false">e78468f042f7b2898985</guid>
+<description>2027-01-09T13:00:00-06:00 · Westlink Branch Library · Wichita</description>
+</item>
+<item>
+<title>ReadICT Kickoff and Book Swap</title>
+<link>https://wichitalibrary.libnet.info/event/17502223</link>
+<guid isPermaLink="false">c7f0c4779898154e6f39</guid>
+<description>2027-01-09T11:00:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Family Storytime</title>
+<link>https://wichitalibrary.libnet.info/event/17494996</link>
+<guid isPermaLink="false">29fed57ca5ee57047f96</guid>
+<description>2027-01-11T10:30:00-06:00 · Alford Branch Library · Wichita</description>
+</item>
+<item>
+<title>ICT SOS Human Trafficking Awareness 101</title>
+<link>https://wichitalibrary.libnet.info/event/17606565</link>
+<guid isPermaLink="false">bd2b066dc6827d448fb8</guid>
+<description>2027-01-11T17:30:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
+</item>
+<item>
+<title>Supporting Brain Health in Our Community</title>
+<link>https://wichitalibrary.libnet.info/event/17531442</link>
+<guid isPermaLink="false">0fb36c5f5499cafa33f0</guid>
+<description>2027-01-11T13:00:00-06:00 · Rockwell Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>

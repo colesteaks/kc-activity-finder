@@ -161,12 +161,6 @@
 <description>2026-12-28T09:00:00-06:00 · Topeka Room · Topeka</description>
 </item>
 <item>
-<title>Baby Storytime</title>
-<link>https://omaha.bibliocommons.com/events/68d1838b3e4d010064871b72</link>
-<guid isPermaLink="false">ee883b4157882a100bf1</guid>
-<description>2026-12-28T09:15:00-06:00 · Willa Cather Branch · Omaha</description>
-</item>
-<item>
 <title>Be Internet Awesome: Online Safety Tools for Families</title>
 <link>https://wichitalibrary.libnet.info/event/16700579</link>
 <guid isPermaLink="false">9e2d81727e0c2be952a0</guid>
@@ -243,6 +237,12 @@
 <link>https://events.k-state.edu/event/k-state-mens-basketball-vs-omaha</link>
 <guid isPermaLink="false">ebe07889f99c1a4b570d</guid>
 <description>2026-12-28T00:00:00-06:00 · Bramlage Coliseum · Manhattan</description>
+</item>
+<item>
+<title>Kwanzaa</title>
+<link>https://calendar.ku.edu/event/kwanzaa</link>
+<guid isPermaLink="false">7435d71b1999834069c1</guid>
+<description>2026-12-28T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
 </item>
 </channel>
 </rss>

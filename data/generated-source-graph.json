@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T08:59:44.803348-06:00",
+  "generated_at": "2026-12-28T15:36:20.117603-06:00",
   "seed_sha256": "0a268fbfd2c4098c22795598bd4b11fa81809878f0928e9469945e1d479627d3",
   "authority": "data/source-graph.json",
   "approved_registry": "data/collection-sources.json",
@@ -6115,42 +6115,6 @@
     },
     {
       "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/the-eagles-club-new-years-eve-party",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/event/new-years-eve-drag-show-at-hexagon-alley",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-mississippi-state",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
@@ -6224,6 +6188,42 @@
     {
       "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/event/latin-night-como-black-white-new-years-eve-celebration",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/the-eagles-club-new-years-eve-party",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/events",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://www.visitcolumbiamo.com/events/"
+    },
+    {
+      "from": "columbia-cvb",
+      "to_url": "https://www.visitcolumbiamo.com/event/new-years-eve-drag-show-at-hexagon-alley",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
     },
@@ -6877,12 +6877,6 @@
     },
     {
       "from": "columbia-cvb",
-      "to_url": "https://www.visitcolumbiamo.com/directory/camp-takimina",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://www.visitcolumbiamo.com/events/"
-    },
-    {
-      "from": "columbia-cvb",
       "to_url": "https://www.visitcolumbiamo.com/events",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://www.visitcolumbiamo.com/events/"
@@ -7052,12 +7046,6 @@
     {
       "from": "kc-zoo",
       "to_url": "https://kansascityzoo.org/events",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://kansascityzoo.org/events"
-    },
-    {
-      "from": "kc-zoo",
-      "to_url": "https://kansascityzoo.org/event/penguin-march",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://kansascityzoo.org/events"
     },
@@ -12571,7 +12559,7 @@
     },
     {
       "from": "rock-bridge-state-park",
-      "to_url": "https://mostateparks.com/park/pershing-state-park",
+      "to_url": "https://mostateparks.com/park/hawn",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://mostateparks.com/park/rock-bridge-memorial-state-park"
     },
@@ -16387,6 +16375,24 @@
     },
     {
       "from": "kc-convention",
+      "to_url": "https://kcconvention.com/event/kansas-city-rv-show",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://kcconvention.com/events/"
+    },
+    {
+      "from": "kc-convention",
+      "to_url": "https://kcconvention.com/event/kansas-city-rv-show",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://kcconvention.com/events/"
+    },
+    {
+      "from": "kc-convention",
+      "to_url": "https://www.ticketmaster.com/event/0600658FDF15E09B",
+      "relationship": "unreviewed-outbound-link",
+      "observed_on": "https://kcconvention.com/events/"
+    },
+    {
+      "from": "kc-convention",
       "to_url": "https://kcconvention.com/event/paceshow-2027",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://kcconvention.com/events/"
@@ -19801,18 +19807,6 @@
     },
     {
       "from": "omaha-library",
-      "to_url": "https://gateway.bibliocommons.com/v2/libraries/omaha/\\\"https:/omahalibrary.org/book-clubs?_ga=2.202650580.419986114.1563217689-579859663.1480732212\\\"",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://gateway.bibliocommons.com/v2/libraries/omaha/events?limit=100"
-    },
-    {
-      "from": "omaha-library",
-      "to_url": "https://gateway.bibliocommons.com/v2/libraries/omaha/\\\"https:/omahalibrary.org/book-clubs?_ga=2.202650580.419986114.1563217689-579859663.1480732212\\\"",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://gateway.bibliocommons.com/v2/libraries/omaha/events?limit=100"
-    },
-    {
-      "from": "omaha-library",
       "to_url": "https://gateway.bibliocommons.com/v2/libraries/omaha/\\\"https:/omaha.bibliocommons.com/list/share/2305467660_lets_get_literary/2305483443_lets_get_lit-erary_book_club\\\"",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://gateway.bibliocommons.com/v2/libraries/omaha/events?limit=100"
@@ -19820,12 +19814,6 @@
     {
       "from": "omaha-library",
       "to_url": "https://gateway.bibliocommons.com/v2/libraries/omaha/\\\"https:/omahalibrary.org/book-clubs?_ga=2.202650580.419986114.1563217689-579859663.1480732212&_gl=1*mxoouj*_ga*MTQ1NjE2MjAzNC4xNjk3NTU2NTU2*_ga_G99DMMNG39*MTcyNjg1MTUxMi43OC4xLjE3MjY4NTM5MDYuMC4wLjA.\\\"",
-      "relationship": "unreviewed-outbound-link",
-      "observed_on": "https://gateway.bibliocommons.com/v2/libraries/omaha/events?limit=100"
-    },
-    {
-      "from": "omaha-library",
-      "to_url": "https://gateway.bibliocommons.com/v2/libraries/omaha/\\\"https:/omahalibrary.org/book-clubs?_ga=2.202650580.419986114.1563217689-579859663.1480732212\\\"",
       "relationship": "unreviewed-outbound-link",
       "observed_on": "https://gateway.bibliocommons.com/v2/libraries/omaha/events?limit=100"
     },
@@ -20501,7 +20489,7 @@
     {
       "id": "mavericks",
       "status": "failed",
-      "error": "HTTP Error 405: Not Allowed"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "independence-japan",
@@ -20750,9 +20738,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 74,
-        "live_calendar_offerings": 73,
-        "first_party_offerings": 29,
+        "distinct_offerings": 73,
+        "live_calendar_offerings": 72,
+        "first_party_offerings": 28,
         "next_search": "Kansas City metro youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -20771,9 +20759,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 814,
-        "live_calendar_offerings": 814,
-        "first_party_offerings": 772,
+        "distinct_offerings": 813,
+        "live_calendar_offerings": 813,
+        "first_party_offerings": 771,
         "next_search": "Kansas City metro professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -20814,9 +20802,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 169,
-        "live_calendar_offerings": 168,
-        "first_party_offerings": 37,
+        "distinct_offerings": 165,
+        "live_calendar_offerings": 164,
+        "first_party_offerings": 33,
         "next_search": "Kansas City metro temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -20875,9 +20863,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 61,
-        "live_calendar_offerings": 59,
-        "first_party_offerings": 38,
+        "distinct_offerings": 54,
+        "live_calendar_offerings": 52,
+        "first_party_offerings": 31,
         "next_search": "Kansas City metro nature centers wildlife birding gardens zoo official programs calendar registration"
       },
       {
@@ -20901,9 +20889,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 301,
-        "live_calendar_offerings": 301,
-        "first_party_offerings": 164,
+        "distinct_offerings": 299,
+        "live_calendar_offerings": 299,
+        "first_party_offerings": 162,
         "next_search": "Kansas City metro concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -20946,9 +20934,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 93,
-        "live_calendar_offerings": 92,
-        "first_party_offerings": 72,
+        "distinct_offerings": 92,
+        "live_calendar_offerings": 91,
+        "first_party_offerings": 71,
         "next_search": "Kansas City metro classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -21042,6 +21030,7 @@
         ],
         "collecting_routes": [
           "visitkc",
+          "liberty-mo",
           "martin-city-telegraph"
         ],
         "status": "collecting",
@@ -21095,7 +21084,6 @@
           "community-voice"
         ],
         "collecting_routes": [
-          "kc-parks",
           "visitkc",
           "kc-convention",
           "liberty-mo",
@@ -21120,9 +21108,9 @@
         "collecting_routes": [],
         "status": "route_only",
         "depth_tier": "route_only",
-        "distinct_offerings": 150,
-        "live_calendar_offerings": 150,
-        "first_party_offerings": 150,
+        "distinct_offerings": 148,
+        "live_calendar_offerings": 148,
+        "first_party_offerings": 148,
         "next_search": "Kansas City metro volunteer service conservation citizen science official programs calendar registration"
       },
       {
@@ -21816,9 +21804,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 56,
-        "live_calendar_offerings": 56,
-        "first_party_offerings": 51,
+        "distinct_offerings": 55,
+        "live_calendar_offerings": 55,
+        "first_party_offerings": 50,
         "next_search": "Columbia meetups cultural community social clubs official programs calendar registration"
       },
       {
@@ -22784,9 +22772,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 125,
-        "live_calendar_offerings": 125,
-        "first_party_offerings": 125,
+        "distinct_offerings": 126,
+        "live_calendar_offerings": 126,
+        "first_party_offerings": 126,
         "next_search": "Topeka & Flint Hills libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -23132,9 +23120,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 148,
-        "live_calendar_offerings": 148,
-        "first_party_offerings": 148,
+        "distinct_offerings": 146,
+        "live_calendar_offerings": 146,
+        "first_party_offerings": 146,
         "next_search": "Omaha professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -23160,9 +23148,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 22,
-        "live_calendar_offerings": 22,
-        "first_party_offerings": 22,
+        "distinct_offerings": 20,
+        "live_calendar_offerings": 20,
+        "first_party_offerings": 20,
         "next_search": "Omaha temporary exhibitions galleries public art official programs calendar registration"
       },
       {
@@ -23212,9 +23200,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 302,
-        "live_calendar_offerings": 302,
-        "first_party_offerings": 302,
+        "distinct_offerings": 307,
+        "live_calendar_offerings": 307,
+        "first_party_offerings": 307,
         "next_search": "Omaha concerts theater dance opera comedy official programs calendar registration"
       },
       {
@@ -23228,9 +23216,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 234,
-        "live_calendar_offerings": 234,
-        "first_party_offerings": 234,
+        "distinct_offerings": 244,
+        "live_calendar_offerings": 244,
+        "first_party_offerings": 244,
         "next_search": "Omaha cinema film festivals author readings book clubs official programs calendar registration"
       },
       {
@@ -23246,9 +23234,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 58,
-        "live_calendar_offerings": 58,
-        "first_party_offerings": 58,
+        "distinct_offerings": 60,
+        "live_calendar_offerings": 60,
+        "first_party_offerings": 60,
         "next_search": "Omaha classes workshops cooking crafts language lessons official programs calendar registration"
       },
       {
@@ -23318,9 +23306,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 7,
-        "live_calendar_offerings": 7,
-        "first_party_offerings": 7,
+        "distinct_offerings": 6,
+        "live_calendar_offerings": 6,
+        "first_party_offerings": 6,
         "next_search": "Omaha board games chess tabletop gaming hobby clubs official programs calendar registration"
       },
       {
@@ -23363,9 +23351,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 394,
-        "live_calendar_offerings": 394,
-        "first_party_offerings": 394,
+        "distinct_offerings": 397,
+        "live_calendar_offerings": 397,
+        "first_party_offerings": 397,
         "next_search": "Omaha libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -23991,9 +23979,9 @@
         "collecting_routes": [],
         "status": "gap",
         "depth_tier": "gap",
-        "distinct_offerings": 26,
-        "live_calendar_offerings": 26,
-        "first_party_offerings": 26,
+        "distinct_offerings": 3,
+        "live_calendar_offerings": 3,
+        "first_party_offerings": 3,
         "next_search": "Wichita & Hutchinson youth adult adaptive leagues seasons teams tournaments official programs calendar registration"
       },
       {
@@ -24007,9 +23995,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 43,
-        "live_calendar_offerings": 43,
-        "first_party_offerings": 43,
+        "distinct_offerings": 20,
+        "live_calendar_offerings": 20,
+        "first_party_offerings": 20,
         "next_search": "Wichita & Hutchinson professional college amateur sports season schedules official programs calendar registration"
       },
       {
@@ -24229,9 +24217,9 @@
         ],
         "status": "collecting",
         "depth_tier": "strong",
-        "distinct_offerings": 214,
-        "live_calendar_offerings": 214,
-        "first_party_offerings": 214,
+        "distinct_offerings": 191,
+        "live_calendar_offerings": 191,
+        "first_party_offerings": 191,
         "next_search": "Wichita & Hutchinson libraries storytime literacy lifelong learning official programs calendar registration"
       },
       {
@@ -24320,7 +24308,6 @@
           "columbia-cvb",
           "kc-zoo",
           "nelson",
-          "kc-parks",
           "bentonville-downtown",
           "lawrence-library",
           "naturals-schedule",
@@ -24556,13 +24543,13 @@
         "route_only": 21,
         "gap": 127
       },
-      "total_records": 7128,
-      "distinct_offerings": 5020,
-      "concentration_top3_share": 0.4437,
-      "pct_with_verified_age": 0.2019,
+      "total_records": 7148,
+      "distinct_offerings": 5040,
+      "concentration_top3_share": 0.4449,
+      "pct_with_verified_age": 0.2031,
       "pct_with_audience_hint": 1.0,
-      "pct_with_geo": 0.3962,
-      "pct_stale": 0.0791
+      "pct_with_geo": 0.3951,
+      "pct_stale": 0.0867
     },
     "note": "A route is a research lead, not proof that every program has been collected. Depth tiers distinguish single-stub thin cells from active/strong live calendars."
   },
