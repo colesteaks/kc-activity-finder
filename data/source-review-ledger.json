@@ -436,9 +436,11 @@
         "https://www.opkansas.gov/recreation-fun/parks-trails/parks/bb-park"
       ],
       "registry_id": "op-bietigheim-bissingen-park",
-      "unique_offerings_added": 0,
+      "unique_offerings_added": 1,
       "pull_request_url": null,
-      "probe_new_unique_offerings": 1
+      "probe_new_unique_offerings": 1,
+      "observed_daily_records": 1,
+      "daily_verified_at": "2026-12-28T08:25:53.093933-06:00"
     },
     {
       "url": "https://img.mlbstatic.com/milb-images/image/upload/milb/ymhud0hcscqztqdt7s3i.pdf",
@@ -941,7 +943,7 @@
       "status": "adapter_needed",
       "reviewed_at": "2026-12-28T14:19:20.672306+00:00",
       "next_review_after": "2027-01-04",
-      "reason": "Official index and detail verified. Indoor market is at Record, 104 SW A St, Saturdays 9am\u2013noon through March20,2027; explicitly no Dec26 market. Live inventory captures Jan2\u2013Feb20 but misses Feb27/Mar6/Mar13/Mar20 detail-only dates. These are additional occurrences of one existing offering, not four new offerings. Focused detail-parser PR being prepared.",
+      "reason": "Official index and detail verified. Indoor market is at Record, 104 SW A St, Saturdays 9am\u2013noon through March20,2027; explicitly no Dec26 market. Live inventory captures Jan2\u2013Feb20 but misses Feb27/Mar6/Mar13/Mar20 detail-only dates. These are additional occurrences of one existing offering, not four new offerings. Focused PR #6 adds detail parsing with a synthetic fixture. Live probe also recovers one Pickin' on the Square date: five added occurrences, zero new offerings, all 16 existing IDs retained. Not merged or deployed.",
       "discovered_on": "https://downtownbentonville.org/events/calendar",
       "evidence_urls": [
         "https://downtownbentonville.org/events/calendar",
@@ -949,7 +951,7 @@
       ],
       "registry_id": "bentonville-downtown",
       "unique_offerings_added": 0,
-      "pull_request_url": null
+      "pull_request_url": "https://github.com/colesteaks/kc-activity-finder/pull/6"
     },
     {
       "url": "https://newscenter.purina.com/2026-05-12-Purina-and-KC2026-Introduce-Pet-Centered-Programming-to-Make-Kansas-City-a-Pet-Friendly-FIFA-World-Cup-2026-TM-Host-City",
@@ -3087,8 +3089,8 @@
       "id": "2026-W53",
       "iso_week": "2026-W53",
       "started_at": "2026-12-28T14:13:03+00:00",
-      "updated_at": "2026-12-28T14:19:20.672306+00:00",
-      "status": "promoted_yield_pending",
+      "updated_at": "2026-12-28T14:30:23.067943+00:00",
+      "status": "completed",
       "base_commit": "a1ce00a2237919a98cc606122d661f606f9ae4cd",
       "baseline": {
         "routes": 75,
@@ -3125,10 +3127,10 @@
       "usage": {
         "candidate_links": 12,
         "gap_searches": 0,
-        "page_visits": 19,
+        "page_visits": 23,
         "maximum_link_depth": 2,
         "source_promotions": 1,
-        "adapter_pull_requests": 0
+        "adapter_pull_requests": 1
       },
       "review_counts": {
         "accepted": 4,
@@ -3151,8 +3153,57 @@
         "validation": "Individual existing-adapter record schema-validated; canonical URL absent from live baseline. No forced numerical child ages."
       },
       "observed_gains": {
-        "new_unique_offerings": 0,
-        "note": "Probe only; daily collection yield pending."
+        "new_unique_offerings": 1,
+        "new_records": 1,
+        "formats": {
+          "evergreen": 1
+        },
+        "new_format_types": 0,
+        "coverage_cells": [
+          {
+            "region": "Kansas City metro",
+            "category": "outdoor_recreation",
+            "before": {
+              "status": "collecting",
+              "depth_tier": "strong",
+              "distinct_offerings": 30
+            },
+            "after": {
+              "status": "collecting",
+              "depth_tier": "strong",
+              "distinct_offerings": 30
+            }
+          },
+          {
+            "region": "Kansas City metro",
+            "category": "play_attractions",
+            "before": {
+              "status": "collecting",
+              "depth_tier": "thin",
+              "distinct_offerings": 1
+            },
+            "after": {
+              "status": "collecting",
+              "depth_tier": "thin",
+              "distinct_offerings": 2
+            }
+          },
+          {
+            "region": "Kansas City metro",
+            "category": "games_hobbies",
+            "before": {
+              "status": "collecting",
+              "depth_tier": "active",
+              "distinct_offerings": 13
+            },
+            "after": {
+              "status": "collecting",
+              "depth_tier": "active",
+              "distinct_offerings": 14
+            }
+          }
+        ],
+        "note": "The actual Actions inventory contains the new park with verified place attachment and map point. Play-attractions distinct offerings 1\u21922 and games/hobbies 13\u219214; both keep their previous depth tier. Outdoor total stays 30 as other daily records change. No region/category gap was closed and no new format type introduced. Other inventory drift is independent of the exact one-source yield."
       },
       "daily_actions_before": {
         "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/52144850616",
@@ -3166,21 +3217,71 @@
         "reason": "KC Daily still serves Dec18\u201320 edition; independent roundup serves Dec27 listings. No paired current Jan1\u20133 benchmark or historical completeness claim."
       },
       "visibility_note": "GitHub reports PUBLIC, matching existing repository policy and prior public skill authorization. No access or hosting change. Automation private wording is stale.",
-      "discovery_limits": "No general web search connector available; zero broad searches. Rotating Columbia fitness and Bentonville market gaps investigated through first-party links. Other rotating regions remain uninvestigated this bounded run. Eighteen page reads/attempts plus one isolated park probe; robots requests not counted as content visits. No access denials bypassed.",
-      "commit_urls": [],
-      "pull_request_urls": [],
+      "discovery_limits": "No general web search connector available; zero broad searches. Rotating Columbia fitness and Bentonville market gaps investigated through first-party links. Other rotating regions remain uninvestigated this bounded run. Eighteen page reads/attempts plus one isolated park probe and four source/detail reads for the isolated parser probe; robots requests not counted as content visits. No access denials bypassed.",
+      "commit_urls": [
+        "https://github.com/colesteaks/kc-activity-finder/commit/ef2888b0038d39c3531f0199c631c6b28f4fe02b"
+      ],
+      "pull_request_urls": [
+        "https://github.com/colesteaks/kc-activity-finder/pull/6"
+      ],
       "checks": {
         "repository_validator": "passed",
         "public_data_validator": "passed",
         "python_tests": 148,
         "node_tests": 30,
-        "diff_check": "passed"
+        "diff_check": "passed",
+        "place_schema": "44 reviewed places passed",
+        "release_archive_smoke_test": "passed for exact committed ef2888b0038d39c3531f0199c631c6b28f4fe02b",
+        "validation_ci_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/52313978635",
+        "validation_ci_result": "success",
+        "fresh_public_data_validator": "passed: 6234 activities and 44 places from actual refreshed data commit"
       },
       "remaining_blockers": [
-        "Actual park daily collection yield pending.",
         "Matching current weekend benchmark unavailable.",
-        "Trail redirects and stale Columbia class date validity unresolved."
-      ]
+        "Trail redirects and stale Columbia class date validity unresolved.",
+        "PR #6 awaits review/merge; its five occurrence gains are not in live daily data."
+      ],
+      "adapter_probe": {
+        "pull_request_url": "https://github.com/colesteaks/kc-activity-finder/pull/6",
+        "records_before": 16,
+        "records_after": 21,
+        "existing_ids_preserved": 16,
+        "additional_occurrences": 5,
+        "new_unique_offerings": 0,
+        "categories": "Four later indoor farmers-market dates and one later Pickin' on the Square date. Existing subject/format types; no new source/domain counted.",
+        "checks": {
+          "python_tests": 152,
+          "node_tests": 30,
+          "public_activity_schemas": "all 21 records passed",
+          "release_archive_smoke_test": "passed for e0d2bbd1f7fbea046a3ada93e7c9c5e7750b392e"
+        },
+        "publication_status": "Open PR only, not merged or deployed; probe gains not included in observed daily gains.",
+        "ci": "Both PR validation checks passed; PR #6 remains open and unmerged."
+      },
+      "daily_actions_after": {
+        "run_url": "https://github.com/colesteaks/kc-activity-finder/actions/runs/52313976787",
+        "result": "success: test, collect and deploy",
+        "source_commit": "ef2888b0038d39c3531f0199c631c6b28f4fe02b",
+        "data_updated_at": "2026-12-28T08:25:53.093933-06:00",
+        "data_commit": "af41367225750188ede50c8d31b92055a8462272",
+        "inventory_records_before": 6245,
+        "inventory_records_after": 6234,
+        "public_bundle_exact_match": true,
+        "public_bundle_bytes": 962543,
+        "public_bundle_url": "https://colesteaks.github.io/kc-activity-finder/bundle.min.json",
+        "source_health": {
+          "status": "checked",
+          "events": 1,
+          "errors": []
+        },
+        "place_attached": true,
+        "mapped": true,
+        "hours_rechecks_published": [
+          "weston-bend",
+          "rock-bridge",
+          "watkins"
+        ]
+      }
     }
   ]
 }
