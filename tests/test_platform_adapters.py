@@ -11,7 +11,7 @@ from urllib.parse import parse_qs, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
-from collect_activities import TZ, collect_source, normalize, reconcile
+from collect_activities import TZ, collect_source, normalize, reconcile, tribe_events
 from platform_adapters import (
     bibliocommons_events,
     civicplus_events,
@@ -142,6 +142,45 @@ class PlatformAdapterTests(unittest.TestCase):
 
         tm_data = {'_embedded': {'events': [{'name': 'Symphony Gala', 'url': 'https://example.test/tm/1', 'dates': {'start': {'dateTime': '2027-01-15T20:00:00-06:00'}, 'status': {'code': 'onsale'}}, 'priceRanges': [{'min': 45, 'currency': 'USD'}], '_embedded': {'venues': [{'name': 'Helzberg Hall', 'city': {'name': 'Kansas City'}}]}}]}}
         self.assertEqual(ticketmaster_events(tm_data, tm_src, tm_src['url'])[0]['offers']['price'], '45')
+
+    def _registered(self, source_id):
+        sources = json.loads((ROOT / 'data/collection-sources.json').read_text())['sources']
+        return next(s for s in sources if s['id'] == source_id)
+
+    def _tribe_row(self, source_id, **raw):
+        src = self._registered(source_id)
+        event = {'title': 'Toddler Time', 'url': 'https://example.test/event/one', 'start_date': '2026-12-28 10:00:00', 'end_date': '2026-12-28 11:00:00',
+                 'utc_start_date': '2026-12-28 17:00:00', 'utc_end_date': '2026-12-28 18:00:00', 'venue': {}, 'categories': [], **raw}
+        return normalize(tribe_events(event, src), src, NOW.isoformat(), src['url'])
+
+    def test_tribe_mountain_clock_calendar_keeps_published_central_time(self):
+        row = self._tribe_row('kc-parent', venue={'venue': 'Lenexa Old Town Activity Center', 'city': 'City of Lenexa'})
+        self.assertEqual(row['start'], '2026-12-28T10:00:00-06:00')
+        self.assertEqual(row['city'], 'Lenexa')
+        # Other calendars still use the unambiguous UTC value.
+        self.assertEqual(self._tribe_row('kc-parks')['start'], '2026-12-28T11:00:00-06:00')
+
+    def test_tribe_venue_in_title_and_out_of_region_city(self):
+        row = self._tribe_row('martin-city-telegraph', title='Joe Falzone Live @ Iron Horse Bar &#038; Grill Leawood', venue=[])
+        self.assertEqual((row['title'], row['venue'], row['city']), ('Joe Falzone Live', 'Iron Horse Bar & Grill Leawood', 'Leawood'))
+        self.assertEqual(self._tribe_row('community-voice', venue={'venue': 'Groover Labs', 'city': 'Wichita'})['region'], 'Wichita & Hutchinson')
+        self.assertEqual(self._tribe_row('community-voice', venue={'venue': 'Kemper Museum', 'city': 'Kansas City'})['region'], 'Kansas City metro')
+
+    def test_untimed_area_listing_folds_into_one_timed_match(self):
+        def area(source_id, title, start, venue='Crown Center Ice Terrace', n=1):
+            src = dict(BASE_SRC, id=source_id, kind='official-calendar')
+            return normalize({'name': title, 'startDate': start, 'url': f'https://example.test/{source_id}/{n}', 'location': {'name': venue}}, src, NOW.isoformat(), 'https://example.test')
+        untimed = area('visitkc', 'Ice Skating at Crown Center', '2026-12-28')
+        timed = area('kc-parent', 'Ice Skating Crown Center', '2026-12-28T10:00:00-06:00')
+        merged = reconcile([], [untimed, timed], [], NOW)
+        self.assertEqual([r['source_id'] for r in merged], ['kc-parent'])
+        self.assertEqual(len(merged[0]['sources']), 2)
+        # Two sessions are ambiguous, and another venue or day is another outing.
+        later = area('kc-parent', 'Ice Skating Crown Center', '2026-12-28T18:00:00-06:00', n=2)
+        self.assertEqual(len(reconcile([], [untimed, timed, later], [], NOW)), 3)
+        self.assertEqual(len(reconcile([], [untimed, area('kc-parent', 'Ice Skating Crown Center', '2026-12-29T10:00:00-06:00')], [], NOW)), 2)
+        both = reconcile([], [untimed, area('kc-parent', 'Ice Skating at Crown Center!', '2026-12-28')], [], NOW)
+        self.assertEqual(len(both), 1)
 
     def test_fuzzy_cross_source_dedup_merges_unambiguous_match_only(self):
         org_src = dict(BASE_SRC, id='nelson', name='Nelson-Atkins', kind='organizer', format='tnew')

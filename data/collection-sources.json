@@ -264,7 +264,8 @@
         "season schedule or exhibit run",
         "hours and closures"
       ],
-      "max_pages": 120
+      "max_pages": 120,
+      "collection_note": "Since 2026-12-10 kclibrary.org/calendar redirects to calendar.kclibrary.org (confirmed by a live probe on 2026-12-28). The new calendar needs its own review and probably a different adapter."
     },
     {
       "id": "kc-parks",
@@ -2636,6 +2637,108 @@
           "observed_at": "2026-12-28T14:18:04.911045+00:00"
         }
       ]
+    },
+    {
+      "id": "martin-city-telegraph",
+      "name": "Martin City Telegraph calendar",
+      "region": "Kansas City metro",
+      "city": "Kansas City",
+      "kind": "official-calendar",
+      "format": "tribe",
+      "url": "https://martincitytelegraph.com/wp-json/tribe/events/v1/events",
+      "categories": [
+        "community_social",
+        "music_performance",
+        "games_hobbies",
+        "festivals_seasonal"
+      ],
+      "activity_kinds": [
+        "one_off",
+        "recurring_program"
+      ],
+      "required_leaves": [
+        "specific event page",
+        "organizer time and admission"
+      ],
+      "reviewed_at": "2026-12-28",
+      "collection_note": "South Kansas City community newspaper calendar. Listings put the venue in the title after \" @ \". Live probe December 28: 88 events.",
+      "discovery_evidence": [
+        {
+          "url": "https://martincitytelegraph.com/calendar/",
+          "relationship": "Community newspaper publishes a public calendar with an export link.",
+          "observed_at": "2026-12-28T14:50:00+00:00"
+        }
+      ],
+      "venue_in_title": true
+    },
+    {
+      "id": "kc-parent",
+      "name": "KC Parent calendar",
+      "region": "Kansas City metro",
+      "city": "Kansas City",
+      "kind": "official-calendar",
+      "format": "tribe",
+      "url": "https://kcparent.com/wp-json/tribe/events/v1/events",
+      "categories": [
+        "community_social",
+        "play_attractions",
+        "libraries_learning",
+        "classes_skills",
+        "arts_exhibits"
+      ],
+      "activity_kinds": [
+        "one_off",
+        "recurring_program"
+      ],
+      "required_leaves": [
+        "specific event page",
+        "organizer time and admission"
+      ],
+      "reviewed_at": "2026-12-28",
+      "collection_note": "Family magazine calendar. The site clock is set to Mountain Time while its times are Central, so the published wall time is used. Live probe December 28: 600 events through February 24, stopped at the 12-page cap.",
+      "discovery_evidence": [
+        {
+          "url": "https://kcparent.com/events/?ical=1",
+          "relationship": "Family magazine publishes a public calendar feed.",
+          "observed_at": "2026-12-28T14:50:00+00:00"
+        }
+      ],
+      "central_wall_time": true
+    },
+    {
+      "id": "community-voice",
+      "name": "The Community Voice calendar",
+      "region": "Kansas City metro",
+      "city": "Kansas City",
+      "kind": "official-calendar",
+      "format": "tribe",
+      "url": "https://www.communityvoiceks.com/wp-json/tribe/events/v1/events",
+      "categories": [
+        "community_social",
+        "music_performance",
+        "arts_exhibits",
+        "sports_participation"
+      ],
+      "activity_kinds": [
+        "one_off",
+        "recurring_program"
+      ],
+      "required_leaves": [
+        "specific event page",
+        "organizer time and admission"
+      ],
+      "reviewed_at": "2026-12-28",
+      "collection_note": "Community newspaper calendar for Kansas City and Wichita. Live probe December 28: 13 events, 9 in Wichita.",
+      "discovery_evidence": [
+        {
+          "url": "https://www.communityvoiceks.com/communityevents/?ical=1",
+          "relationship": "Community newspaper publishes a public calendar feed.",
+          "observed_at": "2026-12-28T14:50:00+00:00"
+        }
+      ],
+      "city_regions": {
+        "Wichita": "Wichita & Hutchinson"
+      }
     }
   ],
   "reviewed_at": "2026-11-25"

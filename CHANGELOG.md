@@ -13,6 +13,7 @@ Releases follow Semantic Versioning for the skill instructions, executable contr
 
 ### Added
 
+- Martin City Telegraph, KC Parent and The Community Voice calendars, with fixes for a Mountain Time site clock, venues written into titles, and Wichita events. Matching untimed area listings now merge into the timed one.
 - `references/source-audit-2026-12-28.md`: candidate Kansas City sources, plus options for KC Parks and the Mavericks.
 
 ## [1.2.1] - 2026-12-06
