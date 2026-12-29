@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Winter Break (classes do not meet)</title>
-<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
-<guid isPermaLink="false">8515d005296393ce7c5a</guid>
-<description>2026-12-28T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
 <title>Drake University Men's Basketball at Indiana State</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-indiana-state-8532</link>
 <guid isPermaLink="false">47475b5cce564c672902</guid>
@@ -243,6 +237,12 @@
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-uic-2767</link>
 <guid isPermaLink="false">168d9b72af431a673202</guid>
 <description>2027-01-21T00:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
+</item>
+<item>
+<title>Homeschool Day</title>
+<link>https://desmoinesartcenter.org/event/homeschool-day-3/</link>
+<guid isPermaLink="false">622986b5d6b4534e0369</guid>
+<description>2027-01-21T10:30:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 </channel>
 </rss>

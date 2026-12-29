@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Drop-in Tour: Architecture - Crystal Bridges</title>
-<link>https://crystalbridges.org/events/2025-drop-in-tour-architecture</link>
-<guid isPermaLink="false">808745b48e4bc8876e66</guid>
-<description>2026-04-19T13:00:00-05:00 · Garrison Lobby · Bentonville</description>
-</item>
-<item>
 <title>Drop-in Tour: Big Picture - Art, Architecture, and Nature</title>
 <link>https://crystalbridges.org/events/2025-drop-in-tour-big-picture</link>
 <guid isPermaLink="false">f1d3c5cb75e799807a79</guid>
@@ -102,8 +96,8 @@
 </item>
 <item>
 <title>Nature Art: Exhibit: Greg Renner's Historic Decoy Collection</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222321</link>
-<guid isPermaLink="false">1716588f5b4eb7189c1a</guid>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222979</link>
+<guid isPermaLink="false">768863cf990eefe24a21</guid>
 <description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
 </item>
 <item>
@@ -139,110 +133,116 @@
 <item>
 <title>2027 Boots, Brews, and BBBQ</title>
 <link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
-<guid isPermaLink="false">fdc440b4b2cafd1f3d6e</guid>
-<description>2026-12-28T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
+<guid isPermaLink="false">2aee661ca5d1ea4d8c73</guid>
+<description>2026-12-29T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
 </item>
 <item>
 <title>2027 Spring UNO Art Gallery</title>
 <link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">30bd1b40e586887935bb</guid>
-<description>2026-12-28T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
+<guid isPermaLink="false">ad2a42592531eee7a1c5</guid>
+<description>2026-12-29T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
 </item>
 <item>
 <title>AI for Data Analysis Certificate Course (5-week program)</title>
 <link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
-<guid isPermaLink="false">6c7fa4d62f55f36e973b</guid>
-<description>2026-12-28T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+<guid isPermaLink="false">96fe206ecf168012a169</guid>
+<description>2026-12-29T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+</item>
+<item>
+<title>America 250: The Pursuit of Happiness | Self-guided Gallery Tour</title>
+<link>https://events.k-state.edu/event/america-250-the-pursuit-of-happiness</link>
+<guid isPermaLink="false">a6dabcee7af89b20b042</guid>
+<description>2026-12-29T10:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
+</item>
+<item>
+<title>Annual BRW “Winter Wonderland” Holiday Display</title>
+<link>https://kcparks.org/event/annual-brw-winter-wonderland-holiday-display-6/</link>
+<guid isPermaLink="false">fc49f3062d5c4378c99a</guid>
+<description>2026-12-29T10:00:00-06:00 · Bruce R. Watkins Cultural Heritage Center · Kansas City</description>
 </item>
 <item>
 <title>Aslyum to Institution</title>
-<link>https://tscpl.libnet.info/event/17637405</link>
-<guid isPermaLink="false">084eeb93fc2435721f02</guid>
-<description>2026-12-28T09:00:00-06:00 · Topeka Room · Topeka</description>
+<link>https://tscpl.libnet.info/event/17637406</link>
+<guid isPermaLink="false">f54949573da5af0b01cf</guid>
+<description>2026-12-29T09:00:00-06:00 · Topeka Room · Topeka</description>
 </item>
 <item>
-<title>Be Internet Awesome: Online Safety Tools for Families</title>
-<link>https://wichitalibrary.libnet.info/event/16700579</link>
-<guid isPermaLink="false">9e2d81727e0c2be952a0</guid>
-<description>2026-12-28T13:30:00-06:00 · Walters Branch Library · Wichita</description>
+<title>Bookends &amp; Brushes</title>
+<link>https://omaha.bibliocommons.com/events/6ac57a50377296003a4a347a</link>
+<guid isPermaLink="false">4960bf7aba4fe53ec47b</guid>
+<description>2026-12-29T14:00:00-06:00 · Downtown Branch · Omaha</description>
+</item>
+<item>
+<title>Brandon Draper, Artist-in-Residence</title>
+<link>https://events.k-state.edu/event/brandon-draper-artist-in-residence</link>
+<guid isPermaLink="false">ba159cc41ad545096e13</guid>
+<description>2026-12-29T10:00:00-06:00 · Red Barn Studio Museum · Manhattan</description>
 </item>
 <item>
 <title>Candy Cane Cash</title>
 <link>https://events.k-state.edu/event/candy-cane-cash</link>
-<guid isPermaLink="false">2542fdecb7a57fb1415c</guid>
-<description>2026-12-28T00:00:00-06:00 · Downtown McPherson · Manhattan</description>
+<guid isPermaLink="false">f2ab73b44220ed79f1b7</guid>
+<description>2026-12-29T00:00:00-06:00 · Downtown McPherson · Manhattan</description>
+</item>
+<item>
+<title>Caring Hands Knitting Group</title>
+<link>https://www.jcprd.com/Calendar.aspx?EID=17570</link>
+<guid isPermaLink="false">08bfb2f48beb1f8a5d73</guid>
+<description>2026-12-29T00:00:00-06:00 · 4850 Rosewood DriveRoeland Park, KS 66205 · Shawnee</description>
+</item>
+<item>
+<title>Chronic Pain Self-Management Program</title>
+<link>https://www.stjosephmo.gov/Calendar.aspx?EID=10400</link>
+<guid isPermaLink="false">8173b868d3669b2e7779</guid>
+<description>2026-12-29T00:00:00-06:00 · 100 South 10th StreetSt. Joseph, MO 64501 · St. Joseph</description>
 </item>
 <item>
 <title>Common Work of Art</title>
 <link>https://calendar.ku.edu/event/common-work-of-art</link>
-<guid isPermaLink="false">0ef5dfea011467cebb1f</guid>
-<description>2026-12-28T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
+<guid isPermaLink="false">9b258ebe5c467513527e</guid>
+<description>2026-12-29T00:00:00-06:00 · Spencer Museum of Art · Lawrence</description>
 </item>
 <item>
-<title>Community Storytime</title>
-<link>https://tscpl.libnet.info/event/16807179</link>
-<guid isPermaLink="false">8a7ab94c8890cbe7f767</guid>
-<description>2026-12-28T10:00:00-06:00 · West Ridge Mall · Topeka</description>
+<title>Computer and Gadget Help</title>
+<link>https://tscpl.libnet.info/event/17738505</link>
+<guid isPermaLink="false">aec063399813388f2be1</guid>
+<description>2026-12-29T10:00:00-06:00 · The Rescue Mission's Children's Palace and Adult Education Center · Topeka</description>
 </item>
 <item>
-<title>Cover to Cover Book Club</title>
-<link>https://events.k-state.edu/event/cover-to-cover-book-club</link>
-<guid isPermaLink="false">a71231b0ca54185e9120</guid>
-<description>2026-12-28T19:00:00-06:00 · Canton Township Carnegie Library · Manhattan</description>
-</item>
-<item>
-<title>Create a Collage</title>
-<link>https://tscpl.libnet.info/event/17645855</link>
-<guid isPermaLink="false">0b60aedcce44dcc0be58</guid>
-<description>2026-12-28T19:00:00-06:00 · Topeka and Shawnee County Public Library · Topeka</description>
+<title>Device Advice and Tech Help Drop-in</title>
+<link>https://events.dbrl.org/event/17381203</link>
+<guid isPermaLink="false">d3a8828ac4e0492925d7</guid>
+<description>2026-12-29T14:00:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 <item>
 <title>Distorted Reality</title>
-<link>https://tscpl.libnet.info/event/17638206</link>
-<guid isPermaLink="false">29e82cca5c3467881b94</guid>
-<description>2026-12-28T09:00:00-06:00 · Topeka and Shawnee County Public Library · Topeka</description>
+<link>https://tscpl.libnet.info/event/17638207</link>
+<guid isPermaLink="false">6606e3cdc7c6c8ea9fd8</guid>
+<description>2026-12-29T09:00:00-06:00 · Topeka and Shawnee County Public Library · Topeka</description>
 </item>
 <item>
-<title>Dominoes</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=17716</link>
-<guid isPermaLink="false">a3bfef1b52d745919325</guid>
-<description>2026-12-28T00:00:00-06:00 · 551 New Century ParkwayNew Century , KS 66031 · Shawnee</description>
+<title>Drake University Men's Basketball at Indiana State</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-indiana-state-8532</link>
+<guid isPermaLink="false">47475b5cce564c672902</guid>
+<description>2026-12-29T18:00:00-06:00 · Terre Haute, Ind. · Des Moines</description>
 </item>
 <item>
-<title>Duplicate Bridge</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=16398</link>
-<guid isPermaLink="false">785d02cdad47294b38b0</guid>
-<description>2026-12-28T00:00:00-06:00 · 11902 Lowell Avenue Overland Park, KS 66213 · Shawnee</description>
+<title>Dreaming of Dragons</title>
+<link>https://wichitalibrary.libnet.info/event/16700863</link>
+<guid isPermaLink="false">a20fd73994f6c2c23215</guid>
+<description>2026-12-29T13:30:00-06:00 · Rockwell Branch Library · Wichita</description>
+</item>
+<item>
+<title>Drop-in Tour | Momentary Architecture</title>
+<link>https://themomentary.org/calendar/drop-in-tour-momentary-architecture/</link>
+<guid isPermaLink="false">c241f2d8145ee7df6670</guid>
+<description>2026-12-29T13:00:00-06:00 · The Momentary · Bentonville</description>
 </item>
 <item>
 <title>Dwell in Possibility: Space Exploration in the Dole Archives</title>
 <link>https://calendar.ku.edu/event/dwell-in-possibility-space-exploration-in-the-dole-archives</link>
-<guid isPermaLink="false">06a77f1e7d34a0741639</guid>
-<description>2026-12-28T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
-</item>
-<item>
-<title>Fall 2026: Grade submission deadline -- 11:59 p.m. (excludes Law)</title>
-<link>https://calendar.ku.edu/event/fall-2026-grade-submission-deadline-1159-pm-excludes-law</link>
-<guid isPermaLink="false">e3346f25a1c2cd328618</guid>
-<description>2026-12-28T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
-</item>
-<item>
-<title>Holiday Reflections</title>
-<link>https://www.visitkc.com/events/holiday-reflections/</link>
-<guid isPermaLink="false">3af4b15a89d07642edea</guid>
-<description>2026-12-28T00:00:00-06:00 · Union Station Kansas City · Kansas City</description>
-</item>
-<item>
-<title>K-State Men's Basketball vs Omaha</title>
-<link>https://events.k-state.edu/event/k-state-mens-basketball-vs-omaha</link>
-<guid isPermaLink="false">ebe07889f99c1a4b570d</guid>
-<description>2026-12-28T00:00:00-06:00 · Bramlage Coliseum · Manhattan</description>
-</item>
-<item>
-<title>Kwanzaa</title>
-<link>https://calendar.ku.edu/event/kwanzaa</link>
-<guid isPermaLink="false">7435d71b1999834069c1</guid>
-<description>2026-12-28T00:00:00-06:00 · University of Kansas Events Calendar · Lawrence</description>
+<guid isPermaLink="false">990028502e23af95ea43</guid>
+<description>2026-12-29T00:00:00-06:00 · Robert J. Dole Institute of Politics · Lawrence</description>
 </item>
 </channel>
 </rss>

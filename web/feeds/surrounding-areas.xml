@@ -5,24 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Small Game Hunting: Squirrel Hunting Clinic</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222848</link>
-<guid isPermaLink="false">cc0c99370a0b1ed56387</guid>
-<description>2026-12-28T16:00:00-06:00 · Hartell Conservation Area Classroom · Kansas City</description>
-</item>
-<item>
-<title>Small Game Hunting: Novice Squirrel Hunt</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222850</link>
-<guid isPermaLink="false">a0a0d6d54e977de4c384</guid>
-<description>2026-12-29T07:00:00-06:00 · McGee Family Conservation Area · Kansas City</description>
-</item>
-<item>
-<title>Wild Game Cooking: Squirrel Cooking and Cleaning</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222851</link>
-<guid isPermaLink="false">96ace91b112d1ce945ba</guid>
-<description>2026-12-29T16:00:00-06:00 · Hartell Conservation Area Classroom · Kansas City</description>
-</item>
-<item>
 <title>Prescribed Burning: Field Portion</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223431</link>
 <guid isPermaLink="false">b3cf5bcb28d2724d064f</guid>
@@ -32,12 +14,6 @@
 <title>Learn to Fish: Fly Tying For Everyone Virtual Review Session</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222855</link>
 <guid isPermaLink="false">5aac91a517613c6b9c63</guid>
-<description>2027-01-04T18:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
-<title>Learn to Fish: Fly Tying for Everyone, Even Beginners; Virtual</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222854</link>
-<guid isPermaLink="false">a091337297c5d366020b</guid>
 <description>2027-01-04T18:00:00-06:00 · Online only · Kansas City</description>
 </item>
 <item>
@@ -95,10 +71,22 @@
 <description>2027-01-08T18:30:00-06:00 · Rockwoods Reservation · Kansas City</description>
 </item>
 <item>
+<title>Amphibians and Reptiles: The Hidden World Of Snakes: Virtual</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222962</link>
+<guid isPermaLink="false">8348099e2d61ae38c0f1</guid>
+<description>2027-01-09T13:30:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
 <title>Hiking: Dresser Island Hike</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223033</link>
 <guid isPermaLink="false">e2e3f4a4180f0dd022a1</guid>
 <description>2027-01-09T09:00:00-06:00 · Dresser Island Conservation Area · Kansas City</description>
+</item>
+<item>
+<title>Historic &amp; Primitive Skills: Hybrid Virtual Natural Cordage Plying &amp; Knot Tying</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221924</link>
+<guid isPermaLink="false">01e9ddd1d4d51c12f5b7</guid>
+<description>2027-01-09T13:00:00-06:00 · Online only · Kansas City</description>
 </item>
 <item>
 <title>Shotgun: Leather Crafting--Part I</title>

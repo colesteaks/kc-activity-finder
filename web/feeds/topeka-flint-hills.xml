@@ -5,66 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Aslyum to Institution</title>
-<link>https://tscpl.libnet.info/event/17637405</link>
-<guid isPermaLink="false">084eeb93fc2435721f02</guid>
-<description>2026-12-28T09:00:00-06:00 · Topeka Room · Topeka</description>
-</item>
-<item>
-<title>Candy Cane Cash</title>
-<link>https://events.k-state.edu/event/candy-cane-cash</link>
-<guid isPermaLink="false">2542fdecb7a57fb1415c</guid>
-<description>2026-12-28T00:00:00-06:00 · Downtown McPherson · Manhattan</description>
-</item>
-<item>
-<title>Community Storytime</title>
-<link>https://tscpl.libnet.info/event/16807179</link>
-<guid isPermaLink="false">8a7ab94c8890cbe7f767</guid>
-<description>2026-12-28T10:00:00-06:00 · West Ridge Mall · Topeka</description>
-</item>
-<item>
-<title>Cover to Cover Book Club</title>
-<link>https://events.k-state.edu/event/cover-to-cover-book-club</link>
-<guid isPermaLink="false">a71231b0ca54185e9120</guid>
-<description>2026-12-28T19:00:00-06:00 · Canton Township Carnegie Library · Manhattan</description>
-</item>
-<item>
-<title>Create a Collage</title>
-<link>https://tscpl.libnet.info/event/17645855</link>
-<guid isPermaLink="false">0b60aedcce44dcc0be58</guid>
-<description>2026-12-28T19:00:00-06:00 · Topeka and Shawnee County Public Library · Topeka</description>
-</item>
-<item>
-<title>Distorted Reality</title>
-<link>https://tscpl.libnet.info/event/17638206</link>
-<guid isPermaLink="false">29e82cca5c3467881b94</guid>
-<description>2026-12-28T09:00:00-06:00 · Topeka and Shawnee County Public Library · Topeka</description>
-</item>
-<item>
-<title>K-State Men's Basketball vs Omaha</title>
-<link>https://events.k-state.edu/event/k-state-mens-basketball-vs-omaha</link>
-<guid isPermaLink="false">ebe07889f99c1a4b570d</guid>
-<description>2026-12-28T00:00:00-06:00 · Bramlage Coliseum · Manhattan</description>
-</item>
-<item>
-<title>McPherson 4-H Livestock Judging Fundraiser</title>
-<link>https://events.k-state.edu/event/mcpherson-4-h-livestock-judging-fundraiser</link>
-<guid isPermaLink="false">3e2ed51cf01e7b1e6b4d</guid>
-<description>2026-12-28T00:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
-</item>
-<item>
-<title>Winter Wonderland Holiday Lights and Music Display</title>
-<link>https://events.k-state.edu/event/winter-wonderland-holiday-lights-and-music-display</link>
-<guid isPermaLink="false">f4241ad3ef2436520780</guid>
-<description>2026-12-28T00:00:00-06:00 · K-State Gardens · Manhattan</description>
-</item>
-<item>
-<title>Winter Wonderland Holiday Lights and Music Display at the K-State Gardens</title>
-<link>https://events.k-state.edu/event/winter-wonderland-holiday-lights-and-music-display-at-the-k-state-gardens</link>
-<guid isPermaLink="false">0aaa7279f69f910fce1b</guid>
-<description>2026-12-28T18:00:00-06:00 · K-State Gardens · Manhattan</description>
-</item>
-<item>
 <title>America 250: The Pursuit of Happiness | Self-guided Gallery Tour</title>
 <link>https://events.k-state.edu/event/america-250-the-pursuit-of-happiness</link>
 <guid isPermaLink="false">a6dabcee7af89b20b042</guid>
@@ -243,6 +183,66 @@
 <link>https://events.k-state.edu/event/mcpherson-4-h-livestock-judging-fundraiser</link>
 <guid isPermaLink="false">33fada6b216147f1e94f</guid>
 <description>2026-12-30T00:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
+</item>
+<item>
+<title>STE[A]M: Exploring Science and Math through Art</title>
+<link>https://events.k-state.edu/event/steam-exploring-science-and-math-through-art</link>
+<guid isPermaLink="false">4626592d2c68d87054b8</guid>
+<description>2026-12-30T10:00:00-06:00 · Marianna Kistler Beach Museum of Art · Manhattan</description>
+</item>
+<item>
+<title>Scott Anderson: Wayfarer</title>
+<link>https://events.k-state.edu/event/scott-anderson-wayfarer</link>
+<guid isPermaLink="false">c4654dd96a191c585def</guid>
+<description>2026-12-30T10:00:00-06:00 · Marianna Kistler Beach Museum of Art · Manhattan</description>
+</item>
+<item>
+<title>The Table</title>
+<link>https://events.k-state.edu/event/the-table</link>
+<guid isPermaLink="false">6c46351d894c9afc85e4</guid>
+<description>2026-12-30T17:15:00-06:00 · McPherson Free Methodist Church · Manhattan</description>
+</item>
+<item>
+<title>Winter Wonderland Holiday Lights and Music Display</title>
+<link>https://events.k-state.edu/event/winter-wonderland-holiday-lights-and-music-display</link>
+<guid isPermaLink="false">288efed5164eb40f7568</guid>
+<description>2026-12-30T00:00:00-06:00 · K-State Gardens · Manhattan</description>
+</item>
+<item>
+<title>Winter Wonderland Holiday Lights and Music Display at the K-State Gardens</title>
+<link>https://events.k-state.edu/event/winter-wonderland-holiday-lights-and-music-display-at-the-k-state-gardens</link>
+<guid isPermaLink="false">c6eb67edf6b54713bd3b</guid>
+<description>2026-12-30T18:00:00-06:00 · K-State Gardens · Manhattan</description>
+</item>
+<item>
+<title>America 250: The Pursuit of Happiness | Self-guided Gallery Tour</title>
+<link>https://events.k-state.edu/event/america-250-the-pursuit-of-happiness</link>
+<guid isPermaLink="false">446359079c3392e89bbe</guid>
+<description>2026-12-31T10:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
+</item>
+<item>
+<title>Brandon Draper, Artist-in-Residence</title>
+<link>https://events.k-state.edu/event/brandon-draper-artist-in-residence</link>
+<guid isPermaLink="false">f8a7b43d2855d40de3f0</guid>
+<description>2026-12-31T10:00:00-06:00 · Red Barn Studio Museum · Manhattan</description>
+</item>
+<item>
+<title>Candy Cane Cash</title>
+<link>https://events.k-state.edu/event/candy-cane-cash</link>
+<guid isPermaLink="false">554bcf99e706dcd09150</guid>
+<description>2026-12-31T00:00:00-06:00 · Downtown McPherson · Manhattan</description>
+</item>
+<item>
+<title>Holiday Gift Show at the Sandzén</title>
+<link>https://events.k-state.edu/event/holiday-gift-show-at-the-sandzen</link>
+<guid isPermaLink="false">919847ffc65db0f3c29b</guid>
+<description>2026-12-31T10:00:00-06:00 · Birger Sandzén Memorial Gallery · Manhattan</description>
+</item>
+<item>
+<title>Home/Land: Wahzhazhe Artists Speak</title>
+<link>https://events.k-state.edu/event/home-land-wahzhazhe-artists-speak</link>
+<guid isPermaLink="false">42b398bfb9aac605c216</guid>
+<description>2026-12-31T10:00:00-06:00 · Kansas State University Events Calendar · Manhattan</description>
 </item>
 </channel>
 </rss>

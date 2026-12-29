@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Drop-in Tour: Architecture - Crystal Bridges</title>
-<link>https://crystalbridges.org/events/2025-drop-in-tour-architecture</link>
-<guid isPermaLink="false">808745b48e4bc8876e66</guid>
-<description>2026-04-19T13:00:00-05:00 · Garrison Lobby · Bentonville</description>
-</item>
-<item>
 <title>Drop-in Tour: Big Picture - Art, Architecture, and Nature</title>
 <link>https://crystalbridges.org/events/2025-drop-in-tour-big-picture</link>
 <guid isPermaLink="false">f1d3c5cb75e799807a79</guid>
@@ -97,36 +91,6 @@
 <item>
 <title>2027 Boots, Brews, and BBBQ</title>
 <link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
-<guid isPermaLink="false">fdc440b4b2cafd1f3d6e</guid>
-<description>2026-12-28T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
-</item>
-<item>
-<title>AI for Data Analysis Certificate Course (5-week program)</title>
-<link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
-<guid isPermaLink="false">6c7fa4d62f55f36e973b</guid>
-<description>2026-12-28T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
-</item>
-<item>
-<title>Razorback Women's Basketball vs. ULM</title>
-<link>https://calendars.uark.edu/event/razorback-womens-basketball-vs-ulm</link>
-<guid isPermaLink="false">5f8c98a7fa8af9d3a09d</guid>
-<description>2026-12-28T18:30:00-06:00 · (BWAR) Bud Walton Arena · Fayetteville</description>
-</item>
-<item>
-<title>Season Tickets</title>
-<link>https://calendars.uark.edu/event/season-tickets</link>
-<guid isPermaLink="false">0db0518c2bf6aff6f75e</guid>
-<description>2026-12-28T18:00:00-06:00 · Off Campus · Fayetteville</description>
-</item>
-<item>
-<title>Winter Holiday</title>
-<link>https://calendars.uark.edu/event/winter-holiday-6971</link>
-<guid isPermaLink="false">a9c131c9a0ecc052386b</guid>
-<description>2026-12-28T07:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
-</item>
-<item>
-<title>2027 Boots, Brews, and BBBQ</title>
-<link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
 <guid isPermaLink="false">2aee661ca5d1ea4d8c73</guid>
 <description>2026-12-29T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
 </item>
@@ -137,22 +101,10 @@
 <description>2026-12-29T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
 </item>
 <item>
-<title>Chuck Ramirez: Ordinary Wonders</title>
-<link>https://themomentary.org/calendar/chuck-ramirez-ordinary-wonders/</link>
-<guid isPermaLink="false">acd8d3cabacf2ed512ce</guid>
-<description>2026-12-29T10:00:00-06:00 · The Momentary · Bentonville</description>
-</item>
-<item>
 <title>Drop-in Tour | Momentary Architecture</title>
 <link>https://themomentary.org/calendar/drop-in-tour-momentary-architecture/</link>
 <guid isPermaLink="false">c241f2d8145ee7df6670</guid>
 <description>2026-12-29T13:00:00-06:00 · The Momentary · Bentonville</description>
-</item>
-<item>
-<title>Lucy Sparrow: The Beginning of Convenience</title>
-<link>https://themomentary.org/calendar/lucy-sparrow-the-beginning-of-convenience/</link>
-<guid isPermaLink="false">1efa2359d0349c9cc4a8</guid>
-<description>2026-12-29T00:00:00-06:00 · The Momentary · Bentonville</description>
 </item>
 <item>
 <title>Razorback Men's Basketball vs. UT Rio Grande Valley</title>
@@ -243,6 +195,54 @@
 <link>https://crystalbridges.org/events/noon-years-eve</link>
 <guid isPermaLink="false">e5e1c67e74591756ece5</guid>
 <description>2026-12-31T09:00:00-06:00 · Museum Wide · Bentonville</description>
+</item>
+<item>
+<title>Season Tickets</title>
+<link>https://calendars.uark.edu/event/season-tickets</link>
+<guid isPermaLink="false">1a1f8a48347eb3a1b4ba</guid>
+<description>2026-12-31T18:00:00-06:00 · Off Campus · Fayetteville</description>
+</item>
+<item>
+<title>Winter Holiday</title>
+<link>https://calendars.uark.edu/event/winter-holiday-7370</link>
+<guid isPermaLink="false">e47a31eb845ad871a9bc</guid>
+<description>2026-12-31T07:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+</item>
+<item>
+<title>2027 Boots, Brews, and BBBQ</title>
+<link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
+<guid isPermaLink="false">4dd6bc88200d9d44d778</guid>
+<description>2027-01-01T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
+</item>
+<item>
+<title>AI for Data Analysis Certificate Course (5-week program)</title>
+<link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
+<guid isPermaLink="false">3fa254bbc79e314ee791</guid>
+<description>2027-01-01T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+</item>
+<item>
+<title>Chuck Ramirez: Ordinary Wonders</title>
+<link>https://themomentary.org/calendar/chuck-ramirez-ordinary-wonders/</link>
+<guid isPermaLink="false">0ff2d9e92a4db361becc</guid>
+<description>2027-01-01T10:00:00-06:00 · The Momentary · Bentonville</description>
+</item>
+<item>
+<title>Frank Lloyd Wright Tours - Guided</title>
+<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-guided-2027</link>
+<guid isPermaLink="false">8681be4bc9d88af937c1</guid>
+<description>2027-01-01T10:00:00-06:00 · Frank Lloyd Wright House · Bentonville</description>
+</item>
+<item>
+<title>Frank Lloyd Wright Tours - Self-Guided</title>
+<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided-2027</link>
+<guid isPermaLink="false">eba7321939d0efafb5f6</guid>
+<description>2027-01-01T10:00:00-06:00 · Frank Lloyd Wright House · Bentonville</description>
+</item>
+<item>
+<title>Frank Lloyd Wright Tours - Self-Guided</title>
+<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided-2027-fridays</link>
+<guid isPermaLink="false">8b4a6afaf3eed60c93d5</guid>
+<description>2027-01-01T10:15:00-06:00 · Frank Lloyd Wright House · Bentonville</description>
 </item>
 </channel>
 </rss>

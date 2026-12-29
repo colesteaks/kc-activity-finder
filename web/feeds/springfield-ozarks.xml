@@ -12,24 +12,6 @@
 </item>
 <item>
 <title>Pajama Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520309</link>
-<guid isPermaLink="false">f5ce2a83fc2712f51d47</guid>
-<description>2026-12-28T18:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Read It Like It’s Hot</title>
-<link>https://thelibrary.libnet.info/event/17368108</link>
-<guid isPermaLink="false">acb46dc4a1de81a589e2</guid>
-<description>2026-12-28T19:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Conservation Families: Toddler Tales</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222545</link>
-<guid isPermaLink="false">f2539532d46c4e0db41f</guid>
-<description>2026-12-29T11:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
-</item>
-<item>
-<title>Pajama Storytime</title>
 <link>https://thelibrary.libnet.info/event/17520493</link>
 <guid isPermaLink="false">213e03bd59c1d8578659</guid>
 <description>2026-12-29T18:30:00-06:00 · Library Station · Springfield</description>
@@ -243,6 +225,24 @@
 <link>https://thelibrary.libnet.info/event/17524321</link>
 <guid isPermaLink="false">036ce787f92a3b784b3b</guid>
 <description>2027-01-05T16:00:00-06:00 · Willard Branch Library · Springfield</description>
+</item>
+<item>
+<title>Meet the Computer</title>
+<link>https://thelibrary.libnet.info/event/17482972</link>
+<guid isPermaLink="false">36dc360aba9e5939177b</guid>
+<description>2027-01-05T10:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Pajama Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520494</link>
+<guid isPermaLink="false">8981b9665a8b4e358d01</guid>
+<description>2027-01-05T18:30:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Preschool Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520276</link>
+<guid isPermaLink="false">3195ebc7cb9252fe24df</guid>
+<description>2027-01-05T10:30:00-06:00 · Library Center · Springfield</description>
 </item>
 </channel>
 </rss>
