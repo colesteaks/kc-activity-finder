@@ -5,36 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Dreaming of Dragons</title>
-<link>https://wichitalibrary.libnet.info/event/16700863</link>
-<guid isPermaLink="false">a20fd73994f6c2c23215</guid>
-<description>2026-12-29T13:30:00-06:00 · Rockwell Branch Library · Wichita</description>
-</item>
-<item>
-<title>Gingerbread Man</title>
-<link>https://wichitalibrary.libnet.info/event/16693618</link>
-<guid isPermaLink="false">85b144f9fa6860d0fb43</guid>
-<description>2026-12-29T10:30:00-06:00 · Alford Branch Library · Wichita</description>
-</item>
-<item>
-<title>Nex Playground</title>
-<link>https://wichitalibrary.libnet.info/event/16832567</link>
-<guid isPermaLink="false">219b5416800085cde7b5</guid>
-<description>2026-12-29T10:00:00-06:00 · Westlink Branch Library · Wichita</description>
-</item>
-<item>
-<title>Teen Art + Anime</title>
-<link>https://wichitalibrary.libnet.info/event/16520397</link>
-<guid isPermaLink="false">9292b06dd3c1d9e142f7</guid>
-<description>2026-12-29T17:00:00-06:00 · Evergreen Community Center &amp; Library · Wichita</description>
-</item>
-<item>
-<title>The Golden Hour Social ICT</title>
-<link>https://www.communityvoiceks.com/event/the-golden-hour-social-ict-14/</link>
-<guid isPermaLink="false">92d9db59fbadacf260a2</guid>
-<description>2026-12-29T18:00:00-06:00 · LOVE &amp; CO. · Wichita</description>
-</item>
-<item>
 <title>Crochet, Knitting, and Fiber Arts Group</title>
 <link>https://wichitalibrary.libnet.info/event/16593897</link>
 <guid isPermaLink="false">3caf8a7fa4a3805499a5</guid>
@@ -75,6 +45,12 @@
 <link>https://wichitalibrary.libnet.info/event/16500307</link>
 <guid isPermaLink="false">e93e414d5b9468850b9f</guid>
 <description>2026-12-31T13:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
+</item>
+<item>
+<title>The Bigger Picture : The First Friday</title>
+<link>https://www.communityvoiceks.com/event/the-bigger-picture-the-first-friday/</link>
+<guid isPermaLink="false">5c422478a5c47f8d43f0</guid>
+<description>2027-01-01T20:00:00-06:00 · Love and co · Wichita</description>
 </item>
 <item>
 <title>Herb Fairies</title>
@@ -233,6 +209,12 @@
 <description>2027-01-11T13:00:00-06:00 · Rockwell Branch Library · Wichita</description>
 </item>
 <item>
+<title>The Bodyguard</title>
+<link>https://www.communityvoiceks.com/event/the-bodyguard/2027-01-11/</link>
+<guid isPermaLink="false">2776d51b8c1b473b86d5</guid>
+<description>2027-01-11T19:30:00-06:00 · Century II Performing Arts &amp; Convention Center · Wichita</description>
+</item>
+<item>
 <title>Winter Wellness: Self-Care for Mental Well-Being</title>
 <link>https://wichitalibrary.libnet.info/event/17399104</link>
 <guid isPermaLink="false">65775de074f9aeead887</guid>
@@ -243,6 +225,24 @@
 <link>https://wichitalibrary.libnet.info/event/18180007</link>
 <guid isPermaLink="false">de660163c98bdc88ee8e</guid>
 <description>2027-01-12T10:40:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Family Storytime</title>
+<link>https://wichitalibrary.libnet.info/event/17539827</link>
+<guid isPermaLink="false">3fcea2e5eb9e9cbf3e18</guid>
+<description>2027-01-12T11:30:00-06:00 · Walters Branch Library · Wichita</description>
+</item>
+<item>
+<title>Finanical Literacy Series: Building Strong Credit</title>
+<link>https://wichitalibrary.libnet.info/event/17501012</link>
+<guid isPermaLink="false">6e21d91a6f76e3629d8a</guid>
+<description>2027-01-12T17:30:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Nursery Rhyme Time</title>
+<link>https://wichitalibrary.libnet.info/event/17515373</link>
+<guid isPermaLink="false">c97fa598f2e136156304</guid>
+<description>2027-01-12T10:30:00-06:00 · Rockwell Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>

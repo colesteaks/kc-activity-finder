@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Food Chain: Critter Feeding</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/221664</link>
-<guid isPermaLink="false">411486a949387a1e3708</guid>
-<description>2026-12-01T14:00:00-06:00 · Burr Oak Woods Conservation Nature Center · Blue Springs</description>
-</item>
-<item>
 <title>Walk and Read at Strang Park</title>
 <link>https://jocolibrary.bibliocommons.com/events/6a74b1c988e9bf280035f289</link>
 <guid isPermaLink="false">08fccff49c671307916d</guid>
@@ -19,230 +13,236 @@
 <item>
 <title>2026 Animal Crossing: New Horizon Aquarium Tour</title>
 <link>https://www.visitkc.com/events/2026-animal-crossing-new-horizon-aquarium-tour/</link>
-<guid isPermaLink="false">8db1384922b552e0770b</guid>
-<description>2026-12-29T00:00:00-06:00 · Sea Life Kansas City · Kansas City</description>
+<guid isPermaLink="false">a2a90c0c499bc494aba4</guid>
+<description>2026-12-30T00:00:00-06:00 · Sea Life Kansas City · Kansas City</description>
 </item>
 <item>
 <title>American Prospects and Landscape Photography, 1839 to Today</title>
 <link>https://www.visitkc.com/events/american-prospects-and-landscape-photography-1839-to-today/</link>
-<guid isPermaLink="false">25190892560151a43177</guid>
-<description>2026-12-29T00:00:00-06:00 · The Nelson-Atkins Museum of Art · Kansas City</description>
+<guid isPermaLink="false">17191b984fc28aeec34c</guid>
+<description>2026-12-30T00:00:00-06:00 · The Nelson-Atkins Museum of Art · Kansas City</description>
 </item>
 <item>
-<title>Annual BRW “Winter Wonderland” Holiday Display</title>
-<link>https://kcparks.org/event/annual-brw-winter-wonderland-holiday-display-6/</link>
-<guid isPermaLink="false">fc49f3062d5c4378c99a</guid>
-<description>2026-12-29T10:00:00-06:00 · Bruce R. Watkins Cultural Heritage Center · Kansas City</description>
+<title>Art Bar at Casual Animal</title>
+<link>https://www.visitkc.com/events/art-bar-at-casual-animal/</link>
+<guid isPermaLink="false">4b759ff535e0fc1424b5</guid>
+<description>2026-12-30T00:00:00-06:00 · Casual Animal Brewing Company · Kansas City</description>
 </item>
 <item>
 <title>Bar North Pole</title>
 <link>https://www.visitkc.com/events/bar-north-pole/</link>
-<guid isPermaLink="false">5159df092bfc830bc9f2</guid>
-<description>2026-12-29T00:00:00-06:00 · North Italia · Kansas City</description>
-</item>
-<item>
-<title>Beer Kitchen Music Bingo</title>
-<link>https://www.visitkc.com/events/beer-kitchen-music-bingo/</link>
-<guid isPermaLink="false">d30bed84aa255e3c4f3d</guid>
-<description>2026-12-29T00:00:00-06:00 · Beer Kitchen · Kansas City</description>
+<guid isPermaLink="false">06b656f8d7402a840bdd</guid>
+<description>2026-12-30T00:00:00-06:00 · North Italia · Kansas City</description>
 </item>
 <item>
 <title>Camp WinterView at The View Session 2</title>
 <link>https://www.visitkc.com/events/camp-winterview-at-the-view-session-2/</link>
-<guid isPermaLink="false">d17cb9ee4bbc380df4d3</guid>
-<description>2026-12-29T00:00:00-06:00 · City of Grandview, MO · Grandview</description>
-</item>
-<item>
-<title>Caring Hands Knitting Group</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=17570</link>
-<guid isPermaLink="false">08bfb2f48beb1f8a5d73</guid>
-<description>2026-12-29T00:00:00-06:00 · 4850 Rosewood DriveRoeland Park, KS 66205 · Shawnee</description>
+<guid isPermaLink="false">d7bae50aa5af13812082</guid>
+<description>2026-12-30T00:00:00-06:00 · City of Grandview, MO · Grandview</description>
 </item>
 <item>
 <title>Christmas in the Park</title>
 <link>https://www.visitkc.com/events/christmas-in-the-park/</link>
-<guid isPermaLink="false">eaf24f3ae646c137226d</guid>
-<description>2026-12-29T00:00:00-06:00 · Jackson County Parks + Rec · Kansas City</description>
+<guid isPermaLink="false">165b8ae89a2781dd6420</guid>
+<description>2026-12-30T00:00:00-06:00 · Jackson County Parks + Rec · Kansas City</description>
 </item>
 <item>
-<title>Colby Gile: Live Music Tuesdays at Sail Away Wine</title>
-<link>https://www.visitkc.com/events/colby-gile-live-music-tuesdays-at-sail-away-wine/</link>
-<guid isPermaLink="false">ce469df5be482da11385</guid>
-<description>2026-12-29T00:00:00-06:00 · Sail Away Wine · Kansas City</description>
+<title>Curator Gallery Spotlight</title>
+<link>https://www.communityvoiceks.com/event/curator-gallery-spotlight/</link>
+<guid isPermaLink="false">3cb91e1c1b6f1e96c768</guid>
+<description>2026-12-30T13:00:00-06:00 · Kemper Museum of Contemporary Art · Kansas City</description>
+</item>
+<item>
+<title>Explore the Westward Trails</title>
+<link>https://kcparent.com/event/explore-the-westward-trails/2026-12-30/</link>
+<guid isPermaLink="false">2bae4b1b46811d60da08</guid>
+<description>2026-12-30T00:00:00-06:00 · National Frontier Trails Museum · Independence</description>
+</item>
+<item>
+<title>Family Night: Lenexa Public Market</title>
+<link>https://kcparent.com/event/family-night-lenexa-public-market/2026-12-30/</link>
+<guid isPermaLink="false">1845bba7ed0e29859f94</guid>
+<description>2026-12-30T17:00:00-06:00 · Lenexa Public Market · Lenexa</description>
+</item>
+<item>
+<title>GloWild: Hidden Treasure</title>
+<link>https://kcparent.com/event/glowild-hidden-treasure/2026-12-30/</link>
+<guid isPermaLink="false">0a3b4896f8a6d9402a4f</guid>
+<description>2026-12-30T18:00:00-06:00 · Kansas City Zoo &amp; Aquarium · Kansas City</description>
 </item>
 <item>
 <title>Glow North: Illuminated Walk-Through Experience</title>
 <link>https://www.visitkc.com/events/glow-north-illuminated-walk-through-experience/</link>
-<guid isPermaLink="false">1ef166fe0e172a62bca4</guid>
-<description>2026-12-29T00:00:00-06:00 · Zona Rosa · Kansas City</description>
+<guid isPermaLink="false">5ec6e89d17681234cbe0</guid>
+<description>2026-12-30T00:00:00-06:00 · Zona Rosa · Kansas City</description>
 </item>
 <item>
-<title>Hand and Foot</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=16477</link>
-<guid isPermaLink="false">0961584b516cafaa673a</guid>
-<description>2026-12-29T00:00:00-06:00 · 9101 Nall AvenuePrairie Village, KS 66207 · Shawnee</description>
+<title>Gym for Me</title>
+<link>https://kcparent.com/event/gym-for-me-66/2026-12-30/</link>
+<guid isPermaLink="false">497650dabe535f8ab220</guid>
+<description>2026-12-30T09:00:00-06:00 · Lenexa Old Town Activity Center · Lenexa</description>
 </item>
 <item>
 <title>Holiday Reflections</title>
 <link>https://www.visitkc.com/events/holiday-reflections/</link>
-<guid isPermaLink="false">5dae5d4a02b4071c8a39</guid>
-<description>2026-12-29T00:00:00-06:00 · Union Station Kansas City · Kansas City</description>
+<guid isPermaLink="false">7e77a48093b465e5cb03</guid>
+<description>2026-12-30T00:00:00-06:00 · Union Station Kansas City · Kansas City</description>
 </item>
 <item>
 <title>Ice Skating at Crown Center</title>
 <link>https://www.visitkc.com/events/ice-skating-at-crown-center-2/</link>
-<guid isPermaLink="false">68c5edc26e7018461872</guid>
-<description>2026-12-29T00:00:00-06:00 · Crown Center · Kansas City</description>
+<guid isPermaLink="false">d42e1488dc11a0ea4628</guid>
+<description>2026-12-30T00:00:00-06:00 · Crown Center · Kansas City</description>
 </item>
 <item>
-<title>Kids and Family Craft Night</title>
-<link>https://martincitytelegraph.com/calendar/kids-and-family-craft-night-chaos-and-color-makerspace-14/</link>
-<guid isPermaLink="false">070b72ed9b3885ac9ee8</guid>
-<description>2026-12-29T16:00:00-06:00 · Chaos and Color Makerspace · Kansas City</description>
+<title>Indoor Nature Fun at George Owens Nature Park</title>
+<link>https://kcparent.com/event/indoor-nature-fun-at-george-owens-nature-park/2026-12-30/</link>
+<guid isPermaLink="false">29e350e114c2dce81e40</guid>
+<description>2026-12-30T00:00:00-06:00 · George Owens Nature Park · Independence</description>
+</item>
+<item>
+<title>Joe Falzone Live</title>
+<link>https://martincitytelegraph.com/calendar/joe-falzone-live-iron-horse-bar-grill-leawood/</link>
+<guid isPermaLink="false">ea6bf9614a9555f17312</guid>
+<description>2026-12-30T19:30:00-06:00 · Iron Horse Bar &amp; Grill Leawood · Leawood</description>
+</item>
+<item>
+<title>Jurassic Journey</title>
+<link>https://kcparent.com/event/jurassic-journey-2/2026-12-30/</link>
+<guid isPermaLink="false">ea11f306cecc79fc08b7</guid>
+<description>2026-12-30T00:00:00-06:00 · Science City at Union Station · Kansas City</description>
+</item>
+<item>
+<title>Kansas City Comets vs. St. Louis Ambush</title>
+<link>https://www.visitkc.com/events/kansas-city-comets-vs-st-louis-ambush/</link>
+<guid isPermaLink="false">215b9db4ecf0589fe92b</guid>
+<description>2026-12-30T00:00:00-06:00 · Cable Dahmer Arena · Independence</description>
+</item>
+<item>
+<title>Karaoke Night</title>
+<link>https://www.visitkc.com/events/karaoke-night/</link>
+<guid isPermaLink="false">88e35190a5d790419bc1</guid>
+<description>2026-12-30T00:00:00-06:00 · Iron Horse Bar &amp; Grill – Lee’s Summit · Lee's Summit</description>
+</item>
+<item>
+<title>Karaoke Night</title>
+<link>https://martincitytelegraph.com/calendar/karaoke-night-lews-grill-bar-27/</link>
+<guid isPermaLink="false">80d02581c8296ae85a11</guid>
+<description>2026-12-30T22:00:00-06:00 · Lew’s Grill + Bar · Kansas City</description>
+</item>
+<item>
+<title>Karaoke Night</title>
+<link>https://martincitytelegraph.com/calendar/karaoke-night-lews-grill-and-bar-9/</link>
+<guid isPermaLink="false">70e09de9cf2a89b7fc99</guid>
+<description>2026-12-30T22:00:00-06:00 · Lew’s Grill and Bar · Kansas City</description>
+</item>
+<item>
+<title>Knights of Lights: A European Christmas Light Festival and Marketplace</title>
+<link>https://martincitytelegraph.com/calendar/knights-of-lights-a-european-christmas-light-festival-and-marketplace-kansas-city-renaissance-festival-14/</link>
+<guid isPermaLink="false">875e45a3562e81d35943</guid>
+<description>2026-12-30T17:30:00-06:00 · Kansas City Renaissance Festival · Bonner Springs</description>
 </item>
 <item>
 <title>Light Up the Pitch at CPKC Stadium</title>
 <link>https://www.visitkc.com/events/light-up-the-pitch-at-cpkc-stadium/</link>
-<guid isPermaLink="false">274cb9b682abbf714ae8</guid>
-<description>2026-12-29T00:00:00-06:00 · Kansas City Current · Kansas City</description>
+<guid isPermaLink="false">e794d239c56b4bda473b</guid>
+<description>2026-12-30T00:00:00-06:00 · Kansas City Current · Kansas City</description>
 </item>
 <item>
-<title>Mah Jongg</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=16848</link>
-<guid isPermaLink="false">f959445cbbc9d4b6b954</guid>
-<description>2026-12-29T00:00:00-06:00 · 6518 Vista AvenueShawnee , KS 66218 · Shawnee</description>
+<title>Live Music Wednesdays</title>
+<link>https://www.visitkc.com/events/live-music-wednesdays/</link>
+<guid isPermaLink="false">ad12cf1af36c26e1fa5e</guid>
+<description>2026-12-30T00:00:00-06:00 · Iron Horse Bar &amp; Grill – Leawood · Leawood</description>
 </item>
 <item>
 <title>Mayor’s Christmas Tree Ornaments Through the Years</title>
 <link>https://www.visitkc.com/events/mayors-christmas-tree-ornaments-through-the-years/</link>
-<guid isPermaLink="false">c6afea974d0657560a6b</guid>
-<description>2026-12-29T00:00:00-06:00 · Crown Center · Kansas City</description>
+<guid isPermaLink="false">16287bfb27a571c5233c</guid>
+<description>2026-12-30T00:00:00-06:00 · Crown Center · Kansas City</description>
 </item>
 <item>
-<title>New Jazz Order</title>
-<link>https://www.visitkc.com/events/new-jazz-order/</link>
-<guid isPermaLink="false">082976bac93d636be254</guid>
-<description>2026-12-29T00:00:00-06:00 · Kansas City Jazz Orchestra · Kansas City</description>
+<title>Music &amp; Me at MY Play Cafe – Northland KC</title>
+<link>https://kcparent.com/event/music-me-at-my-play-cafe-northland-kc/2026-12-30/</link>
+<guid isPermaLink="false">7042896c53d3f4279ed0</guid>
+<description>2026-12-30T11:00:00-06:00 · MY Play Cafe – Northland · Kansas City</description>
 </item>
 <item>
-<title>Pickleball</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=17271</link>
-<guid isPermaLink="false">f734287275453ec33858</guid>
-<description>2026-12-29T00:00:00-06:00 · 11902 Lowell AveOverland Park, KS 66213 · Shawnee</description>
+<title>Music Bingo</title>
+<link>https://martincitytelegraph.com/calendar/music-bingo-kansas-city-bier-company-18/</link>
+<guid isPermaLink="false">1f887f8215b39c2e6a3d</guid>
+<description>2026-12-30T18:30:00-06:00 · Kansas City Bier Company · Kansas City</description>
 </item>
 <item>
-<title>Pickleball</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=19077</link>
-<guid isPermaLink="false">435123986764c7facad9</guid>
-<description>2026-12-29T00:00:00-06:00 · 8101 MartyOverland Park, KS 66204 · Shawnee</description>
+<title>Music Bingo, Trivia, and Karaoke at Frost</title>
+<link>https://www.visitkc.com/events/music-bingo-trivia-and-karaoke-at-frost/</link>
+<guid isPermaLink="false">f40402a9467f10f56f74</guid>
+<description>2026-12-30T00:00:00-06:00 · Frost Frozen Bar · Kansas City</description>
 </item>
 <item>
-<title>Pickleball</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=17377</link>
-<guid isPermaLink="false">7f055b3a8062608db53a</guid>
-<description>2026-12-29T00:00:00-06:00 · 551 New Century ParkwayNew Century , KS 66031 · Shawnee</description>
+<title>Native Arts in Miniature</title>
+<link>https://www.visitkc.com/events/native-arts-in-miniature-2/</link>
+<guid isPermaLink="false">0c9207138405018fe281</guid>
+<description>2026-12-30T00:00:00-06:00 · The National Museum of Toys and Miniatures · Kansas City</description>
 </item>
 <item>
-<title>Progressive Bridge</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=16207</link>
-<guid isPermaLink="false">4c54210c88a61c31b9d9</guid>
-<description>2026-12-29T00:00:00-06:00 · 11902 Lowell AveOverland Park, KS 66213 · Shawnee</description>
+<title>Open Gym</title>
+<link>https://kcparent.com/event/open-gym/2026-12-30/</link>
+<guid isPermaLink="false">2fbb5f50058f6bece3a3</guid>
+<description>2026-12-30T12:00:00-06:00 · 360 Gymnastics · Olathe</description>
+</item>
+<item>
+<title>Open Play</title>
+<link>https://kcparent.com/event/open-play/2026-12-30/</link>
+<guid isPermaLink="false">808e9442f651d647e326</guid>
+<description>2026-12-30T10:00:00-06:00 · Kaw Prairie Community Church · Lenexa</description>
+</item>
+<item>
+<title>Plaza Lights and Crestwood Urban Hike</title>
+<link>https://www.visitkc.com/events/plaza-lights-and-crestwood-urban-hike/</link>
+<guid isPermaLink="false">cea1a93be8fc84fd4bff</guid>
+<description>2026-12-30T00:00:00-06:00 · Urban Hikes Kansas City · Kansas City</description>
+</item>
+<item>
+<title>Preschool Age Play Times at Bump City</title>
+<link>https://www.visitkc.com/events/preschool-age-play-times-at-bump-city/</link>
+<guid isPermaLink="false">b4fa3917f94e191ba149</guid>
+<description>2026-12-30T00:00:00-06:00 · Bump City · Kansas City</description>
+</item>
+<item>
+<title>Preschool Playground</title>
+<link>https://kcparent.com/event/preschool-playground/2026-12-30/</link>
+<guid isPermaLink="false">da70fcba9472464bb412</guid>
+<description>2026-12-30T09:30:00-06:00 · Olathe Community Center · Olathe</description>
 </item>
 <item>
 <title>Sar-Ko Aglow</title>
 <link>https://www.visitkc.com/events/sar-ko-aglow/</link>
-<guid isPermaLink="false">77da6dd52c90710fb5f1</guid>
-<description>2026-12-29T00:00:00-06:00 · City of Lenexa, Kansas · Lenexa</description>
+<guid isPermaLink="false">9c8e51cf74dd5b33687f</guid>
+<description>2026-12-30T00:00:00-06:00 · City of Lenexa, Kansas · Lenexa</description>
 </item>
 <item>
 <title>Spectacle of Lights</title>
 <link>https://www.visitkc.com/events/spectacle-of-lights/</link>
-<guid isPermaLink="false">55b7b1ea45d905bd5557</guid>
-<description>2026-12-29T00:00:00-06:00 · Revive Church KC · Kansas City</description>
+<guid isPermaLink="false">14b21be2186a098d1a05</guid>
+<description>2026-12-30T00:00:00-06:00 · Revive Church KC · Kansas City</description>
 </item>
 <item>
-<title>TNT Trivia at Hammers</title>
-<link>https://www.visitkc.com/events/tnt-trivia-at-hammers/</link>
-<guid isPermaLink="false">afd63f43b74a745d4afd</guid>
-<description>2026-12-29T00:00:00-06:00 · Hammers Dueling Piano Bar · Kansas City</description>
+<title>Spines and Vines Book Club, Game Night, and TV Dinners!</title>
+<link>https://www.visitkc.com/events/game-night-and-tv-dinners/</link>
+<guid isPermaLink="false">ff0a0d127fca62d1b444</guid>
+<description>2026-12-30T00:00:00-06:00 · Belfry Collective – The Belfry, Gerard’s Pool Hall, Ground Control, Wolf Den · Kansas City</description>
 </item>
 <item>
-<title>The Berlin Wall. A World Divided.</title>
-<link>https://www.visitkc.com/events/the-berlin-wall-a-world-divided/</link>
-<guid isPermaLink="false">e589d1d76c77ffe1bdd9</guid>
-<description>2026-12-29T00:00:00-06:00 · Union Station Kansas City · Kansas City</description>
+<title>Story Hour</title>
+<link>https://kcparent.com/event/story-hour-2/2026-12-30/</link>
+<guid isPermaLink="false">2eafa68d1b476a9cd16e</guid>
+<description>2026-12-30T10:30:00-06:00 · The Rabbit hOle · North Kansas City</description>
 </item>
 <item>
-<title>The Blizzard of Oz + Water Glass Symphony</title>
-<link>https://martincitytelegraph.com/calendar/the-blizzard-of-oz-water-glass-symphony-the-martin-city-melodrama-vaudeville-co-5/</link>
-<guid isPermaLink="false">5aec4512b5d45c85a38d</guid>
-<description>2026-12-29T00:00:00-06:00 · The Martin City Melodrama &amp; Vaudeville Co. · Kansas City</description>
-</item>
-<item>
-<title>The Comedy Vault: Stand-Up Open Mic at Hammers</title>
-<link>https://www.visitkc.com/events/the-comedy-vault-stand-up-open-mic-at-hammers/</link>
-<guid isPermaLink="false">03d96970d5857adc6170</guid>
-<description>2026-12-29T00:00:00-06:00 · Hammers Dueling Piano Bar · Kansas City</description>
-</item>
-<item>
-<title>The Happiest Hour</title>
-<link>https://www.visitkc.com/events/the-happiest-hour/</link>
-<guid isPermaLink="false">61570511aea351bccacc</guid>
-<description>2026-12-29T00:00:00-06:00 · Boulevard Brewing Co. · Kansas City</description>
-</item>
-<item>
-<title>The Pigeon Gets a Big Time Holiday Extravaganza!</title>
-<link>https://www.visitkc.com/events/the-pigeon-gets-a-big-time-holiday-extravaganza/</link>
-<guid isPermaLink="false">d832e1bb3cc2e6ea7f0f</guid>
-<description>2026-12-29T00:00:00-06:00 · The Coterie Theatre · Kansas City</description>
-</item>
-<item>
-<title>The Unseen</title>
-<link>https://www.visitkc.com/events/the-unseen/</link>
-<guid isPermaLink="false">b3d20ebaaf99240d44cc</guid>
-<description>2026-12-29T00:00:00-06:00 · Nerman Museum of Contemporary Art · Overland Park</description>
-</item>
-<item>
-<title>Tinsel Town at Tom’s Town Distilling Co.</title>
-<link>https://www.visitkc.com/events/tinsel-town-at-toms-town-distilling-co/</link>
-<guid isPermaLink="false">d3795e6b94f4aaee140a</guid>
-<description>2026-12-29T00:00:00-06:00 · Tom’s Town Distilling Company · Kansas City</description>
-</item>
-<item>
-<title>Trans-Siberian Orchestra</title>
-<link>https://www.t-mobilecenter.com/events/detail/tso2026</link>
-<guid isPermaLink="false">9c5a2343179be971d472</guid>
-<description>2026-12-29T15:00:00-06:00 · T-Mobile Center · Kansas City</description>
-</item>
-<item>
-<title>Trivia Night</title>
-<link>https://martincitytelegraph.com/calendar/trivia-night-lews-grill-bar-27/</link>
-<guid isPermaLink="false">5fd959e3685c6e5b9cf1</guid>
-<description>2026-12-29T19:00:00-06:00 · Lew’s Grill + Bar · Kansas City</description>
-</item>
-<item>
-<title>Trivia Night with Big 5 Trivia</title>
-<link>https://martincitytelegraph.com/calendar/trivia-night-with-big-5-trivia-lews-grill-and-bar-9/</link>
-<guid isPermaLink="false">3cbd90c83513225d671e</guid>
-<description>2026-12-29T19:00:00-06:00 · Lew’s Grill and Bar · Kansas City</description>
-</item>
-<item>
-<title>Watercolor</title>
-<link>https://www.jcprd.com/Calendar.aspx?EID=17530</link>
-<guid isPermaLink="false">7406c0d790db5b44485f</guid>
-<description>2026-12-29T00:00:00-06:00 · 8101 MartyOverland Park, KS 66204 · Shawnee</description>
-</item>
-<item>
-<title>Werwulf 35mm</title>
-<link>https://www.visitkc.com/events/werwulf-35mm/</link>
-<guid isPermaLink="false">4b223ff79a0ec12d4976</guid>
-<description>2026-12-29T00:00:00-06:00 · Screenland Armour Theatre · North Kansas City</description>
-</item>
-<item>
-<title>Winter Wonderland Holiday Display</title>
-<link>https://martincitytelegraph.com/calendar/winter-wonderland-holiday-display-bruce-r-watkins-cultural-heritage-center-13/</link>
-<guid isPermaLink="false">3063edf91171c368750d</guid>
-<description>2026-12-29T10:00:00-06:00 · Bruce R. Watkins Cultural Heritage Center · Kansas City</description>
+<title>Supervised Play</title>
+<link>https://kcparent.com/event/supervised-play/2026-12-30/</link>
+<guid isPermaLink="false">952f0bd08103474423e0</guid>
+<description>2026-12-30T16:00:00-06:00 · MY Play Cafe-Northland KC · Kansas City</description>
 </item>
 </channel>
 </rss>

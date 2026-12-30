@@ -11,60 +11,6 @@
 <description>2026-12-22T08:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 <item>
-<title>Pajama Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520493</link>
-<guid isPermaLink="false">213e03bd59c1d8578659</guid>
-<description>2026-12-29T18:30:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Preschool Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520275</link>
-<guid isPermaLink="false">e60b07e068aabc31ef2b</guid>
-<description>2026-12-29T10:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520672</link>
-<guid isPermaLink="false">04260106d1caf78fc79d</guid>
-<description>2026-12-29T10:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520935</link>
-<guid isPermaLink="false">5835b7a9cc49cc941125</guid>
-<description>2026-12-29T10:30:00-06:00 · Willard Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520433</link>
-<guid isPermaLink="false">eeac5567fd92134854c4</guid>
-<description>2026-12-29T11:15:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Sewing Crafternoon: Fingerless Gloves</title>
-<link>https://thelibrary.libnet.info/event/17524025</link>
-<guid isPermaLink="false">ef8239b23aca98b09744</guid>
-<description>2026-12-29T14:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520250</link>
-<guid isPermaLink="false">bfa3bf4a2c9be6f5f53f</guid>
-<description>2026-12-29T09:30:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520360</link>
-<guid isPermaLink="false">14363d9eadf01ac6e9a4</guid>
-<description>2026-12-29T10:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Amphibians and Reptiles: Snakes of Missouri</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222547</link>
-<guid isPermaLink="false">a06f4bb34e72641e3ab9</guid>
-<description>2026-12-30T14:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
-</item>
-<item>
 <title>Racing to Read Storytime</title>
 <link>https://thelibrary.libnet.info/event/17520694</link>
 <guid isPermaLink="false">b42e85dcd27162028408</guid>
@@ -123,12 +69,6 @@
 <link>https://thelibrary.libnet.info/event/17524060</link>
 <guid isPermaLink="false">7d3bb4006d5112d68833</guid>
 <description>2026-12-31T11:15:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
-<title>Outdoor Skills: Fly-Tying Demonstration</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222549</link>
-<guid isPermaLink="false">75c22f7fc8b5d2c20ddb</guid>
-<description>2026-12-31T13:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 <item>
 <title>Hiking: First Day Hike at Henning Conservation Area</title>
@@ -243,6 +183,66 @@
 <link>https://thelibrary.libnet.info/event/17520276</link>
 <guid isPermaLink="false">3195ebc7cb9252fe24df</guid>
 <description>2027-01-05T10:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520673</link>
+<guid isPermaLink="false">ed5ddd815ac7eac628c2</guid>
+<description>2027-01-05T10:00:00-06:00 · Republic Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520936</link>
+<guid isPermaLink="false">2de8d9971adafea25c00</guid>
+<description>2027-01-05T10:30:00-06:00 · Willard Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520434</link>
+<guid isPermaLink="false">7762504b5d017492f431</guid>
+<description>2027-01-05T11:15:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Spooky Friends Book Club</title>
+<link>https://thelibrary.libnet.info/event/17368901</link>
+<guid isPermaLink="false">589fbf4b4039b6174716</guid>
+<description>2027-01-05T18:30:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520251</link>
+<guid isPermaLink="false">c367004cd7e1736852bc</guid>
+<description>2027-01-05T09:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520361</link>
+<guid isPermaLink="false">8e1092678ebcc5b85390</guid>
+<description>2027-01-05T10:00:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Classics on Screen: "Much Ado About Nothing"</title>
+<link>https://thelibrary.libnet.info/event/17504633</link>
+<guid isPermaLink="false">43afd93edfec611eaabd</guid>
+<description>2027-01-06T18:00:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>Maker Space Open Studio</title>
+<link>https://thelibrary.libnet.info/event/17506156</link>
+<guid isPermaLink="false">b36441cb354a23127357</guid>
+<description>2027-01-06T13:00:00-06:00 · Midtown Carnegie Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520695</link>
+<guid isPermaLink="false">c94ef1e66b55e9f49a0f</guid>
+<description>2027-01-06T10:00:00-06:00 · Republic Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520217</link>
+<guid isPermaLink="false">0c40381049715f197a9c</guid>
+<description>2027-01-06T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
 </item>
 </channel>
 </rss>

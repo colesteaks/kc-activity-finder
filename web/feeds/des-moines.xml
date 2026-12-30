@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Drake University Men's Basketball at Indiana State</title>
-<link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-indiana-state-8532</link>
-<guid isPermaLink="false">47475b5cce564c672902</guid>
-<description>2026-12-29T18:00:00-06:00 · Terre Haute, Ind. · Des Moines</description>
-</item>
-<item>
-<title>Winter Break (classes do not meet)</title>
-<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
-<guid isPermaLink="false">cf7208b7eb7bf62d95c1</guid>
-<description>2026-12-29T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
 <title>Drake University Women's Basketball at Bradley</title>
 <link>https://calendar.drake.edu/event/drake-university-womens-basketball-at-bradley-8242</link>
 <guid isPermaLink="false">291d6277dc2cd057eac6</guid>
@@ -243,6 +231,18 @@
 <link>https://desmoinesartcenter.org/event/homeschool-day-3/</link>
 <guid isPermaLink="false">622986b5d6b4534e0369</guid>
 <description>2027-01-21T10:30:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Spring Orientation Housing Available</title>
+<link>https://calendar.drake.edu/event/spring-orientation-housing-available</link>
+<guid isPermaLink="false">488b2a3bbe056d47d9fd</guid>
+<description>2027-01-21T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Third Thursday: Art Noir</title>
+<link>https://desmoinesartcenter.org/event/third-thursday-art-noir/</link>
+<guid isPermaLink="false">5c523b88e630a5ddb3c6</guid>
+<description>2027-01-21T16:00:00-06:00 · Des Moines Art Center · Des Moines</description>
 </item>
 </channel>
 </rss>
