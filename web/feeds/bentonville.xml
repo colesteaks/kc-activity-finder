@@ -24,8 +24,8 @@
 </item>
 <item>
 <title>Frank Lloyd Wright Tours - Self-Guided</title>
-<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided</link>
-<guid isPermaLink="false">e6010c1f181ffaded037</guid>
+<link>https://crystalbridges.org/events/frank-lloyd-wright-tours-self-guided-thursdays</link>
+<guid isPermaLink="false">080f4c72e509770ab710</guid>
 <description>2026-04-19T11:00:00-05:00 · Frank Lloyd Wright House · Bentonville</description>
 </item>
 <item>
@@ -91,30 +91,6 @@
 <item>
 <title>2027 Boots, Brews, and BBBQ</title>
 <link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
-<guid isPermaLink="false">0098df6dd3ae378c5930</guid>
-<description>2026-12-30T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
-</item>
-<item>
-<title>AI for Data Analysis Certificate Course (5-week program)</title>
-<link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
-<guid isPermaLink="false">57b932057892cbf76519</guid>
-<description>2026-12-30T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
-</item>
-<item>
-<title>Season Tickets</title>
-<link>https://calendars.uark.edu/event/season-tickets</link>
-<guid isPermaLink="false">39f82bd8165e800a9758</guid>
-<description>2026-12-30T18:00:00-06:00 · Off Campus · Fayetteville</description>
-</item>
-<item>
-<title>Winter Holiday</title>
-<link>https://calendars.uark.edu/event/winter-holiday-7715</link>
-<guid isPermaLink="false">71d60ad5942f6e3d52c1</guid>
-<description>2026-12-30T07:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
-</item>
-<item>
-<title>2027 Boots, Brews, and BBBQ</title>
-<link>https://calendars.uark.edu/event/2027-boots-brews-and-bbbq</link>
 <guid isPermaLink="false">733476c565e67dc7b396</guid>
 <description>2026-12-31T12:00:00-06:00 · Pauline Whitaker Animal Science Center · Fayetteville</description>
 </item>
@@ -123,18 +99,6 @@
 <link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
 <guid isPermaLink="false">f79b00942f8e5ef0d82c</guid>
 <description>2026-12-31T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
-</item>
-<item>
-<title>Chuck Ramirez: Ordinary Wonders</title>
-<link>https://themomentary.org/calendar/chuck-ramirez-ordinary-wonders/</link>
-<guid isPermaLink="false">d077614c1526aa5e9a57</guid>
-<description>2026-12-31T10:00:00-06:00 · The Momentary · Bentonville</description>
-</item>
-<item>
-<title>Lucy Sparrow: The Beginning of Convenience</title>
-<link>https://themomentary.org/calendar/lucy-sparrow-the-beginning-of-convenience/</link>
-<guid isPermaLink="false">fbf7ae27da84f695a390</guid>
-<description>2026-12-31T00:00:00-06:00 · The Momentary · Bentonville</description>
 </item>
 <item>
 <title>New Year's Eve 2026</title>
@@ -243,6 +207,42 @@
 <link>https://themomentary.org/calendar/lucy-sparrow-the-beginning-of-convenience/</link>
 <guid isPermaLink="false">40e9df5d73b8e7a3c924</guid>
 <description>2027-01-02T00:00:00-06:00 · The Momentary · Bentonville</description>
+</item>
+<item>
+<title>Razorback Men's Basketball vs. Missouri</title>
+<link>https://calendars.uark.edu/event/razorback-mens-basketball-vs-missouri-6750</link>
+<guid isPermaLink="false">e7a670bddc3c21557bda</guid>
+<description>2027-01-02T15:00:00-06:00 · (BWAR) Bud Walton Arena · Fayetteville</description>
+</item>
+<item>
+<title>Season Tickets</title>
+<link>https://calendars.uark.edu/event/season-tickets</link>
+<guid isPermaLink="false">ad33df2edb978265329e</guid>
+<description>2027-01-02T18:00:00-06:00 · Off Campus · Fayetteville</description>
+</item>
+<item>
+<title>AI for Data Analysis Certificate Course (5-week program)</title>
+<link>https://calendars.uark.edu/event/ai-for-data-analysis-certificate-course-5-week-program</link>
+<guid isPermaLink="false">b63d321cee5e2f1f8219</guid>
+<description>2027-01-03T00:00:00-06:00 · University of Arkansas Events Calendar · Fayetteville</description>
+</item>
+<item>
+<title>Chuck Ramirez: Ordinary Wonders</title>
+<link>https://themomentary.org/calendar/chuck-ramirez-ordinary-wonders/</link>
+<guid isPermaLink="false">050d1a138d461f15bb29</guid>
+<description>2027-01-03T10:00:00-06:00 · The Momentary · Bentonville</description>
+</item>
+<item>
+<title>Lucy Sparrow: The Beginning of Convenience</title>
+<link>https://themomentary.org/calendar/lucy-sparrow-the-beginning-of-convenience/</link>
+<guid isPermaLink="false">9734d10b61ea4c8c6152</guid>
+<description>2027-01-03T00:00:00-06:00 · The Momentary · Bentonville</description>
+</item>
+<item>
+<title>Razorback Women's Basketball vs. Florida</title>
+<link>https://calendars.uark.edu/event/razorback-womens-basketball-vs-florida</link>
+<guid isPermaLink="false">3d7b2b69debc7d96abe7</guid>
+<description>2027-01-03T13:00:00-06:00 · (BWAR) Bud Walton Arena · Fayetteville</description>
 </item>
 </channel>
 </rss>

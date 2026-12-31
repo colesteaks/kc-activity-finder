@@ -11,54 +11,6 @@
 <description>2026-12-22T08:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 <item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520694</link>
-<guid isPermaLink="false">b42e85dcd27162028408</guid>
-<description>2026-12-30T10:00:00-06:00 · Republic Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520216</link>
-<guid isPermaLink="false">749f85b938667793838c</guid>
-<description>2026-12-30T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520195</link>
-<guid isPermaLink="false">10f27b1123913e3ce639</guid>
-<description>2026-12-30T10:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
-</item>
-<item>
-<title>Racing to Read Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520842</link>
-<guid isPermaLink="false">1238c40064b83e017504</guid>
-<description>2026-12-30T11:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>The Hunger Games Training Center</title>
-<link>https://thelibrary.libnet.info/event/17518403</link>
-<guid isPermaLink="false">68c9f17c395a70f7a983</guid>
-<description>2026-12-30T14:00:00-06:00 · Library Center · Springfield</description>
-</item>
-<item>
-<title>Tiny Tots Storytime</title>
-<link>https://thelibrary.libnet.info/event/17520816</link>
-<guid isPermaLink="false">487b8a0ad226194f5714</guid>
-<description>2026-12-30T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
-</item>
-<item>
-<title>Wildlife: Nature Escape Room</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222761</link>
-<guid isPermaLink="false">77388aa4135577107ca7</guid>
-<description>2026-12-30T09:30:00-06:00 · Shoal Creek Conservation Education Center · Joplin</description>
-</item>
-<item>
-<title>Winter Crafternoon</title>
-<link>https://thelibrary.libnet.info/event/17524053</link>
-<guid isPermaLink="false">a77eb97ae554e51a2add</guid>
-<description>2026-12-30T14:00:00-06:00 · Library Station · Springfield</description>
-</item>
-<item>
 <title>Libraries Closing Early</title>
 <link>https://thelibrary.libnet.info/event/14775127</link>
 <guid isPermaLink="false">84dc2da0005f74aaa46b</guid>
@@ -69,6 +21,12 @@
 <link>https://thelibrary.libnet.info/event/17524060</link>
 <guid isPermaLink="false">7d3bb4006d5112d68833</guid>
 <description>2026-12-31T11:15:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Outdoor Skills: Fly-Tying Demonstration</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222549</link>
+<guid isPermaLink="false">75c22f7fc8b5d2c20ddb</guid>
+<description>2026-12-31T13:00:00-06:00 · Springfield Conservation Nature Center · Springfield</description>
 </item>
 <item>
 <title>Hiking: First Day Hike at Henning Conservation Area</title>
@@ -243,6 +201,48 @@
 <link>https://thelibrary.libnet.info/event/17520217</link>
 <guid isPermaLink="false">0c40381049715f197a9c</guid>
 <description>2027-01-06T10:30:00-06:00 · Fair Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520196</link>
+<guid isPermaLink="false">8d0131a6ae8b64245368</guid>
+<description>2027-01-06T10:30:00-06:00 · Ash Grove Branch Library · Springfield</description>
+</item>
+<item>
+<title>Racing to Read Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520843</link>
+<guid isPermaLink="false">cc696368988d82a5ac87</guid>
+<description>2027-01-06T11:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>Tiny Tots Storytime</title>
+<link>https://thelibrary.libnet.info/event/17520817</link>
+<guid isPermaLink="false">b917f240767b13ea32ad</guid>
+<description>2027-01-06T10:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>Voice Your Writing</title>
+<link>https://thelibrary.libnet.info/event/17515966</link>
+<guid isPermaLink="false">18f657ab3fb206cf26c1</guid>
+<description>2027-01-06T18:00:00-06:00 · Schweitzer Brentwood Branch Library · Springfield</description>
+</item>
+<item>
+<title>Wacky Wednesday Playday</title>
+<link>https://thelibrary.libnet.info/event/17523643</link>
+<guid isPermaLink="false">bb51e434e0b2e49ab4e1</guid>
+<description>2027-01-06T09:30:00-06:00 · Library Center · Springfield</description>
+</item>
+<item>
+<title>ACOTAR 7 Book Release Party</title>
+<link>https://thelibrary.libnet.info/event/17505642</link>
+<guid isPermaLink="false">fa4aae7aab79ad0ba8c9</guid>
+<description>2027-01-07T18:30:00-06:00 · Library Station · Springfield</description>
+</item>
+<item>
+<title>Decoupage and Paper Mâché</title>
+<link>https://thelibrary.libnet.info/event/17518448</link>
+<guid isPermaLink="false">83e9f6b37e083b3143d6</guid>
+<description>2027-01-07T18:00:00-06:00 · Library Center · Springfield</description>
 </item>
 </channel>
 </rss>

@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Crochet, Knitting, and Fiber Arts Group</title>
-<link>https://wichitalibrary.libnet.info/event/16593897</link>
-<guid isPermaLink="false">3caf8a7fa4a3805499a5</guid>
-<description>2026-12-30T10:00:00-06:00 · Alford Branch Library · Wichita</description>
-</item>
-<item>
-<title>Indoor Snow Day</title>
-<link>https://wichitalibrary.libnet.info/event/16699209</link>
-<guid isPermaLink="false">90b91688adca172470e6</guid>
-<description>2026-12-30T14:30:00-06:00 · Westlink Branch Library · Wichita</description>
-</item>
-<item>
 <title>Next Stop Comedy at Artichoke Sandwichbar East! – Wichita, KS</title>
 <link>https://www.communityvoiceks.com/event/next-stop-comedy-at-artichoke-sandwichbar-east-wichita-ks-3/</link>
 <guid isPermaLink="false">263d9e2e8fe92503ad9a</guid>
@@ -243,6 +231,18 @@
 <link>https://wichitalibrary.libnet.info/event/17515373</link>
 <guid isPermaLink="false">c97fa598f2e136156304</guid>
 <description>2027-01-12T10:30:00-06:00 · Rockwell Branch Library · Wichita</description>
+</item>
+<item>
+<title>Nursery Rhyme Time</title>
+<link>https://wichitalibrary.libnet.info/event/17531915</link>
+<guid isPermaLink="false">47616944472e9a833e27</guid>
+<description>2027-01-12T10:30:00-06:00 · Westlink Branch Library · Wichita</description>
+</item>
+<item>
+<title>Protect Yourself Online</title>
+<link>https://wichitalibrary.libnet.info/event/17364635</link>
+<guid isPermaLink="false">3c9ac1c1587235924502</guid>
+<description>2027-01-12T13:00:00-06:00 · Advanced Learning Library · Wichita</description>
 </item>
 </channel>
 </rss>
