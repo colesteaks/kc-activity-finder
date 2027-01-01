@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Prescribed Burning: Field Portion</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223431</link>
-<guid isPermaLink="false">b3cf5bcb28d2724d064f</guid>
-<description>2027-01-02T13:00:00-06:00 · Dan Sheeley Property · Kansas City</description>
-</item>
-<item>
-<title>Learn to Fish: Fly Tying For Everyone Virtual Review Session</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222855</link>
-<guid isPermaLink="false">5aac91a517613c6b9c63</guid>
-<description>2027-01-04T18:00:00-06:00 · Online only · Kansas City</description>
-</item>
-<item>
 <title>Handgun: Intro to Handgun</title>
 <link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223304</link>
 <guid isPermaLink="false">1dba54a2d02ffa95d1d8</guid>
@@ -147,6 +135,42 @@
 <link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3824</link>
 <guid isPermaLink="false">2296ac5bc1c946e94673</guid>
 <description>2027-01-11T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
+</item>
+<item>
+<title>Birds: Creature Feature: Owls</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223429</link>
+<guid isPermaLink="false">88c1f2af0227f58edf65</guid>
+<description>2027-01-12T18:00:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Firearms: Optics, Selection and Care: Firearms Cleaning and Care</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223475</link>
+<guid isPermaLink="false">eb08620d4b03a3972a63</guid>
+<description>2027-01-12T18:00:00-06:00 · Jay Henges Shooting Range · Kansas City</description>
+</item>
+<item>
+<title>Hiking: Guided Nature Hike</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223485</link>
+<guid isPermaLink="false">2e00c5b4fef2f83d8533</guid>
+<description>2027-01-12T10:00:00-06:00 · Jay Henges Shooting Range · Kansas City</description>
+</item>
+<item>
+<title>Mammals: Wildlife I.D. (virtual)</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/223344</link>
+<guid isPermaLink="false">1bfc7071093fc3befacb</guid>
+<description>2027-01-12T17:30:00-06:00 · Online only · Kansas City</description>
+</item>
+<item>
+<title>Community Forestry: Tree Pruning Workshop</title>
+<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222757</link>
+<guid isPermaLink="false">05c3410e72d020beea49</guid>
+<description>2027-01-13T09:00:00-06:00 · August G. Beckemeier Conservation Area · Kansas City</description>
+</item>
+<item>
+<title>Family Fun Night - Movie Trivia</title>
+<link>https://www.warrensburg-mo.com/Calendar.aspx?EID=3825</link>
+<guid isPermaLink="false">02b3a8cc9f37bad128ba</guid>
+<description>2027-01-15T00:00:00-06:00 · Warrensburg, MO 64093 · Warrensburg</description>
 </item>
 </channel>
 </rss>

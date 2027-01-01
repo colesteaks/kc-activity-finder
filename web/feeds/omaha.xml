@@ -7,18 +7,6 @@
 <item>
 <title>2027 Spring UNO Art Gallery</title>
 <link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">0fa603ccc74f2d018cb8</guid>
-<description>2026-12-31T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
-</item>
-<item>
-<title>Omaha Men's Basketball vs Park (AZ.)</title>
-<link>https://events.unomaha.edu/event/omaha-mens-basketball-vs-park-az</link>
-<guid isPermaLink="false">58ac206d770157f069b5</guid>
-<description>2026-12-31T13:00:00-06:00 · Omaha, Neb., Baxter Arena · Omaha</description>
-</item>
-<item>
-<title>2027 Spring UNO Art Gallery</title>
-<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
 <guid isPermaLink="false">8de53a3ecc0d111ec7ba</guid>
 <description>2027-01-01T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
 </item>
@@ -155,12 +143,6 @@
 <description>2027-01-06T00:00:00-06:00 · Health &amp; Kinesiology · Omaha</description>
 </item>
 <item>
-<title>Hora de Cuentos Bilingüe</title>
-<link>https://omaha.bibliocommons.com/events/6acaf3c596ec3a003ad9c595</link>
-<guid isPermaLink="false">5645117950432943b47d</guid>
-<description>2027-01-06T18:00:00-06:00 · South Omaha Library · Omaha</description>
-</item>
-<item>
 <title>Library Stitchcraft</title>
 <link>https://events.unomaha.edu/event/library_stitchcraft_club</link>
 <guid isPermaLink="false">8921c950ee528e7b8551</guid>
@@ -243,6 +225,24 @@
 <link>https://events.unomaha.edu/event/durango-days-part-two-omaha-hockey-vs-arizona-state</link>
 <guid isPermaLink="false">70eb3330cc2842907036</guid>
 <description>2027-01-08T19:00:00-06:00 · Baxter Arena · Omaha</description>
+</item>
+<item>
+<title>Faculty and Staff Winter Wellness Challenge: January 2 - 16</title>
+<link>https://events.unomaha.edu/event/faculty-and-staff-winter-wellness-challenge-january-2nd-16th</link>
+<guid isPermaLink="false">17662620273c20f3db09</guid>
+<description>2027-01-08T00:00:00-06:00 · Health &amp; Kinesiology · Omaha</description>
+</item>
+<item>
+<title>Omaha Hockey vs Arizona State - Girls Night Out</title>
+<link>https://events.unomaha.edu/event/omaha-hockey-vs-arizona-state-girls-night-out</link>
+<guid isPermaLink="false">8d70a97212ac30f86c3a</guid>
+<description>2027-01-08T19:00:00-06:00 · Omaha, Neb., Kemp Ice at Baxter Arena · Omaha</description>
+</item>
+<item>
+<title>UNO Public Planetarium Show - Cosmic Colors</title>
+<link>https://events.unomaha.edu/event/uno-public-planetarium-show-cosmic-colors-1134</link>
+<guid isPermaLink="false">9bf9e56c3c4d6f6f3bef</guid>
+<description>2027-01-08T18:30:00-06:00 · Durham Science Center · Omaha</description>
 </item>
 </channel>
 </rss>

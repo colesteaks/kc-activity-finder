@@ -5,18 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Museum Highlights Tour</title>
-<link>https://desmoinesartcenter.org/event/museum-highlights-tour/</link>
-<guid isPermaLink="false">46cf4a6f64c2d8c07eb9</guid>
-<description>2026-12-31T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
-</item>
-<item>
-<title>Winter Break (classes do not meet)</title>
-<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
-<guid isPermaLink="false">5d052520ee294e8f010b</guid>
-<description>2026-12-31T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
 <title>Drake University Men's Basketball at Murray State</title>
 <link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-murray-state-9089</link>
 <guid isPermaLink="false">bd4f60a4ade520e51093</guid>
@@ -243,6 +231,18 @@
 <link>https://calendar.drake.edu/event/drake-university-womens-basketball-vs-indiana-state-1232</link>
 <guid isPermaLink="false">811c7cd707c70814df03</guid>
 <description>2027-01-22T18:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
+</item>
+<item>
+<title>J-term ends</title>
+<link>https://calendar.drake.edu/event/j-term_ends</link>
+<guid isPermaLink="false">4359c7512427fc453685</guid>
+<description>2027-01-22T00:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>J-Term Housing Closes (Jewett Hall)</title>
+<link>https://calendar.drake.edu/event/j-term-housing-closes-jewett-hall</link>
+<guid isPermaLink="false">69f5236be0c643673dc6</guid>
+<description>2027-01-23T16:00:00-06:00 · Drake University · Des Moines</description>
 </item>
 </channel>
 </rss>

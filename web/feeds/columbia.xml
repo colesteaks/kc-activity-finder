@@ -5,88 +5,10 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Nature Art: Call for Nature's Art Exhibition</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222320</link>
-<guid isPermaLink="false">b8409510e0611cfcb079</guid>
-<description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
-</item>
-<item>
-<title>Sensory Exploration: Tales on the Trail</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222191</link>
-<guid isPermaLink="false">308bc646e3867dd98b98</guid>
-<description>2026-12-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
-</item>
-<item>
 <title>Visual Studies Faculty Showcase</title>
 <link>https://calendar.missouri.edu/visual-studies/event/21597-visual-studies-faculty-showcase</link>
 <guid isPermaLink="false">44fb3826412a356ce92c</guid>
 <description>2026-12-07T08:30:00-06:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Football - Missouri at Baylor</title>
-<link>https://calendar.missouri.edu/athletics/event/21783-football-missouri-at-baylor</link>
-<guid isPermaLink="false">adccf387c2a6ea31ff42</guid>
-<description>2026-12-31T18:30:00-06:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Latin Night CoMo: Black &amp; White New Year’s Eve Celebration</title>
-<link>https://www.visitcolumbiamo.com/event/latin-night-como-black-white-new-years-eve-celebration</link>
-<guid isPermaLink="false">06e843b68b115b4fb616</guid>
-<description>2026-12-31T21:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>Mizzou Women’s Basketball vs. Mississippi State</title>
-<link>https://www.visitcolumbiamo.com/event/mizzou-womens-basketball-vs-mississippi-state</link>
-<guid isPermaLink="false">059e26b1af336deaed8c</guid>
-<description>2026-12-31T15:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>New Year’s Eve Drag Show at Hexagon Alley</title>
-<link>https://www.visitcolumbiamo.com/event/new-years-eve-drag-show-at-hexagon-alley</link>
-<guid isPermaLink="false">36f940ad2997e214f375</guid>
-<description>2026-12-31T20:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>New Year’s Eve on The Blufftop</title>
-<link>https://www.visitcolumbiamo.com/event/new-years-eve-on-the-blufftop</link>
-<guid isPermaLink="false">049942f2e7380a8ab49e</guid>
-<description>2026-12-31T17:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>New Year’s Feast at Endwell Taverna</title>
-<link>https://www.visitcolumbiamo.com/event/new-years-feast-at-endwell-taverna</link>
-<guid isPermaLink="false">468f683419fbd7dde6d1</guid>
-<description>2026-12-31T16:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>Special Event: Holiday Happenings: Gifts of Conservation</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222184</link>
-<guid isPermaLink="false">1e4ce12dba8c88e6aed1</guid>
-<description>2026-12-31T10:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
-</item>
-<item>
-<title>The Eagles Club New Year’s Eve Party</title>
-<link>https://www.visitcolumbiamo.com/event/the-eagles-club-new-years-eve-party</link>
-<guid isPermaLink="false">fc8487c90b28d82f850d</guid>
-<description>2026-12-31T18:30:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>The Hooten Hallers New Year’s Eve Show</title>
-<link>https://www.visitcolumbiamo.com/event/the-hooten-hallers-new-years-eve-show</link>
-<guid isPermaLink="false">f356058beaf68bd9b7c7</guid>
-<description>2026-12-31T21:00:00-06:00 · Columbia Convention &amp; Visitors Bureau · Columbia</description>
-</item>
-<item>
-<title>Women’s Basketball - Missouri vs. Mississippi State</title>
-<link>https://calendar.missouri.edu/athletics/event/20031-womens-basketball-missouri-vs-mississippi-state</link>
-<guid isPermaLink="false">49dedf4521acb2925d9f</guid>
-<description>2026-12-31T15:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
-</item>
-<item>
-<title>Nature Art: Exhibit: Greg Renner's Historic Decoy Collection</title>
-<link>https://mdc-event-web.s3licensing.com/Event/EventDetails/222321</link>
-<guid isPermaLink="false">fab9c424a7153d506b90</guid>
-<description>2027-01-01T08:00:00-06:00 · Runge Conservation Nature Center · Jefferson City</description>
 </item>
 <item>
 <title>Sensory Exploration: Tales on the Trail</title>
@@ -243,6 +165,84 @@
 <link>https://calendar.missouri.edu/academic-calendar/event/21978-cooperative-cross-enrollment-agreement-with</link>
 <guid isPermaLink="false">d71ad873688a28e33200</guid>
 <description>2027-01-06T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17960485</link>
+<guid isPermaLink="false">6f5b00c162a831b9b0cc</guid>
+<description>2027-01-06T11:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17960486</link>
+<guid isPermaLink="false">3533b08c8c4da1e6759a</guid>
+<description>2027-01-06T12:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Family Story Time</title>
+<link>https://events.dbrl.org/event/17924275</link>
+<guid isPermaLink="false">32d7874be8b5f9177c9d</guid>
+<description>2027-01-06T09:30:00-06:00 · Southern Boone County Public Library · Columbia</description>
+</item>
+<item>
+<title>Habits Workshop</title>
+<link>https://events.dbrl.org/event/17843958</link>
+<guid isPermaLink="false">1d918b10b2eff1630150</guid>
+<description>2027-01-06T11:00:00-06:00 · Callaway County Public Library · Columbia</description>
+</item>
+<item>
+<title>Health Insurance Marketplace &amp; Medicaid</title>
+<link>https://events.dbrl.org/event/17410805</link>
+<guid isPermaLink="false">6de852565cd0ee787a9a</guid>
+<description>2027-01-06T14:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>Is Your Child on Track?</title>
+<link>https://events.dbrl.org/event/17932167</link>
+<guid isPermaLink="false">97cee34c0450b3b80082</guid>
+<description>2027-01-06T10:00:00-06:00 · Columbia Public Library · Columbia</description>
+</item>
+<item>
+<title>MMACU registration begins, Summer 2027</title>
+<link>https://calendar.missouri.edu/academic-calendar/event/21920-mmacu-registration-begins-summer-2027</link>
+<guid isPermaLink="false">aa9303369193500c6dcb</guid>
+<description>2027-01-06T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>New and readmitted graduate students registration begins, Summer 2027</title>
+<link>https://calendar.missouri.edu/academic-calendar/event/21916-new-and-readmitted-graduate-students-registration</link>
+<guid isPermaLink="false">4cccc2c970430bc0f758</guid>
+<description>2027-01-06T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Research Connect: Drop-in office hours with Undergrad Research</title>
+<link>https://engage.missouri.edu/UndergraduateResearch/rsvp?id=454484</link>
+<guid isPermaLink="false">42aff0525469f7ac4d47</guid>
+<description>2027-01-06T12:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Visiting students and dual high school students registration begins, Summer 2027</title>
+<link>https://calendar.missouri.edu/academic-calendar/event/21896-visiting-students-and-dual-high-school-students</link>
+<guid isPermaLink="false">40261b913a3155c107f1</guid>
+<description>2027-01-06T00:00:00-06:00 · University of Missouri Events Calendar · Columbia</description>
+</item>
+<item>
+<title>Wednesday Workshop for Teens</title>
+<link>https://events.dbrl.org/event/17929070</link>
+<guid isPermaLink="false">7a1ab0992a8735411f19</guid>
+<description>2027-01-06T14:00:00-06:00 · Southern Boone County Public Library · Columbia</description>
+</item>
+<item>
+<title>Bookmobile Stop at Auxvasse</title>
+<link>https://events.dbrl.org/event/17520349</link>
+<guid isPermaLink="false">b9ef52c063e44a75fea4</guid>
+<description>2027-01-07T13:30:00-06:00 · Security Bank parking lot · Columbia</description>
+</item>
+<item>
+<title>DIY Digital Archiving Lab</title>
+<link>https://events.dbrl.org/event/17960487</link>
+<guid isPermaLink="false">c9dce21ecee1583184a7</guid>
+<description>2027-01-07T17:00:00-06:00 · Columbia Public Library · Columbia</description>
 </item>
 </channel>
 </rss>
