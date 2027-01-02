@@ -5,24 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>Drake University Men's Basketball at Murray State</title>
-<link>https://calendar.drake.edu/event/drake-university-mens-basketball-at-murray-state-9089</link>
-<guid isPermaLink="false">bd4f60a4ade520e51093</guid>
-<description>2027-01-01T15:00:00-06:00 · Murray, Ky. · Des Moines</description>
-</item>
-<item>
-<title>Meal Plan Change Period Begins (Spring)</title>
-<link>https://calendar.drake.edu/event/meal-plan-change-period-begins-spring</link>
-<guid isPermaLink="false">efbd96ceee1161a47801</guid>
-<description>2027-01-01T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
-<title>Winter Break (classes do not meet)</title>
-<link>https://calendar.drake.edu/event/winter-break-classes-do-not-meet</link>
-<guid isPermaLink="false">446d991a251db391b0ce</guid>
-<description>2027-01-01T00:00:00-06:00 · Drake University · Des Moines</description>
-</item>
-<item>
 <title>“Let Us Gather in a Flourishing Way” Exhibition Tour</title>
 <link>https://desmoinesartcenter.org/event/let-us-gather-in-a-flourishing-way-exhibition-tour-2/</link>
 <guid isPermaLink="false">31c2da4ba694eea266bb</guid>
@@ -243,6 +225,24 @@
 <link>https://calendar.drake.edu/event/j-term-housing-closes-jewett-hall</link>
 <guid isPermaLink="false">69f5236be0c643673dc6</guid>
 <description>2027-01-23T16:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>Residence Halls Reopen for Spring Semester</title>
+<link>https://calendar.drake.edu/event/residence-halls-reopen-for-spring-semester</link>
+<guid isPermaLink="false">b5062ca0a1962b3a6cdd</guid>
+<description>2027-01-23T12:00:00-06:00 · Drake University · Des Moines</description>
+</item>
+<item>
+<title>“Let Us Gather in a Flourishing Way” Exhibition Tour</title>
+<link>https://desmoinesartcenter.org/event/let-us-gather-in-a-flourishing-way-exhibition-tour/</link>
+<guid isPermaLink="false">7d68c16f32a6890bad4d</guid>
+<description>2027-01-23T13:00:00-06:00 · Des Moines Art Center · Des Moines</description>
+</item>
+<item>
+<title>Drake University Men's Basketball vs Murray State - Des Moines Hometown Team Weekend</title>
+<link>https://calendar.drake.edu/event/drake-university-mens-basketball-vs-murray-state-7588</link>
+<guid isPermaLink="false">fa5fb2490d77e6d48498</guid>
+<description>2027-01-24T12:00:00-06:00 · Des Moines, Iowa, Knapp Center · Des Moines</description>
 </item>
 </channel>
 </rss>

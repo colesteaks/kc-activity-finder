@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>2027 Spring UNO Art Gallery</title>
-<link>https://events.unomaha.edu/event/2027-spring-uno-art-gallery</link>
-<guid isPermaLink="false">8de53a3ecc0d111ec7ba</guid>
-<description>2027-01-01T00:00:00-06:00 · UNO Art Gallery in the Weber Fine Arts Building · Omaha</description>
-</item>
-<item>
 <title>Faculty and Staff Winter Wellness Challenge: January 2 - 16</title>
 <link>https://events.unomaha.edu/event/faculty-and-staff-winter-wellness-challenge-january-2nd-16th</link>
 <guid isPermaLink="false">d51a081a486d7c98f4d6</guid>
@@ -21,12 +15,6 @@
 <link>https://omaha.bibliocommons.com/events/6b2421027e8dd0230b905c21</link>
 <guid isPermaLink="false">d2414a44087c3cad2428</guid>
 <description>2027-01-02T10:00:00-06:00 · W. Clarke Swanson Branch · Omaha</description>
-</item>
-<item>
-<title>Jeff Quinn Magic Show</title>
-<link>https://omaha.bibliocommons.com/events/6acaec009dbc2b002c8dccdc</link>
-<guid isPermaLink="false">b3ff6e04d623d18eb2f2</guid>
-<description>2027-01-02T10:00:00-06:00 · Milton R. Abrahams Branch · Omaha</description>
 </item>
 <item>
 <title>Omaha Hockey vs Cornell</title>
@@ -143,6 +131,12 @@
 <description>2027-01-06T00:00:00-06:00 · Health &amp; Kinesiology · Omaha</description>
 </item>
 <item>
+<title>Hora de Cuentos Bilingüe</title>
+<link>https://omaha.bibliocommons.com/events/6acaf3c596ec3a003ad9c595</link>
+<guid isPermaLink="false">5645117950432943b47d</guid>
+<description>2027-01-06T18:00:00-06:00 · South Omaha Library · Omaha</description>
+</item>
+<item>
 <title>Library Stitchcraft</title>
 <link>https://events.unomaha.edu/event/library_stitchcraft_club</link>
 <guid isPermaLink="false">8921c950ee528e7b8551</guid>
@@ -243,6 +237,12 @@
 <link>https://events.unomaha.edu/event/uno-public-planetarium-show-cosmic-colors-1134</link>
 <guid isPermaLink="false">9bf9e56c3c4d6f6f3bef</guid>
 <description>2027-01-08T18:30:00-06:00 · Durham Science Center · Omaha</description>
+</item>
+<item>
+<title>UNO Public Planetarium Show - Cosmic Colors</title>
+<link>https://events.unomaha.edu/event/uno-public-planetarium-show-cosmic-colors-1134</link>
+<guid isPermaLink="false">36d806db7bb778bfdafe</guid>
+<description>2027-01-08T20:00:00-06:00 · Durham Science Center · Omaha</description>
 </item>
 </channel>
 </rss>

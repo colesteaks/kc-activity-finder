@@ -5,12 +5,6 @@
 <link>https://github.com/colesteaks/kc-activity-finder</link>
 <description>Explicit-date listings already collected from organizer and official calendars. Confirm details with the source.</description>
 <item>
-<title>The Bigger Picture : The First Friday</title>
-<link>https://www.communityvoiceks.com/event/the-bigger-picture-the-first-friday/</link>
-<guid isPermaLink="false">5c422478a5c47f8d43f0</guid>
-<description>2027-01-01T20:00:00-06:00 · Love and co · Wichita</description>
-</item>
-<item>
 <title>Herb Fairies</title>
 <link>https://wichitalibrary.libnet.info/event/17457873</link>
 <guid isPermaLink="false">e3a3606be98062108b19</guid>
@@ -243,6 +237,12 @@
 <link>https://wichitalibrary.libnet.info/event/17361289</link>
 <guid isPermaLink="false">ff96c30e5395eb457e98</guid>
 <description>2027-01-13T14:30:00-06:00 · Advanced Learning Library · Wichita</description>
+</item>
+<item>
+<title>Family Pajama Storytime</title>
+<link>https://wichitalibrary.libnet.info/event/17489575</link>
+<guid isPermaLink="false">82f7d8acdf9596e9d9ee</guid>
+<description>2027-01-13T18:00:00-06:00 · Angelou Northeast Branch Library · Wichita</description>
 </item>
 </channel>
 </rss>
